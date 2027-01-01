@@ -1,0 +1,10 @@
+active_calls = Ενεργές κλήσεις
+menu.active_calls = {active_calls}
+module.active_calls = {active_calls}
+active_calls.calls = Κλήσεις
+active_calls.channel = Κανάλι
+active_calls.caller_id = Caller ID
+active_calls.called_number = Καλούμενος αριθμός
+active_calls.state = Κατάσταση
+active_calls.duration = Διάρκεια
+active_calls.linkedid = LinkedID

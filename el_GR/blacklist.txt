@@ -1,0 +1,17 @@
+blacklist = Μαύρη λίστα
+blacklist.description = Περιγραφή
+blacklist.description.tooltip = Ελεύθερο κείμενο περιγραφής του αριθμού στη μαύρη λίστα
+blacklist.general = Γενικά
+blacklist.not_found = Η μαύρη λίστα δεν βρέθηκε
+blacklist.number = Αριθμός CID
+blacklist.number.tooltip = Αριθμός CID που θα συμπεριληφθεί στη μαύρη λίστα.
+blacklist.numebr.invalid = Ο αριθμός για τη μαύρη λίστα δεν είναι έγκυρος.
+blacklist.search = Αναζήτηση
+menu.blacklist = Μαύρη λίστα
+module.blacklist = Μαύρη λίστα
+blacklist.destination = Προορισμός
+blacklist.destination.tooltip =
+	Προαιρετικός προορισμός. Αν οριστεί, ο καλών με αριθμό CID που ταιριάζει με τον παραπάνω, θα ανακατευθυνθεί
+	στον ρυθμισμένο προορισμό. Αν δεν οριστεί, θα αναπαραχθεί ένα μήνυμα
+blacklist.enabled = Ενεργό
+blacklist.enabled.tooltip = Ενεργοποίηση/απενεργοποίηση αυτού του αριθμού CID στη μαύρη λίστα

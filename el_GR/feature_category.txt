@@ -1,0 +1,10 @@
+feature_category = Κατηγορία λειτουργιών
+feature_category.all_features = Όλες οι λειτουργίες
+feature_category.available_features = Διαθέσιμες λειτουργίες
+feature_category.description = Περιγραφή
+feature_category.description.tooltip = Όνομα που προσδιορίζει αυτή την κατηγορία λειτουργιών (πρέπει να είναι μοναδικό).
+feature_category.enabled_features = Ενεργές λειτουργίες
+feature_category.general = Γενικά
+menu.feature_categories = Κατηγορίες λειτουργιών
+module.feature_category = Κατηγορίες λειτουργιών
+menu.feature_category = {menu.feature_categories}

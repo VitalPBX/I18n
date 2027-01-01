@@ -1,0 +1,47 @@
+menu.voice_hub = Voice Hub
+voice_connectors = Φωνητικοί connectors
+voice_profiles = Φωνητικά προφίλ
+menu.voice_connectors = {voice_connectors}
+menu.voice_profiles = {voice_profiles}
+voice_hub.provider = Πάροχος
+voice_hub.provider.tooltip = Ο πάροχος υπηρεσιών TTS και STT
+voice_hub.providers.openai = OpenAI
+voice_hub.providers.microsoft = Microsoft
+voice_hub.unlicensed = {sms.unlicensed}
+module.voice_connectors = {voice_connectors}
+voice_connectors.general = {vitalpbx.general}
+voice_hub.api_key = Κλειδί API
+voice_hub.api_key.tooltip = Το κλειδί/token για την αυθεντικοποίηση των κλήσεων API.
+voice_hub.description = {description}
+voice_hub.description.tooltip = Μια σύντομη περιγραφή για την εύκολη αναγνώριση αυτού του connector.
+voice_hub.validation.invalid_provider = Ο επιλεγμένος πάροχος δεν είναι έγκυρος.
+voice_hub.validation.no_api_key = Δεν έχετε δώσει έγκυρο κλειδί/token API.
+voice_hub.validation.no_description = Δεν έχετε δώσει έγκυρη περιγραφή.
+module.voice_profiles = {voice_profiles}
+voice_profiles.general = {vitalpbx.general}
+voice_hub.no_connectors = Δεν μπορούν να δημιουργηθούν φωνητικά προφίλ χωρίς να έχουν οριστεί connectors.
+voice_hub.connector = Connector
+voice_hub.connector.tooltip = Ο φωνητικός connector που περιέχει τα διαπιστευτήρια API.
+voice_hub.region = Περιοχή
+voice_hub.region.tooltip =
+    Η περιοχή Microsoft/Azure που επιλέχθηκε κατά τη δημιουργία του λογαριασμού σας. Δεν θα φορτωθούν γλώσσες αν επιλέξετε περιοχή
+    που δεν ταιριάζει με την περιοχή του λογαριασμού σας Microsoft/Azure.
+voice_hub.voice = Φωνή
+voice_hub.voice.tooltip =
+    Η φωνή που θα χρησιμοποιείται στα αρχεία ήχου που δημιουργούνται από αυτό το προφίλ. Έχετε υπόψη ότι οι τρέχουσες
+    φωνές είναι βελτιστοποιημένες για τα αγγλικά.
+voice_hub.language = Γλώσσα
+voice_hub.language.tooltip = Η γλώσσα και η φωνή που θα χρησιμοποιούνται κατά τη μετατροπή κειμένου σε ομιλία.
+voice_hub.region.select = -- Επιλέξτε περιοχή --
+voice_hub.profile_description.tooltip = Μια σύντομη περιγραφή για την εύκολη αναγνώριση αυτού του προφίλ.
+voice_hub.validation.vp.invalid_provider = Η επιλεγμένη σύνδεση δεν έχει εκχωρημένο έγκυρο πάροχο.
+voice_hub.try_tts = Επίδειξη TTS
+voice_hub.text_to_convert = Κείμενο προς μετατροπή
+voice_hub.text_to_convert.tooltip = Το κείμενο που θα μετατραπεί σε ήχο. Έχετε στη διάθεσή σας έως 500 χαρακτήρες.
+voice_hub.message.demo_text = Στη συμφωνία του σήμερα, συνθέστε ένα αριστούργημα τηλεπικοινωνιών που αντηχεί με αγάπη, εμπλουτισμένο από τη μαγεία των τηλεπικοινωνιών του {0}!
+voice_hub.convert = Μετατροπή
+voice_hub.converting = Μετατροπή...
+voice_hub.model = Μοντέλο
+voice_hub.model.tooltip = Το μοντέλο που θα χρησιμοποιείται για τη μετατροπή κειμένου σε φυσική ομιλία.
+voice_hub.voice_instructions = Οδηγίες φωνής
+voice_hub.validation.profile_in_use = Αυτό το φωνητικό προφίλ έχει εκχωρηθεί σε έναν ή περισσότερους βοηθούς AI. Αφαιρέστε το από όλους τους συνδεδεμένους βοηθούς για να συνεχίσετε.

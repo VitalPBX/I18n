@@ -1,0 +1,74 @@
+branding = Branding
+module.branding = {branding}
+menu.branding = {branding}
+branding.general = {vitalpbx.general}
+branding.base_color = Βασικό χρώμα
+branding.bg_color = Χρώμα φόντου
+branding.f_color = Χρώμα γραμματοσειράς
+branding.base_color.tooltip = Κύριο χρώμα για τα ενεργά στοιχεία μενού, τις ενεργές καρτέλες φορμών και το επιλεγμένο κείμενο
+branding.page_title = Τίτλος εφαρμογής
+branding.page_title.tooltip = Σας επιτρέπει να προσαρμόσετε τον τίτλο που εμφανίζεται στην καρτέλα του browser
+branding.slogan = Σλόγκαν
+branding.slogan.tooltip = Σας επιτρέπει να προσαρμόσετε το σλόγκαν που εμφανίζεται στην οθόνη σύνδεσης
+branding.facebook_page = Σελίδα Facebook
+branding.twitter_page = Σελίδα Twitter
+branding.youtube_channel = Κανάλι YouTube
+branding.social.tooltip = Σας επιτρέπει να προσαρμόσετε τον σύνδεσμο <b>{0}</b> που εμφανίζεται στο υποσέλιδο της σελίδας σύνδεσης
+branding.login_footer = Υποσέλιδο σύνδεσης
+branding.login_footer.tooltip = Σας επιτρέπει να προσαρμόσετε το περιεχόμενο του υποσέλιδου στην οθόνη σύνδεσης
+branding.desktop_logo = Λογότυπο υπολογιστή
+branding.mobile_logo = Λογότυπο κινητού
+branding.instagram_page = Σελίδα Instagram
+branding.app_name = Όνομα εφαρμογής
+branding.app_name.tooltip = Σας επιτρέπει να τροποποιήσετε το όνομα του κύριου tenant
+branding.meet_url = URL Meet
+branding.meet_url.tooltip = URL που θα χρησιμοποιείται από προεπιλογή για τις συνδιασκέψεις που δημιουργούνται μέσω της μονάδας βιντεοδιασκέψεων
+branding.login = Σχεδίαση σελίδας σύνδεσης
+branding.login_bg = {branding.bg_color}
+branding.login_bg.tooltip = Χρώμα φόντου για τη σελίδα σύνδεσης. Αν μείνει κενό, θα χρησιμοποιηθεί το προεπιλεγμένο φόντο.
+branding.login_fc = {branding.f_color}
+branding.login_fc.tooltip = Χρώμα γραμματοσειράς για τη φόρμα σύνδεσης
+branding.login_frm_bg = Φόντο φόρμας
+branding.login_frm_bg.tooltip = Χρώμα φόντου για το αριστερό πλαίσιο της φόρμας σύνδεσης
+branding.login_btn = Χρώμα κουμπιού υποβολής
+branding.login_btn.tooltip = Χρώμα φόντου για το κουμπί σύνδεσης
+branding.login_addons_menu = Μενού πρόσθετων
+branding.login_addons_menu.tooltip = Χρώμα φόντου για το κουμπί του μενού πρόσθετων
+branding.reset = Επαναφορά
+branding.reset.confirm =
+	Είστε βέβαιοι ότι θέλετε να επαναφέρετε τις ρυθμίσεις branding; Η διαδικασία δεν αναιρείται και όλες οι ρυθμίσεις που έχετε κάνει
+	θα χαθούν.
+branding.reset_applied = Όλες οι ρυθμίσεις επαναφέρθηκαν με επιτυχία.
+branding.warning_note = Αυτές οι ρυθμίσεις θα ισχύουν μέχρι να εφαρμοστεί <a href="{0}" target="_blank">άδεια χρήσης</a> στο πρόσθετο branding ή να ενεργοποιηθεί για οποιοδήποτε από τα <a href="{1}" target="_blank">διαθέσιμα πακέτα</a>
+branding.addons = Πρόσθετα
+branding.url_prefix = Πρόθεμα URL
+branding.addon.url_prefix.tooltip =
+	Σας επιτρέπει να ορίσετε το πρόθεμα για την πρόσβαση στην εφαρμογή "<b>{0}</b>". Π.χ.: αν ορίσετε το
+	πρόθεμα <b>"{1}"</b>, θα έχετε πρόσβαση στην εφαρμογή ως εξής: <b>http(s)://YOUR_IP/{1}</b>
+branding.app_name = Όνομα εφαρμογής
+branding.addon.app_name.tooltip =
+	Σας επιτρέπει να ορίσετε το όνομα/τίτλο της εφαρμογής που εμφανίζεται στην καρτέλα του browser.
+branding.desktop_logo_dark = Λογότυπο υπολογιστή (σκούρο θέμα)
+branding.mobile_logo_dark = Λογότυπο κινητού (σκούρο θέμα)
+branding.disable_login_bg = Απενεργοποίηση εικόνας φόντου
+branding.login_background = Εικόνα φόντου
+branding.login_logo = Λογότυπο
+branding.gui = GUI
+branding.gui.top_navbar = Επάνω γραμμή πλοήγησης
+branding.gui_top_navbar_bg = {branding.bg_color}
+branding.gui_top_navbar_bg.tooltip = Το χρώμα φόντου της επάνω γραμμής.
+branding.gui_top_navbar_fc = {branding.f_color}
+branding.gui_top_navbar_fc.tooltip = Το χρώμα γραμματοσειράς της επάνω γραμμής.
+branding.gui.menu = Στυλ κύριου μενού
+branding.gui_menu_bg_color_1 = Χρώμα φόντου αριστερά
+branding.gui_menu_bg_color_1.tooltip = Το χρώμα φόντου για την αριστερή πλευρά του κύριου μενού.
+branding.gui_menu_bg_color_2 = Χρώμα φόντου δεξιά
+branding.gui_menu_bg_color_2.tooltip = Το χρώμα φόντου για τη δεξιά πλευρά του κύριου μενού.
+branding.gui_menu_fc = Προεπιλεγμένο χρώμα γραμματοσειράς
+branding.gui_menu_fc.tooltip = Το προεπιλεγμένο χρώμα κειμένου για τα στοιχεία του μενού
+branding.gui_menu_fc_active = Χρώμα γραμματοσειράς ενεργού στοιχείου
+branding.gui_menu_fc_active.tooltip = Το χρώμα κειμένου όταν ένα στοιχείο μενού είναι ενεργό
+branding.disable_branding = Απενεργοποίηση branding
+branding.disable_branding.tooltip =
+    Σας επιτρέπει να απενεργοποιήσετε τις προσαρμογές branding. Όταν οριστεί σε ναι, εφαρμόζονται τα προεπιλεγμένα στυλ του τηλεφωνικού κέντρου.
+branding.disable_login_bg.tooltip = Όταν οριστεί σε "Ναι", αφαιρείται η εικόνα φόντου από την οθόνη σύνδεσης.

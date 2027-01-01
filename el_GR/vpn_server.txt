@@ -1,0 +1,84 @@
+vpn_server = Διακομιστής OpenVPN
+menu.vpn_server = {vpn_server}
+module.vpn_server = {vpn_server}
+vpn_server.server = Διακομιστής
+vpn_server.clients = Πελάτες
+vpn_server.enabled = Ενεργό
+vpn_server.enabled.tooltip = Εμφανίζει την τρέχουσα κατάσταση της υπηρεσίας OpenVPN Server
+vpn_server.port = Θύρα
+vpn_server.port.tooltip = Η θύρα στην οποία θα ακούει το OpenVPN
+vpn_server.subnet = Εύρος διακομιστή
+vpn_server.subnet.tooltip =
+	Ορίζει το εύρος εικονικών διευθύνσεων IP που θα χρησιμοποιείται στο δίκτυο του τούνελ VPN. Π.χ. αν χρησιμοποιήσετε ως εύρος τη διεύθυνση IP 10.8.0.0,
+	η IP του διακομιστή θα είναι 10.8.0.1 και στον πρώτο πελάτη θα αντιστοιχιστεί η IP 10.8.0.2
+vpn_server.subnet.ip = Διεύθυνση IPv4
+vpn_server.subnet.mask = Μάσκα
+vpn_server.keepalive = Keep-Alive
+vpn_server.keepalive.tooltip =
+	Η οδηγία keepalive προκαλεί την αποστολή μηνυμάτων τύπου ping και προς τις δύο κατευθύνσεις της σύνδεσης, ώστε κάθε πλευρά
+	να γνωρίζει πότε η άλλη πλευρά έχει τεθεί εκτός λειτουργίας. Όλες οι τιμές σε δευτερόλεπτα
+vpn_server.keepalive.ping = Συχνότητα
+vpn_server.keepalive.time_period = Χρονικό όριο
+vpn_server.redirect-gateway = Ανακατεύθυνση πύλης
+vpn_server.redirect-gateway.tooltip =
+	Αν ενεργοποιηθεί, αυτή η οδηγία ρυθμίζει όλους τους πελάτες ώστε να ανακατευθύνουν την προεπιλεγμένη πύλη δικτύου τους μέσω του VPN,
+	με αποτέλεσμα όλη η κίνηση IP, όπως η περιήγηση στο web και τα ερωτήματα DNS, να διέρχεται μέσω του VPN (ο διακομιστής OpenVPN
+	μπορεί να χρειαστεί να κάνει NAT ή γεφύρωση της διεπαφής TUN/TAP προς το διαδίκτυο για να λειτουργήσει σωστά)
+vpn_server.primary_dns = Κύριος DNS
+vpn_server.secondary_dns = Δευτερεύων DNS
+vpn_server.dns.tooltip = Ο DNS που θα χρησιμοποιείται όταν είναι ενεργή η επιλογή "Ανακατεύθυνση πύλης"
+vpn_server.max-clients = Μέγιστοι πελάτες
+vpn_server.max-clients.tooltip = Ο μέγιστος αριθμός ταυτόχρονα συνδεδεμένων πελατών που θα επιτρέπεται
+vpn_server.service_restarted = Οι ρυθμίσεις ενημερώθηκαν και η υπηρεσία ξεκίνησε
+vpn_server.service_stopped = Οι ρυθμίσεις ενημερώθηκαν και η υπηρεσία σταμάτησε
+vpn_server.configuration_updated = Οι ρυθμίσεις ενημερώθηκαν
+vpn_server.add_client = Προσθήκη πελάτη
+vpn_server.client.description = Περιγραφή
+vpn_server.client.description.tooltip = Μια σύντομη περιγραφή για την αναγνώριση αυτού του πελάτη OpenVPN
+vpn_server.client.assigned_address = Σταθερή IP
+vpn_server.client.assigned_address.tooltip = Σας επιτρέπει να αντιστοιχίσετε συγκεκριμένη διεύθυνση IP σε αυτόν τον πελάτη
+vpn_server.client.enabled = Ενεργό
+vpn_server.client.enabled.tooltip = Σας επιτρέπει να ενεργοποιήσετε ή να απενεργοποιήσετε αυτόν τον χρήστη
+vpn_server.configuring_client = Ρύθμιση πελάτη...
+vpn_server.client_saved = Ο πελάτης αποθηκεύτηκε και ρυθμίστηκε.
+vpn_server.client.duplicated_address = Η διεύθυνση IP που δόθηκε χρησιμοποιείται ήδη
+vpn_server.client.no_description = Δεν δόθηκε περιγραφή για αυτόν τον πελάτη
+vpn_server.client.invalid_ip = Δόθηκε μη έγκυρη διεύθυνση IP για αυτόν τον πελάτη
+vpn_server.actions = Ενέργειες
+vpn_server.client.duplicated_description = Η περιγραφή που δόθηκε χρησιμοποιείται ήδη
+vpn_server.edit_client = Επεξεργασία πελάτη
+vpn_server.client.cannot_download_cert = Δεν είναι δυνατή η λήψη των ρυθμίσεων του πελάτη
+vpn_server.invalid_data = Δόθηκαν μη έγκυρα δεδομένα
+vpn_server.client.confirm_delete = Είστε βέβαιοι ότι θέλετε να διαγράψετε αυτόν τον πελάτη;
+vpn_server.client.deleted = Ο πελάτης διαγράφηκε με επιτυχία
+vpn_server.public_host = Δημόσιος κεντρικός υπολογιστής
+vpn_server.public_host.tooltip = Απομακρυσμένος κεντρικός υπολογιστής ή διεύθυνση IP στον πελάτη, που καθορίζει τον διακομιστή OpenVPN.
+vpn_server.client.private_ip = Αντιστοιχισμένη IP
+vpn_server.client.real_address = Πραγματική διεύθυνση
+vpn_server.client.connected = Συνδεδεμένο
+vpn_server.client.received_transmitted = Πακέτα Rx / Tx
+vpn_server.client.connected_since = Συνδεδεμένο από
+vpn_server.no_license =
+	Έχετε φτάσει τον μέγιστο αριθμό δωρεάν πελατών VPN. Ενεργοποιήστε το πρόσθετο για να δημιουργήσετε περισσότερους από δύο πελάτες
+vpn_server.compression = Συμπίεση
+vpn_server.compression.tooltip = Σας επιτρέπει να ορίσετε τον τύπο συμπίεσης για την κίνηση μεταξύ διακομιστή και πελατών
+vpn_server.type = Τύπος
+vpn_server.type.tooltip = Σας επιτρέπει να ορίσετε τον τύπο του πελάτη· ανάλογα με αυτόν, θα διαφέρουν οι ρυθμίσεις που λαμβάνονται
+vpn_server.type.generic = Γενικός
+vpn_server.type.yealink = Yealink
+vpn_server.type.grandstream = Grandstream
+vpn_server.type.fanvil = Fanvil
+vpn_server.cipher = Μέθοδος κρυπτογράφησης
+vpn_server.cipher.tooltip = Κρυπτογράφηση των πακέτων του καναλιού δεδομένων με τον αλγόριθμο κρυπτογράφησης alg.
+vpn_server.cipher.bf-cbc = Blowfish
+vpn_server.cipher.aes-128-cbc = AES-128-CBC
+vpn_server.cipher.aes-256-cbc = AES-256-CBC
+vpn_server.cipher.des-ede3-cbc = Triple-DES
+vpn_server.cipher.aes-256-gcm = AES-265-GCM
+vpn_server.cipher.aes-128-gcm = AES-128-GCM
+vpn_server.cipher.aes-192-cbc = AES-192-CBC
+vpn_server.client-to-client = Πρόσβαση μεταξύ πελατών VPN
+vpn_server.client-to-client.tooltip =
+    Ενεργοποιεί την επικοινωνία μεταξύ πελατών VPN που είναι συνδεδεμένοι στον ίδιο διακομιστή. Όταν είναι ενεργό, οι πελάτες μπορούν να βλέπουν
+    και να επικοινωνούν απευθείας μεταξύ τους μέσω του τούνελ VPN.
+

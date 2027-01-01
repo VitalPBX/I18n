@@ -1,0 +1,45 @@
+module.ara = Asterisk RealTime
+menu.ara = {module.ara}
+ara.general = {vitalpbx.general}
+ara.enabled = Ενεργό
+ara.enabled.tooltip = Ενεργοποιεί τη λειτουργία realtime για συσκευές και trunks PJSIP.
+ara.external_auth = Εξωτερική πιστοποίηση
+ara.external_auth.tooltip =
+	Όταν οριστεί σε yes, η παράμετρος "auth" καταργείται για τις συσκευές PJSIP. Αυτό είναι χρήσιμο όταν η πιστοποίηση γίνεται
+	από εξωτερικό λογισμικό όπως το "Kamailio."
+ara.enabled_realtime = Ενεργοποίηση Realtime
+ara.enabled_realtime.p =
+	Είστε βέβαιοι ότι θέλετε να ενεργοποιήσετε τη λειτουργία Realtime; Η ενεργοποίηση αυτής της λειτουργίας μπορεί να διαρκέσει αρκετά λεπτά.
+	Επιπλέον, το Asterisk θα επανεκκινηθεί κατά τη διαδικασία.
+ara.continue = Συνέχεια
+ara.disable_realtime = Απενεργοποίηση Realtime
+ara.disable_realtime.p =
+	Είστε βέβαιοι ότι θέλετε να απενεργοποιήσετε τη λειτουργία Realtime; Έχετε υπόψη ότι το Asterisk θα επανεκκινηθεί
+	κατά τη διαδικασία.
+ara.attached_servers = Απομακρυσμένοι διακομιστές Asterisk
+ara.add_server = Προσθήκη διακομιστή
+ara.server_name = Όνομα διακομιστή
+ara.server_name.tooltip = Σύντομη περιγραφή για αυτόν τον διακομιστή
+ara.server = IP/Τομέας
+ara.server.tooltip = Διεύθυνση IP/τομέας του διακομιστή
+ara.status = Συνδεσιμότητα
+ara.actions = Ενέργειες
+ara.root_password = Κωδικός πρόσβασης root
+ara.root_password.password =
+    Ο κωδικός πρόσβασης root για τη σύνδεση στον διακομιστή και την εκτέλεση των απαιτούμενων ρυθμίσεων. Αυτός ο κωδικός δεν αποθηκεύεται στη
+    βάση δεδομένων και απαιτείται μόνο όταν δημιουργείται ο διακομιστής ή όταν αλλάζει η IP/ο τομέας του διακομιστή.
+ara.invalid_ip_domain = Δώσατε μη έγκυρη IP/τομέα.
+ara.duplicated_ip_domain = Η IP/ο τομέας που δόθηκε υπάρχει ήδη.
+ara.cannot_connect_to_server =
+	Δεν είναι δυνατή η σύνδεση με τον διακομιστή για τη ρύθμισή του.
+ara.cannot_configure_server =
+	Δεν ήταν δυνατή η ρύθμιση του διακομιστή.
+ara.connected = Συνδεδεμένο
+ara.disconnected = Αποσυνδεδεμένο
+ara.edit_server = Επεξεργασία διακομιστή
+ara.ssh_key = Εγκατάσταση κλειδιού SSH
+ara.ssh_key.instructions.header = Ακολουθήστε τις παρακάτω οδηγίες.
+ara.ssh_key.instructions.step_1 = Συνδεθείτε στον διακομιστή PBX με δικαιώματα root
+ara.ssh_key.instructions.step_2 = Αφού συνδεθείτε, δημιουργήστε τον κατάλογο .ssh (αν δεν υπάρχει)
+ara.ssh_key.instructions.step_3 = Επεξεργαστείτε το αρχείο authorized_keys για να προσθέσετε το δημόσιο κλειδί
+ara.ssh_key.instructions.step_4 = Επικολλήστε το παρακάτω δημόσιο κλειδί στο αρχείο authorized_keys και αποθηκεύστε το.

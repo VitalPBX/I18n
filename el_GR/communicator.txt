@@ -1,0 +1,15 @@
+communicator_pause_profiles = Προφίλ παύσης
+menu.communicator = Communicator
+menu.communicator_pause_profiles = {communicator_pause_profiles}
+module.communicator_pause_profiles = Προφίλ παύσης Communicator
+communicator_pause_profiles.general = {vitalpbx.general}
+communicator.pp.description = {description}
+communicator.pp.description.tooltip = Μια σύντομη περιγραφή για την εύκολη αναγνώριση αυτού του προφίλ παύσης.
+communicator.pp.reasons = Αιτίες παύσης
+communicator.pp.reasons.tooltip =
+    Οι αιτίες παύσης που χρησιμοποιούνται κατά την παύση σε ουρές μέσω της εφαρμογής Communicator. Μπορείτε να εισαγάγετε πολλές
+    αιτίες παύσης χωρισμένες με κόμμα.
+communicator.pp.validation.no_reasons = Δεν έχετε δώσει έγκυρη λίστα αιτιών παύσης.
+communicator.pp.url = URL προφίλ παύσης
+communicator.pp.url.tooltip = Το URL που χρησιμοποιείται για τη φόρτωση των αιτιών παύσης στην εφαρμογή Communicator.
+communicator.pp.url_copied = Το URL αντιγράφηκε στο πρόχειρο.

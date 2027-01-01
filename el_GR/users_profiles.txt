@@ -1,0 +1,32 @@
+menu.user_profiles = Προφίλ χρηστών
+module.users_profiles = Προφίλ χρηστών
+users_profiles = Προφίλ χρηστών
+menu.users_profiles = {module.users_profiles}
+users_profiles.collapse_all = Σύμπτυξη όλων
+users_profiles.confirm_delete = Είστε βέβαιοι ότι θέλετε να διαγράψετε αυτό το προφίλ;
+users_profiles.delete = Διαγραφή
+users_profiles.description = Όνομα προφίλ
+users_profiles.description.tooltip = Όνομα για αυτό το προφίλ.
+users_profiles.expand_all = Ανάπτυξη όλων
+users_profiles.general = Γενικά
+users_profiles.module_access = Πρόσβαση σε μονάδες
+users_profiles.priv.add = Προσθήκη
+users_profiles.priv.delete = Διαγραφή
+users_profiles.priv.edit = Επεξεργασία
+users_profiles.priv.view = Προβολή
+users_profiles.superadmin = Παραχώρηση δικαιωμάτων
+users_profiles.superadmin.tooltip = Επιτρέπει την πρόσβαση σε όλες τις μονάδες.
+users_profiles.deleting_default_user_profile = Δεν είναι δυνατή η διαγραφή του προεπιλεγμένου προφίλ χρήστη
+users_profiles.permissions = Δικαιώματα
+users_profiles.change_language = Αλλαγή γλώσσας
+users_profiles.change_language.tooltip =
+	Ορίζει αν ένας χρήστης με αυτό το προφίλ θα μπορεί να αλλάζει τη γλώσσα του GUI.
+users_profiles.get_updates = Λήψη ενημερώσεων
+users_profiles.get_updates.tooltip =
+	Ορίζει αν ένας χρήστης με αυτό το προφίλ θα μπορεί να ενημερώνει το <b>{0}</b> από το GUI.
+users_profiles.update_profile = Ενημέρωση προφίλ
+users_profiles.update_profile.tooltip =
+	Ορίζει αν ένας χρήστης με αυτό το προφίλ θα μπορεί να ενημερώνει τις ρυθμίσεις του προφίλ του.
+users_profiles.role_is_being_used = Αυτός ο ρόλος χρησιμοποιείται από {0}
+users_profiles.single_user = <b>{0}</b> χρήστη
+users_profiles.multiple_users = πολλούς χρήστες

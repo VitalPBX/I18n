@@ -1,0 +1,34 @@
+menu.dial_profiles = Προφίλ κλήσης
+module.dial_profiles = Προφίλ κλήσης
+dial_profiles.name = Όνομα
+dial_profiles.name.help = Όνομα για την αναγνώριση αυτού του προφίλ
+dial_profiles.music_group_id = Τόνος επιστροφής κλήσης
+dial_profiles.music_group_id.help = Αναπαραγωγή μουσικής αναμονής στον καλούντα μέχρι να απαντήσει το ζητούμενο κανάλι.
+dial_profiles.allow_parking = Να επιτρέπεται στάθμευση από
+dial_profiles.allow_parking.help = Επιτρέπει στον καλούμενο/καλούντα να σταθμεύσει την κλήση στέλνοντας την ακολουθία DTMF που έχει οριστεί για τη "Στάθμευση κλήσης" στους κωδικούς λειτουργιών.
+dial_profiles.allow_transfer = Να επιτρέπεται μεταφορά από
+dial_profiles.allow_transfer.help = Επιτρέπει στον καλούμενο/καλούντα να μεταφέρει τον καλούντα στέλνοντας την ακολουθία DTMF που έχει οριστεί στους κωδικούς λειτουργιών.
+dial_profiles.call_screening = Φιλτράρισμα κλήσεων
+dial_profiles.call_screening.help = Πριν κουδουνίσει το εσωτερικό σας, ζητείται από τον καλούντα να συστηθεί. Η εφαρμογή τού ζητά: "Μετά τον τόνο, πείτε το όνομά σας". Έχει στη διάθεσή του 4 δευτερόλεπτα για τη σύστασή του.
+dial_profiles.invalid.default_delete = Δεν είναι δυνατή η διαγραφή αυτού του προφίλ κλήσης επειδή έχει οριστεί ως προεπιλογή
+dial_profiles.invalid.profile_assigned = Δεν είναι δυνατή η διαγραφή του προφίλ κλήσης {0}. Χρησιμοποιείται από τουλάχιστον ένα εσωτερικό. Χρησιμοποιήστε το {1} για να δείτε ποια εσωτερικά έχουν αντιστοιχιστεί σε αυτό το προφίλ.
+dial_profiles.invalid.profile_in_use = Δεν είναι δυνατή η διαγραφή του προφίλ κλήσης {0}. Χρησιμοποιείται από τα ακόλουθα trunk: {1}.
+dial_profiles.ringing_tone = Τόνος κουδουνίσματος
+dial_profiles.ringing_tone.help = Ένδειξη κουδουνίσματος στον καλούντα, ακόμη κι αν ο καλούμενος δεν κουδουνίζει στην πραγματικότητα. Δεν μεταδίδεται ήχος στον καλούντα μέχρι να απαντήσει το καλούμενο κανάλι.
+dial_profiles.none = Κανένα
+dial_profiles.called = Παραλήπτης
+dial_profiles.calling = Καλών
+dial_profiles.both = Και τα δύο
+dial_profiles.disabled = Ανενεργό
+dial_profiles.memory = Ερώτηση μία φορά
+dial_profiles.no_memory = Ερώτηση πάντα
+dial_profiles.none = Κανένα
+dial_profiles.custom_options = Προσαρμοσμένες επιλογές
+dial_profiles.custom_options.help = Σας επιτρέπει να ορίσετε προσαρμοσμένες παραμέτρους κλήσης που δεν έχουν συμπεριληφθεί
+dial_profiles.name.required = Το πεδίο Όνομα είναι υποχρεωτικό
+dial_profiles.name.invalid = Το πεδίο Όνομα δεν πρέπει να περιέχει κενά
+dial_profiles.name.unique = Το όνομα του προφίλ κλήσης πρέπει να είναι μοναδικό
+dial_profiles.warning_note =
+	<b>Προειδοποίηση!</b> Η ενεργοποίηση της μεταφοράς από τον καλούντα μπορεί να επιτρέψει σε εξωτερικό καλούντα να εκμεταλλευτεί το PBX μεταφέροντας τις
+	κλήσεις του σε άλλον εξωτερικό προορισμό, όταν έχει οριστεί υπερβολικά ελαστική κατηγορία υπηρεσίας για το trunk.
+dial_profiles.general = {vitalpbx.general}

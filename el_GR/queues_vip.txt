@@ -1,0 +1,13 @@
+menu.queue_vips = VIP ουρών
+module.queues_vip = VIP ουρών
+queues_vip = VIP ουρών
+queues_vip.confirm_delete = Είστε βέβαιοι ότι θέλετε να διαγράψετε αυτή τη λίστα VIP ουράς;
+queues_vip.delete = Διαγραφή
+queues_vip.description = Περιγραφή
+queues_vip.description.tooltip = Σύντομη περιγραφή για την αναγνώριση αυτής της λίστας VIP ουράς.
+queues_vip.general = Γενικά
+queues_vip.list = Λίστα VIP
+queues_vip.list.invalid = Δώσατε μη έγκυρους αριθμούς. Χρησιμοποιήστε μόνο αριθμούς. Βάλτε κάθε αριθμό σε νέα γραμμή.
+queues_vip.list.tooltip = Εισαγάγετε λίστα αριθμών. Κάθε αριθμός πρέπει να βρίσκεται σε ξεχωριστή γραμμή.
+queues_vip.none = Καμία
+queues_vip.not_found = Η ζητούμενη λίστα VIP ουράς δεν υπάρχει.

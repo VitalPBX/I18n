@@ -1,0 +1,15 @@
+geo_firewall = Γεωγραφικό τείχος προστασίας
+menu.geo_firewall = {geo_firewall}
+module.geo_firewall = {geo_firewall}
+geo_firewall.general = {vitalpbx.general}
+geo_firewall.license.max_items = Στη δωρεάν έκδοση αυτού του πρόσθετου μπορείτε να αποκλείσετε μόνο μία χώρα
+geo_firewall.select_all = Επιλογή όλων των χωρών
+geo_firewall.unselect_all = Αποεπιλογή όλων των χωρών
+geo_firewall.countries_list = Λίστα χωρών
+geo_firewall.disable = Απενεργοποίηση
+geo_firewall.enable = Ενεργοποίηση
+geo_firewall.successfully_enabled = Οι γεωγραφικοί περιορισμοί του τείχους προστασίας ενεργοποιήθηκαν με επιτυχία
+geo_firewall.disable.confirm =
+	Είστε βέβαιοι ότι θέλετε να απενεργοποιήσετε τους γεωγραφικούς περιορισμούς του τείχους προστασίας; Με αυτή την ενέργεια θα καταργηθεί αυτόματα ο αποκλεισμός όλων των χωρών,
+	ωστόσο οι ρυθμίσεις σας στον χάρτη του γεωγραφικού τείχους προστασίας θα διατηρηθούν, ώστε να μπορείτε να τις εφαρμόσετε ξανά αργότερα.
+geo_firewall.successfully_disabled = Οι γεωγραφικοί περιορισμοί του τείχους προστασίας απενεργοποιήθηκαν με επιτυχία

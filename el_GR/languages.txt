@@ -1,0 +1,12 @@
+languages = Γλώσσες
+languages.description = Περιγραφή
+languages.description.tooltip = Σύντομη περιγραφή για την αναγνώριση αυτής της γλώσσας.
+languages.destination = Προορισμός
+languages.general = Γενικά
+languages.langcode = Γλώσσα
+languages.langcode.tooltip = Γλώσσα καναλιού που θα οριστεί.
+languages.mod_dest = Λειτουργική μονάδα προορισμού
+languages.name = Όνομα
+languages.name.tooltip = Σύντομο όνομα (πρέπει να είναι μοναδικό).
+menu.languages = Γλώσσες
+module.languages = Γλώσσες

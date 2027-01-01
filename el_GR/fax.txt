@@ -1,0 +1,2 @@
+fax.fax_process.fax_arrived = Έφτασε φαξ για {0} από {1}
+fax.fax_process.subject_new_fax = Υπηρεσία φαξ PBX - Έφτασε νέο φαξ

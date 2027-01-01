@@ -1,0 +1,11 @@
+menu.queue_priorities = Προτεραιότητες ουρών
+module.queues_priority = Προτεραιότητες ουρών
+queues_priority = Προτεραιότητα ουρών
+queues_priority.description = Περιγραφή
+queues_priority.description.tooltip = Σύντομη περιγραφή για την αναγνώριση αυτής της προτεραιότητας ουράς.
+queues_priority.destination = Προορισμός
+queues_priority.general = Γενικά
+queues_priority.mod_dest = Λειτουργική μονάδα προορισμού
+queues_priority.priority = Προτεραιότητα
+queues_priority.priority.tooltip = Η προτεραιότητα ουράς που θα οριστεί. Μεγαλύτερες τιμές σημαίνουν υψηλότερη προτεραιότητα
+queues_priority.menu.priority = Προτεραιότητα {0}

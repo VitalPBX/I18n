@@ -1,0 +1,14 @@
+menu.pickup_groups = Ομάδες ανάληψης
+module.pickup_group = Ομάδες ανάληψης
+pickup_group = Ομάδες ανάληψης
+pickup_group.allow_pickup = Να επιτρέπεται η ανάληψη
+pickup_group.allow_pickup.tooltip = Να επιτρέπεται η ανάληψη κλήσεων των μελών αυτής της ομάδας ανάληψης
+pickup_group.description = Περιγραφή
+pickup_group.description.tooltip = Σύντομη περιγραφή για αυτή την ομάδα ανάληψης.
+pickup_group.extension = Εσωτερικό
+pickup_group.extension.tooltip = Εσωτερικό που θα είναι μέλος ή θα μπορεί να αναλαμβάνει κλήσεις μελών αυτής της ομάδας ανάληψης, ή και τα δύο.
+pickup_group.members.empty = Δεν έχουν προστεθεί έγκυρα μέλη σε αυτή την ομάδα ανάληψης.
+pickup_group.general = Γενικά
+pickup_group.member = Μέλος
+pickup_group.member.tooltip = Υποδεικνύει αν αυτό το εσωτερικό είναι μέλος αυτής της ομάδας ανάληψης
+pickup_group.members = Μέλη

@@ -1,0 +1,102 @@
+menu.pjsip_settings = Ρυθμίσεις PJSIP
+module.pjsip_settings = Ρυθμίσεις PJSIP
+pjsip_settings.general = Γενικά
+pjsip_settings.debug = Αποσφαλμάτωση
+pjsip_settings.debug.tooltip = Ενεργοποίηση/απενεργοποίηση καταγραφής αποσφαλμάτωσης SIP.
+pjsip_settings.timer_t1 = Χρονόμετρο T1
+pjsip_settings.timer_t1.tooltip = Το χρονόμετρο T1 είναι η βάση για τον καθορισμό του χρόνου αναμονής πριν από την αναμετάδοση αιτημάτων που δεν λαμβάνουν απάντηση όταν χρησιμοποιείται αναξιόπιστη μεταφορά (π.χ. UDP).
+pjsip_settings.timer_b = Χρονόμετρο B
+pjsip_settings.timer_b.tooltip = Το χρονόμετρο B καθορίζει τον μέγιστο χρόνο αναμονής μετά την αποστολή αιτήματος INVITE πριν από τον τερματισμό της συναλλαγής.
+pjsip_settings.disable_tcp_switch = Απενεργοποίηση μετάβασης σε TCP
+pjsip_settings.disable_tcp_switch.tooltip = Απενεργοποίηση της αυτόματης μετάβασης από μεταφορά UDP σε TCP αν το εξερχόμενο αίτημα είναι πολύ μεγάλο.
+pjsip_settings.bind = Δέσμευση
+pjsip_settings.bindaddr = Διεύθυνση
+pjsip_settings.bindport = Θύρα
+pjsip_settings.bind.tooltip = Διεύθυνση IP και προαιρετικά θύρα στην οποία γίνεται δέσμευση για αυτή τη μεταφορά.
+pjsip_settings.tlsbind = Δέσμευση TLS
+pjsip_settings.tlsbind.tooltip = Διεύθυνση IP και προαιρετικά θύρα μέσω πρωτοκόλλου TLS στην οποία γίνεται δέσμευση για αυτή τη μεταφορά.
+pjsip_settings.certificate = Πιστοποιητικό
+pjsip_settings.certificate.tooltip = Πιστοποιητικό για τις συνδέσεις TLS
+pjsip_settings.verify_client = Επαλήθευση client
+pjsip_settings.verify_client.tooltip = Απαιτείται επαλήθευση του πιστοποιητικού του client (ΜΟΝΟ TLS)
+pjsip_settings.ssl_method = Μέθοδος SSL
+pjsip_settings.ssl_method.tooltip = Μέθοδος μεταφοράς SSL (ΜΟΝΟ TLS)
+pjsip_settings.verify_server = Επαλήθευση διακομιστή
+pjsip_settings.verify_server.tooltip = Απαιτείται επαλήθευση του πιστοποιητικού του διακομιστή (ΜΟΝΟ TLS)
+pjsip_settings.local_net = Τοπικό δίκτυο
+pjsip_settings.local_net.tooltip =
+	Δίκτυα που θεωρούνται τοπικά (χρησιμοποιούνται για NAT)· πρέπει να είναι σε μορφή CIDR ή δεκαδική με τελείες, με την IP και τη μάσκα χωρισμένες
+    με κάθετο ('/'). Π.χ.: 10.8.0.0/24. Μπορείτε να εισαγάγετε πολλά δίκτυα χωρισμένα με κόμμα.
+pjsip_settings.external_media_address = Εξωτερική διεύθυνση πολυμέσων
+pjsip_settings.external_media_address.tooltip = Εξωτερική διεύθυνση IP για τη διαχείριση RTP.
+pjsip_settings.external_signaling_address = Εξωτερική διεύθυνση σηματοδοσίας
+pjsip_settings.external_signaling_address.tooltip = Εξωτερική διεύθυνση για σηματοδοσία SIP.
+pjsip_settings.nat_settings = Ρυθμίσεις NAT
+pjsip_settings.tonezone = {sip_settings.tonezone}
+pjsip_settings.tonezone.tooltip = Ορίζει ποιας χώρας τους τόνους ενδείξεων θα χρησιμοποιούν τα κανάλια που δημιουργούνται για συσκευές και trunks PJSIP.
+pjsip_settings.codecs = Codecs
+pjsip_settings.codecs.tooltip =
+	Ορίζει ποια codecs θα χρησιμοποιούν τα κανάλια που δημιουργούνται για συσκευές και trunks PJSIP. Η παράμετρος ισχύει μόνο αν τα trunks ή οι συσκευές
+	δεν έχουν ορίσει δικά τους codecs.
+pjsip_settings.mwi_settings = Ρυθμίσεις MWI
+pjsip_settings.mwi_tps_queue_high = Ανώτατο όριο ουράς taskprocessor
+pjsip_settings.mwi_tps_queue_high.tooltip =
+	Σε ένα πολύ φορτωμένο σύστημα ίσως χρειαστεί να προσαρμόσετε τα όρια ουράς του taskprocessor. Αν το μέγεθος οποιασδήποτε ουράς taskprocessor
+	φτάσει το ανώτατο όριό του, το pjsip σταματά να επεξεργάζεται νέα αιτήματα μέχρι να εκκαθαριστεί η ειδοποίηση. Η ειδοποίηση
+	εκκαθαρίζεται όταν όλες οι ουρές taskprocessor σε ειδοποίηση πέσουν στο κατώτατο όριο εκκαθάρισης.
+pjsip_settings.mwi_tps_queue_low = Κατώτατο όριο ουράς taskprocessor
+pjsip_settings.mwi_tps_queue_low.tooltip =
+	Σε ένα πολύ φορτωμένο σύστημα ίσως χρειαστεί να προσαρμόσετε τα όρια ουράς του taskprocessor. Αν το μέγεθος οποιασδήποτε ουράς taskprocessor
+	φτάσει το ανώτατο όριό του, το pjsip σταματά να επεξεργάζεται νέα αιτήματα μέχρι να εκκαθαριστεί η ειδοποίηση. Η ειδοποίηση
+	εκκαθαρίζεται όταν όλες οι ουρές taskprocessor σε ειδοποίηση πέσουν στο κατώτατο όριο εκκαθάρισης. Ορίστε -1 ώστε το κατώτατο
+	όριο να είναι το 90% του ανώτατου ορίου.
+pjsip_settings.mwi_disable_initial_unsolicited = Απενεργοποίηση αρχικού MWI
+pjsip_settings.mwi_disable_initial_unsolicited.tooltip =
+	Όταν οι αρχικές αυτόκλητες ειδοποιήσεις MWI είναι ενεργές κατά την εκκίνηση, οι αρχικές ειδοποιήσεις αποστέλλονται κατά
+	την εκκίνηση. Αν έχετε πολλά endpoints (χιλιάδες) που χρησιμοποιούν αυτόκλητο MWI, ίσως θελήσετε να
+	απενεργοποιήσετε τις αρχικές ειδοποιήσεις εκκίνησης. Όταν οι αρχικές αυτόκλητες ειδοποιήσεις MWI είναι απενεργοποιημένες κατά την εκκίνηση,
+	οι ειδοποιήσεις ξεκινούν με την επόμενη ενημέρωση επαφής του endpoint.
+pjsip_settings.keep_alive_interval = Διάστημα keep-alive
+pjsip_settings.keep_alive_interval.tooltip =
+	Το διάστημα (σε δευτερόλεπτα) αποστολής keepalives στις ενεργές μεταφορές με σύνδεση.
+pjsip_settings.contact_expiration_check_interval = Διάστημα ελέγχου λήξης
+pjsip_settings.contact_expiration_check_interval.tooltip =
+	Το διάστημα (σε δευτερόλεπτα) ελέγχου για επαφές που έχουν λήξει.
+pjsip_settings.max_initial_qualify_time = Μέγιστος αρχικός χρόνος qualify
+pjsip_settings.max_initial_qualify_time.tooltip =
+	Ο μέγιστος χρόνος από την εκκίνηση εντός του οποίου πρέπει να επιχειρηθεί qualify σε όλες τις επαφές. Αν είναι μεγαλύτερος από τη
+	συχνότητα qualify ενός AOR, θα χρησιμοποιηθεί η συχνότητα qualify.
+pjsip_settings.unidentified_request_period = Περίοδος μη αναγνωρισμένων αιτημάτων
+pjsip_settings.unidentified_request_period.tooltip =
+	Ο αριθμός δευτερολέπτων στα οποία συσσωρεύονται τα μη αναγνωρισμένα αιτήματα. Αν ληφθούν μη αναγνωρισμένα αιτήματα κατά τη διάρκεια
+	της περιόδου μη αναγνωρισμένων αιτημάτων, θα δημιουργηθεί συμβάν ασφαλείας.
+pjsip_settings.unidentified_request_count = Πλήθος μη αναγνωρισμένων αιτημάτων
+pjsip_settings.unidentified_request_count.tooltip = Το πλήθος των μη αναγνωρισμένων αιτημάτων που επιτρέπονται από μία IP.
+pjsip_settings.unidentified_request_prune_interval = Διάστημα εκκαθάρισης μη αναγνωρισμένων αιτημάτων
+pjsip_settings.unidentified_request_prune_interval.tooltip =
+		Το διάστημα στο οποίο εκκαθαρίζονται τα μη αναγνωρισμένα αιτήματα που είναι παλαιότερα από το διπλάσιο της περιόδου μη αναγνωρισμένων αιτημάτων.
+pjsip_settings.language.tooltip = Προεπιλεγμένη γλώσσα για τα κανάλια που δημιουργούνται από endpoints PJSIP
+pjsip_settings.allow_reload = Επιτρέπεται η επαναφόρτωση μεταφορών
+pjsip_settings.allow_reload.tooltip =
+	Ορίζει αν οι μεταφορές PJSIP θα επαναφορτώνονται όταν επαναφορτώνεται το res_pjsip. Συνιστάται να οριστεί αυτή η επιλογή σε "no",
+	επειδή η επαναφόρτωση μιας μεταφοράς μπορεί να διακόψει κλήσεις σε εξέλιξη.
+pjsip_settings.endpoint_identifier_order = Σειρά αναγνωριστικών endpoint
+pjsip_settings.endpoint_identifier_order.tooltip =
+	Αυτή η επιλογή επιτρέπει τον ορισμό λίστας ονομάτων αναγνωριστικών endpoint. Η σειρά της λίστας είναι η σειρά με την οποία
+	τα αναγνωριστικά ελέγχουν το αίτημα. Προεπιλογή: <b>"IP,Username,Anonymous"</b>
+pjsip_settings.endpoint_identifier_order.ip = IP
+pjsip_settings.endpoint_identifier_order.username = Όνομα χρήστη
+pjsip_settings.endpoint_identifier_order.anonymous = Ανώνυμο
+pjsip_settings.endpoint_identifier_order.auth_username = Όνομα χρήστη ελέγχου ταυτότητας
+pjsip_settings.endpoint_identifier_order.header = Κεφαλίδα
+pjsip_settings.ms_signaling_address = Τομέας MS Teams
+pjsip_settings.ms_signaling_address.tooltip = Ο τομέας που αποστέλλεται κατά την κλήση μέσω trunk με μεταφορά "TLS+MSTeams". Π.χ.: <b>sip.mypbx.com</b>
+pjsip_settings.ms_signaling_address.invalid.msg = Ο τομέας MS που δώσατε δεν είναι έγκυρος. Δώστε ένα έγκυρο FQDN.
+pjsip_settings.allow_wildcard_certs = Επιτρέπονται πιστοποιητικά wildcard
+pjsip_settings.allow_wildcard_certs.tooltip =
+    Σε συνδυασμό με την "Επαλήθευση διακομιστή", όταν είναι ενεργό επιτρέπει τη χρήση wildcards, δηλ. '.' στα πιστοποιητικά για common και subject
+    alt names τύπου DNS στους τύπους μεταφοράς TLS. Τα ονόματα πρέπει να ξεκινούν με το wildcard. Μερικά wildcards, π.χ. 'f.example.com'
+    και 'foo..com', δεν επιτρέπονται. Επίσης, τα ονόματα αντιστοιχούν μόνο σε ένα επίπεδο, δηλαδή το '.example.com' αντιστοιχεί στο 'foo.example.com',
+    αλλά όχι στο 'foo.bar.example.com'.
+pjsip_settings.external_signaling_port = Εξωτερική θύρα σηματοδοσίας
+pjsip_settings.external_signaling_port.tooltip = Εξωτερική θύρα για σηματοδοσία SIP.

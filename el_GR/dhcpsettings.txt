@@ -1,0 +1,67 @@
+dhcpsettings = Ρυθμίσεις DHCP
+dhcpsettings.days = Ημέρες
+dhcpsettings.dns_primary = Κύριος DNS
+dhcpsettings.dns_primary.tooltip = Το σύστημα ονομάτων τομέα (DNS) μεταφράζει τα ονόματα τομέων και hosts του Διαδικτύου σε αριθμητικές διευθύνσεις IP, π.χ. από mypbx.mydomain.com σε 67.67.222.220.
+dhcpsettings.dns_secondary = Δευτερεύων DNS
+dhcpsettings.dns_secondary.tooltip = Ορίστε έναν δευτερεύοντα DNS που θα χρησιμοποιείται αν ο κύριος DNS δεν αποκρίνεται.
+dhcpsettings.enabled = DHCP
+dhcpsettings.enabled.0 = Ανενεργό
+dhcpsettings.enabled.1 = Ενεργό
+dhcpsettings.enabled.tooltip = Επιλέξτε Ενεργό αν θέλετε το σύστημα να λειτουργεί ως διακομιστής DHCP για αυτό το δίκτυο, ή Ανενεργό αν υπάρχει ήδη διακομιστής DHCP σε αυτό το δίκτυο
+dhcpsettings.exclude = Απενεργοποιημένες διεπαφές
+dhcpsettings.exclude.tooltip = Μπορείτε να απενεργοποιήσετε το DHCP σε μία ή περισσότερες διεπαφές. Για πολλαπλές διεπαφές, χωρίστε τις με κόμματα. Για παράδειγμα: eth0,eth0.201
+dhcpsettings.gateway = Πύλη
+dhcpsettings.gateway.tooltip = Η διεύθυνση IP της προεπιλεγμένης πύλης.
+dhcpsettings.general = Γενικά
+dhcpsettings.hostname = Όνομα host (προαιρετικό)
+dhcpsettings.host = Όνομα host
+dhcpsettings.hours = Ώρες
+dhcpsettings.ip = Διεύθυνση IP
+dhcpsettings.leases = Στατικές μισθώσεις
+dhcpsettings.lease_time = Χρόνος μίσθωσης
+dhcpsettings.lease_time.tooltip = Χρονική περίοδος για την οποία ο διακομιστής DHCP παραχωρεί μια διεύθυνση IP σε μια συσκευή. Η συσκευή πρέπει να ανανεώσει τη διεύθυνση IP της πριν από το τέλος της περιόδου.
+dhcpsettings.mac = Διεύθυνση MAC
+dhcpsettings.minutes = Λεπτά
+dhcpsettings.ntp = Διακομιστής NTP
+dhcpsettings.ntp.tooltip = Το Network Time Protocol (NTP) είναι πρωτόκολλο δικτύου για τον συγχρονισμό των ρολογιών μεταξύ συστημάτων υπολογιστών μέσω του Διαδικτύου.
+dhcpsettings.range_end = Διεύθυνση λήξης
+dhcpsettings.range_end.tooltip = Η τελευταία διεύθυνση του δικτύου σας που μπορεί να εκχωρηθεί ως δυναμική διεύθυνση IP.
+dhcpsettings.range_start = Διεύθυνση έναρξης
+dhcpsettings.range_start.tooltip = Η πρώτη διεύθυνση του δικτύου σας που μπορεί να εκχωρηθεί ως δυναμική διεύθυνση IP.
+dhcpsettings.seconds = Δευτερόλεπτα
+dhcpsettings.tftp = Option 66
+dhcpsettings.tftp.tooltip =
+    Το Option 66 παρέχει στα τηλέφωνα IP ένα URL για την αυτόματη ρύθμιση (provisioning). Η λειτουργική μονάδα Provisioning παρέχει στα τηλέφωνα IP
+    πληροφορίες διαμόρφωσης ως απόκριση σε αίτημα HTTP. Η μορφή του URL του αιτήματος σε αυτή την περίπτωση είναι
+    http://[pbx-ip-address]/phoneprov/[tenant-hash]/.
+dhcpsettings.validation.dns_primary = Μη έγκυρος κύριος DNS
+dhcpsettings.validation.dns_secondary = Μη έγκυρος δευτερεύων DNS
+dhcpsettings.validation.empty_ip = Η διεύθυνση IP είναι κενή
+dhcpsettings.validation.ending_address = Η διεύθυνση λήξης πρέπει να έχει οριστεί και να είναι έγκυρη
+dhcpsettings.validation.gateway = Η διεύθυνση της πύλης πρέπει να είναι έγκυρη
+dhcpsettings.validation.host = Μη έγκυρος αριθμός hosts
+dhcpsettings.validation.invalid_host = Μη έγκυρο όνομα host. Πρέπει να περιέχει μόνο ψηφία, γράμματα και τα σύμβολα "." ή "-". <br>Δεν μπορεί να ξεκινά με "." ή "-" και δεν πρέπει να τελειώνει με "-"
+dhcpsettings.validation.invalid_ip = Μη έγκυρη διεύθυνση IP
+dhcpsettings.validation.invalid_mac = Μη έγκυρη διεύθυνση MAC. Πρέπει να περιέχει μόνο ψηφία ή/και γράμματα χωρισμένα με ένα από τα: ":", "." ή "-"
+dhcpsettings.validation.lease_time = Ο χρόνος μίσθωσης πρέπει να έχει οριστεί και να είναι έγκυρος
+dhcpsettings.validation.lease_unit = Η μονάδα μίσθωσης πρέπει να είναι δευτερόλεπτα, λεπτά, ώρες ή ημέρες
+dhcpsettings.validation.mac = Μία ή περισσότερες διπλότυπες διευθύνσεις MAC
+dhcpsettings.validation.lease_mac = Μία ή περισσότερες διπλότυπες διευθύνσεις MAC
+dhcpsettings.validation.lease_ip = Μία ή περισσότερες διπλότυπες διευθύνσεις IP
+dhcpsettings.validation.ntp = Η διεύθυνση του διακομιστή NTP πρέπει να είναι έγκυρη
+dhcpsettings.validation.starting_address = Η διεύθυνση έναρξης πρέπει να έχει οριστεί και να είναι έγκυρη
+dhcpsettings.validation.tftp = Option 66: Για το Endpoint Manager, ορίστε το Option 66 σε όνομα host ή διεύθυνση IP
+dhcpsettings.validation.wins = Η διεύθυνση WINS πρέπει να είναι έγκυρη
+dhcpsettings.wins = WINS
+dhcpsettings.wins.tooltip = Το Windows Internet Name Service (WINS) είναι υπηρεσία επίλυσης ονομάτων που αντιστοιχίζει ονόματα NetBIOS σε διευθύνσεις IP σε δίκτυα που χρησιμοποιούν NetBIOS over TCP/IP (NetBT). Ο κύριος σκοπός του WINS είναι η υποστήριξη πελατών με παλαιότερες εκδόσεις των Windows και εφαρμογών που χρησιμοποιούν NetBIOS.
+dhcp_server = Διακομιστής DHCP
+menu.dhcp_settings = {dhcp_server}
+module.dhcpsettings ={dhcp_server}
+menu.dhcp_server = {dhcp_server}
+dhcpsettings.interface.all = Όλες οι διεπαφές (προεπιλογή)
+dhcpsettings.interface = Διεπαφή δικτύου
+dhcpsettings.interface.tooltip = Η διεπαφή δικτύου στην οποία το dnsmasq θα παρέχει υπηρεσίες DHCP και DNS.
+dhcpsettings.dhcp-authoritative = Authoritative διακομιστής DHCP
+dhcpsettings.dhcp-authoritative.tooltip =
+    Ορίζει αυτή την παρουσία του dnsmasq ως τον κύριο διακομιστή DHCP για αυτό το δίκτυο. Επιτρέπει ταχύτερη εκχώρηση IP και διασφαλίζει ότι
+    οι πελάτες αποδεσμεύουν τις παλιές μισθώσεις. Ενεργοποιήστε το μόνο αν δεν υπάρχουν άλλοι ενεργοί διακομιστές DHCP (π.χ. ο router σας) σε αυτό το δίκτυο.

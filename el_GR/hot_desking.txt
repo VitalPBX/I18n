@@ -1,0 +1,74 @@
+hot_desking = Hot Desking
+hot_desking.channel_id = Κανάλι
+hot_desking.channel_id.tooltip = Κανάλι FXS για αυτή τη συσκευή.
+hot_desking.codecs = Codecs
+hot_desking.codecs.tooltip = Λίστα επιτρεπόμενων codecs. Η σειρά με την οποία εμφανίζονται οι codecs καθορίζει τη σειρά προτίμησής τους. Αν επιλέξετε τουλάχιστον έναν codec, θα δημιουργηθεί επίσης η παράμετρος "disallow=all".
+hot_desking.delete = Διαγραφή
+hot_desking.delete.tooltip = Είστε βέβαιοι ότι θέλετε να διαγράψετε αυτήν την εγγραφή %s;
+hot_desking.deny = Άρνηση
+hot_desking.deny.invalid = Η τιμή άρνησης δεν είναι έγκυρη. Πληκτρολογήστε διεύθυνση IP με μάσκα υποδικτύου. Μπορείτε να χρησιμοποιήσετε σημειογραφία CIDR. (Παράδειγμα: 192.168.40.38/16)
+hot_desking.deny.tooltip = Σε έναν ορισμό user/peer, μπορείτε να περιορίσετε την κίνηση από και προς αυτόν τον peer σε συγκεκριμένη IP ή δίκτυο. (Παράδειγμα: το deny=192.168.40.38/255.255.255.255 απορρίπτει την κίνηση από αυτήν τη διεύθυνση IP).
+hot_desking.dev_description = Περιγραφή συσκευής
+hot_desking.dev_description.tooltip = Σύντομη περιγραφή για την αναγνώριση αυτής της συσκευής.
+hot_desking.digit_map = Αντιστοίχιση ψηφίων
+hot_desking.digit_map.tooltip = Η αντιστοίχιση ψηφίων που θα χρησιμοποιείται για αυτή τη γραμμή.
+hot_desking.digium_phone_settings = Ρυθμίσεις τηλεφώνων Digium
+hot_desking.max_contacts = Μέγιστες επαφές
+hot_desking.max_contacts.tooltip = Μέγιστος αριθμός επαφών/συσκευών τηλεφώνου που μπορούν να συσχετιστούν με μια συσκευή PJSIP
+hot_desking.dtmfmode = Λειτουργία DTMF
+hot_desking.dtmfmode.auto.tooltip = Χρήση rfc2833|rfc4733 αν προσφέρεται, αλλιώς in-band
+hot_desking.dtmfmode.inband.tooltip = Inband ήχος (απαιτεί codec 64 kbit - alaw, ulaw)
+hot_desking.dtmfmode.info.tooltip = Μηνύματα SIP INFO (application/dtmf-relay)
+hot_desking.dtmfmode.shortinfo.tooltip = Μηνύματα SIP INFO (application/dtmf). (Μόνο SIP)
+hot_desking.dtmfmode.tooltip = Ορισμός της προεπιλεγμένης λειτουργίας DTMF για την αποστολή DTMF. Προεπιλογή rfc2833|rfc4733
+hot_desking.general = Γενικά
+hot_desking.language = Γλώσσα
+hot_desking.language.tooltip = Καθορίζει τη ρύθμιση γλώσσας που θα χρησιμοποιείται για αυτή τη συσκευή. Έτσι όλα τα ηχητικά μηνύματα του χρήστη θα αναπαράγονται στην επιλεγμένη γλώσσα, εφόσον η γλώσσα είναι εγκατεστημένη και υπάρχουν ηχητικά μηνύματα για αυτήν στον διακομιστή σας
+hot_desking.nat = NAT
+hot_desking.nat.auto_comedia.tooltip = Ορισμός της επιλογής comedia αν το Asterisk ανιχνεύσει NAT.
+hot_desking.nat.auto_force.tooltip = Ορισμός της επιλογής force_rport αν το Asterisk ανιχνεύσει NAT.
+hot_desking.nat.comedia.tooltip = Αποστολή των πολυμέσων στη θύρα από την οποία τα έλαβε το Asterisk, ανεξάρτητα από το πού ορίζει το SDP να σταλούν.
+hot_desking.nat.force.tooltip = Προσποίηση ότι υπήρχε παράμετρος rport ακόμη κι αν δεν υπήρχε.
+hot_desking.nat.no.tooltip = Καμία ειδική διαχείριση NAT πέρα από το RFC3581.
+hot_desking.nat.tooltip = Το NAT (Network Address Translation) είναι μια τεχνολογία που χρησιμοποιείται κυρίως από τείχη προστασίας και routers, ώστε πολλές συσκευές ενός LAN με "ιδιωτικές" διευθύνσεις IP να μοιράζονται μία δημόσια διεύθυνση IP. Ιδιωτική διεύθυνση IP είναι μια διεύθυνση που είναι προσβάσιμη μόνο από το εσωτερικό του LAN και όχι από το Internet εκτός του LAN.
+hot_desking.permit = Επιτρέπεται
+hot_desking.permit.invalid = Η τιμή επιτρεπόμενων δεν είναι έγκυρη. Πληκτρολογήστε διεύθυνση IP με μάσκα υποδικτύου. Μπορείτε να χρησιμοποιήσετε σημειογραφία CIDR. (Παράδειγμα: 192.168.40.38/16)
+hot_desking.permit.tooltip = Σε έναν ορισμό user/peer, μπορείτε να περιορίσετε την κίνηση από και προς αυτόν τον peer σε συγκεκριμένη IP ή δίκτυο. (Παράδειγμα: το permit=192.168.40.0/255.255.255.0 επιτρέπει την κίνηση από αυτό το δίκτυο).
+hot_desking.profile_id-fxs = Προφίλ
+hot_desking.profile_id-fxs.tooltip = Προφίλ ρυθμίσεων για συσκευές FXS
+hot_desking.profile_id-iax = Προφίλ
+hot_desking.profile_id-iax.tooltip = Προφίλ ρυθμίσεων για συσκευές IAX2
+hot_desking.profile_id-sip = Προφίλ
+hot_desking.profile_id-sip.tooltip = Προφίλ ρυθμίσεων για συσκευές SIP
+hot_desking.profile_id-pjsip = Προφίλ
+hot_desking.profile_id-pjsip.tooltip = Προφίλ ρυθμίσεων για συσκευές PJSIP
+hot_desking.ring_device = Κουδούνισμα συσκευής
+hot_desking.ring_device.tooltip = Καθορίζει αν οι εισερχόμενες κλήσεις θα κάνουν τη συσκευή να κουδουνίζει.
+hot_desking.secret = Κωδικός πρόσβασης
+hot_desking.secret.tooltip = Κωδικός πρόσβασης που σχετίζεται με αυτή τη συσκευή
+hot_desking.technology = Τεχνολογία
+hot_desking.technology.tooltip = Τύπος τεχνολογίας για αυτή τη συσκευή
+hot_desking.user = Χρήστης συσκευής
+hot_desking.user_unique.invalid = Ο χρήστης συσκευής υπάρχει ήδη
+hot_desking.user.invalid = Εισαγάγετε έγκυρο χρήστη συσκευής
+hot_desking.user.invalid.spaces = Ο χρήστης συσκευής δεν πρέπει να περιέχει κενά
+hot_desking.user.tooltip = Χρήστης για αυτή τη συσκευή.
+hot_desking.voicemail_uri = URI φωνητικού ταχυδρομείου
+hot_desking.voicemail_uri.tooltip = Αν το κουμπί Msgs του τηλεφώνου πρέπει να καλεί ένα SIP URI αντί να ανοίγει την εφαρμογή οπτικού φωνητικού ταχυδρομείου, αυτή η επιλογή καθορίζει ποιο URI θα καλεί το κουμπί Msgs. Ο ορισμός αυτής της επιλογής στην κύρια γραμμή ενός τηλεφώνου απενεργοποιεί το οπτικό φωνητικό ταχυδρομείο.
+menu.hot_desking = Hot Desking
+module.hot_desking = Hot Desking
+hot_desking.profile_id = Προφίλ
+hot_desking.profile_id.tooltip = Προφίλ με κοινές παραμέτρους για την επιλεγμένη τεχνολογία.
+hot_desking.generate_qr = Δημιουργία QR κινητού
+hot_desking.generate_qr.tooltip = Αν είναι ενεργό, θα μπορείτε να σαρώσετε τον κωδικό QR με την εφαρμογή <b>{0}</b>
+hot_desking.dispatchable_location = Τοποθεσία αποστολής βοήθειας
+hot_desking.dispatchable_location.tooltip =
+	Σας επιτρέπει να επιλέξετε ή να ορίσετε την τοποθεσία αποστολής βοήθειας για αυτή τη συσκευή. Αυτή η πληροφορία θα
+	συμπεριλαμβάνεται στις ειδοποιήσεις που αποστέλλονται όταν πραγματοποιείται κλήση έκτακτης ανάγκης από αυτή τη συσκευή.
+hot_desking.nat.default.tooltip = Λαμβάνει τις ρυθμίσεις NAT από τις γενικές ρυθμίσεις SIP  (Ρυθμίσεις >> Ρυθμίσεις τεχνολογιών >> Ρυθμίσεις SIP)
+hot_desking.vitxi_client = Πελάτης WebRTC
+hot_desking.vitxi_client.tooltip =
+	Αν είναι ενεργό, αυτή η συσκευή μπορεί να χρησιμοποιηθεί για την εφαρμογή WebRTC.
+hot_desking.dtmfmode.auto_info.tooltip = Το DTMF αποστέλλεται ως RFC 4733 αν το υποστηρίζει η άλλη πλευρά, αλλιώς ως SIP INFO. (Μόνο PJSIP)
+hot_desking.mobile_client = Πελάτης κινητού
+hot_desking.mobile_client.tooltip = Αν οριστεί σε Ναι, θα σας επιτρέπει να δημιουργήσετε κωδικό QR για τη ρύθμιση αυτού του endpoint με την εφαρμογή Connect.

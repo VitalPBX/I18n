@@ -1,0 +1,38 @@
+vpn_client = OpenVPN Client
+menu.vpn_client = {vpn_client}
+module.vpn_client = {vpn_client}
+vpn_client.general = {vitalpbx.general}
+vpn_client.upload_config = Μεταφόρτωση ρύθμισης
+vpn_client.update_config = Ενημέρωση ρύθμισης
+vpn_client.configuration = Ρύθμιση VPN
+vpn_client.configuration.tooltip = Σας επιτρέπει να μεταφορτώσετε τη ρύθμιση του OpenVPN Client σε μορφή TAR.
+vpn_client.connection_info = Πληροφορίες σύνδεσης
+vpn_client.status = Κατάσταση σύνδεσης
+vpn_client.status.tooltip = Εμφανίζει την τρέχουσα κατάσταση της σύνδεσης του OpenVPN Client.
+vpn_client.status.active = Συνδεδεμένο
+vpn_client.status.inactive = Αποσυνδεδεμένο
+vpn_client.server_ip = IP διακομιστή
+vpn_client.server_ip.tooltip =
+	Εμφανίζει την IP του διακομιστή OpenVPN.
+vpn_client.assigned_ip = Εκχωρημένη IP
+vpn_client.assigned_ip.tooltip = Εμφανίζει τη διεύθυνση IP που εκχώρησε ο διακομιστής OpenVPN σε αυτόν τον client.
+vpn_client.network_mask = Μάσκα δικτύου
+vpn_client.network_mask.tooltip = Μάσκα δικτύου
+vpn_client.enable = Ενεργοποίηση
+vpn_client.disable = Απενεργοποίηση
+vpn_client.no_file_selected = Δεν επιλέχθηκε αρχείο ρύθμισης
+vpn_client.no_valid_file = Δεν επιλέχθηκε έγκυρο αρχείο. Μεταφορτώστε ένα αρχείο tar.
+vpn_client.configuration_not_found = Δεν είναι δυνατή η ανάγνωση του αρχείου TAR που μεταφορτώθηκε
+vpn_client.configuration_not_found = Η ρύθμιση OpenVPN δεν βρέθηκε στο αρχείο TAR που μεταφορτώθηκε
+vpn_client.cannot_extract_configuration = Δεν είναι δυνατή η εξαγωγή της ρύθμισης που δόθηκε
+vpn_client.upload.success = Η ρύθμιση μεταφορτώθηκε με επιτυχία
+vpn_client.service.invalid_action = Προσπαθείτε να εκτελέσετε μη έγκυρη ενέργεια
+vpn_client.service.successfully_enabled = Το OpenVPN Client ενεργοποιήθηκε με επιτυχία
+vpn_client.service.successfully_disabled = Το OpenVPN Client απενεργοποιήθηκε με επιτυχία
+vpn_client.status.running = Εκτελείται
+vpn_client.status.stopped = Σταματημένο
+vpn_client.service_status = Κατάσταση υπηρεσίας
+vpn_client.service_status.tooltip =
+	Εμφανίζει την κατάσταση της υπηρεσίας. Μην τη συγχέετε με την κατάσταση σύνδεσης· η υπηρεσία μπορεί να εκτελείται
+	χωρίς απαραίτητα να είναι συνδεδεμένη με τον διακομιστή.
+vpn_client.connection_log = Αρχείο καταγραφής σύνδεσης

@@ -1,0 +1,15 @@
+speeddial = Ταχεία κλήση
+menu.speed_dialing = {speeddial}
+module.speeddial = {speeddial}
+menu.speeddial = {speeddial}
+speeddial.class_of_service_id = Κατηγορία υπηρεσίας
+speeddial.class_of_service_id.tooltip = Κατηγορία υπηρεσίας που θα χρησιμοποιείται για την κλήση αυτής της ταχείας κλήσης
+speeddial.description = Περιγραφή
+speeddial.description.tooltip = Όνομα που προσδιορίζει αυτή την ταχεία κλήση
+speeddial.dnumber = Αριθμός προορισμού
+speeddial.dnumber.tooltip = Αριθμός προς κλήση.
+speeddial.extension = Κωδικός ταχείας κλήσης
+speeddial.extension.invalid = Ο κωδικός ταχείας κλήσης δεν είναι έγκυρος. Χρησιμοποιήστε μόνο αριθμούς και το σύμβολο "*" (αστερίσκος).
+speeddial.extension.tooltip = Κωδικός για την ενεργοποίηση αυτής της ταχείας κλήσης. Ο κωδικός πρέπει να είναι μοναδικός στο σύστημα, δηλαδή να μη χρησιμοποιείται πουθενά αλλού στο σύστημα.
+speeddial.general = Γενικά
+speeddial.invalid.already_exists = Μη έγκυρος αριθμός ταχείας κλήσης {0}. Ο αριθμός χρησιμοποιείται από τη λειτουργική μονάδα {1}.

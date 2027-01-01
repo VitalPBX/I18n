@@ -1,0 +1,15 @@
+menu.http_server = Διακομιστής HTTP
+module.http_server = {menu.http_server}
+http_server.general = {vitalpbx.general}
+http_server.http_port = Θύρα HTTP
+http_server.http_port.help = Ορίζει από ποια θύρα θα είναι προσβάσιμο το GUI μέσω του πρωτοκόλλου HTTP.
+http_server.https_port = Θύρα HTTPS
+http_server.https_port.help = Ορίζει από ποια θύρα θα είναι προσβάσιμο το GUI μέσω του πρωτοκόλλου HTTPS.
+http_server.certificate = Πιστοποιητικό
+http_server.certificate.help = Ορίζει το πιστοποιητικό που θα χρησιμοποιείται όταν η πρόσβαση στο GUI γίνεται μέσω HTTPS. Από προεπιλογή χρησιμοποιείται το ενσωματωμένο πιστοποιητικό· αν θέλετε να χρησιμοποιήσετε άλλο, μεταβείτε στη μονάδα Πιστοποιητικά για να δημιουργήσετε ένα.
+http_server.https_enable = Ενεργοποίηση HTTPS
+http_server.https_enable.title = Αν είναι επιλεγμένο, το GUI θα είναι προσβάσιμο μέσω HTTPS. Ενεργό από προεπιλογή.
+http_server.permanent_redirect = Υποχρεωτικό HTTPS
+http_server.permanent_redirect.title = Αν είναι επιλεγμένο, όλη η κίνηση προς το πρωτόκολλο HTTP θα ανακατευθύνεται στο πρωτόκολλο HTTPS.
+http_server.native_cert = Ενσωματωμένο πιστοποιητικό (εγγενές)
+http_server.saved_but_not_configured = Οι αλλαγές αποθηκεύτηκαν, αλλά η διαμόρφωση δεν έχει εφαρμοστεί.

@@ -1,0 +1,30 @@
+dynamic_routing = Δυναμική δρομολόγηση
+menu.dynamic_routing = {dynamic_routing}
+module.dynamic_routing = {dynamic_routing}
+dynamic_routing.general = {vitalpbx.general}
+dynamic_routing.list = Λίστα
+dynamic_routing.et.hours =
+	[one] {0} ώρα
+	[other] {0} ώρες
+dynamic_routing.et.never = Ποτέ
+dynamic_routing.expiration_time = Χρόνος λήξης
+dynamic_routing.expiration_time.tooltip =
+	Σας επιτρέπει να ορίσετε για πόσο χρόνο θα διατηρούνται οι εγγραφές της λίστας δυναμικής δρομολόγησης, πριν
+	διαγραφούν αυτόματα
+dynamic_routing.digits_match = Αντιστοίχιση ψηφίων
+dynamic_routing.digits_match.tooltip =
+	Σας επιτρέπει να ορίσετε τον αριθμό των ψηφίων που θα εξάγονται από τον αριθμό του καλούντος (από δεξιά προς τα αριστερά), ώστε στη συνέχεια
+	να αναζητούνται αντιστοιχίες στη λίστα δυναμικής δρομολόγησης. Αν μείνει κενό, θα χρησιμοποιείται ολόκληρος ο αριθμός του καλούντος για την αναζήτηση
+	αντιστοιχιών
+dynamic_routing.delete_used_records = Διαγραφή χρησιμοποιημένων εγγραφών
+dynamic_routing.delete_used_records.tooltip =
+	Αν είναι επιλεγμένο, η εγγραφή θα διαγράφεται από τη λίστα δυναμικής δρομολόγησης όταν απαντηθεί η επανάκληση
+dynamic_routing.only_missed_calls = Διατήρηση μόνο αναπάντητων κλήσεων
+dynamic_routing.only_missed_calls.tooltip =
+	Αν είναι επιλεγμένο, μόνο οι (εξερχόμενες) κλήσεις που δεν απαντήθηκαν από τον καλούμενο θα αποθηκεύονται στη λίστα δυναμικής δρομολόγησης
+dynamic_routing.calldate = Ημερομηνία και ώρα κλήσης
+dynamic_routing.extension = Αριθμός εσωτερικού
+dynamic_routing.called = Καλούμενος αριθμός
+dynamic_routing.trunk = Trunk
+dynamic_routing.actions = Ενέργειες
+dynamic_routing.completed = Ολοκληρώθηκε

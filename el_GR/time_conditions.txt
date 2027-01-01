@@ -1,0 +1,45 @@
+menu.time_conditions = Χρονικές συνθήκες
+module.time_conditions = Χρονικές συνθήκες
+time_conditions = Χρονικές συνθήκες
+time_conditions.cancel = Άκυρο
+time_conditions.delete = Διαγραφή
+time_conditions.description = Περιγραφή
+time_conditions.description.tooltip = Σύντομη περιγραφή για την αναγνώριση αυτής της χρονικής συνθήκης.
+time_conditions.falsegoto = Προορισμός αν η ώρα δεν ταιριάζει %s
+time_conditions.general = Χρονικές συνθήκες
+time_conditions.modfalse = Λειτουργική μονάδα (δεν ταιριάζει)
+time_conditions.modtrue = Λειτουργική μονάδα (ταιριάζει)
+time_conditions.save = Αποθήκευση
+time_conditions.time_group_id = Χρονική ομάδα
+time_conditions.time_group_id.tooltip = Επιλέξτε μια χρονική ομάδα που έχει δημιουργηθεί στις Χρονικές ομάδες. Οι κλήσεις σε ώρες που ταιριάζουν θα αποστέλλονται στον αντίστοιχο προορισμό.
+time_conditions.truegoto = Προορισμός αν η ώρα ταιριάζει %s
+time_conditions.update = Ενημέρωση
+time_conditions.status = Κατάσταση
+time_conditions.status.tooltip = Σας επιτρέπει να παρακάμψετε την προεπιλεγμένη συμπεριφορά μιας χρονικής συνθήκης
+time_conditions.status.default = Προεπιλογή
+time_conditions.status.temporary_matched = Προσωρινά ταιριάζει
+time_conditions.status.temporary_unmatched = Προσωρινά δεν ταιριάζει
+time_conditions.status.permanently_matched = Μόνιμα ταιριάζει
+time_conditions.status.permanently_unmatched = Μόνιμα δεν ταιριάζει
+time_conditions.status.default.desc = Προεπιλεγμένη συμπεριφορά
+time_conditions.status.temporary_matched_unmatched = Προσωρινά ταιριάζει / δεν ταιριάζει
+time_conditions.status.temporary_matched_unmatched.desc =
+	Παρακάμπτει προσωρινά τη χρονική συνθήκη και στέλνει τις κλήσεις στον προορισμό «ταιριάζει/δεν ταιριάζει» μέχρι να παρέλθει το τρέχον χρονικό διάστημα.
+	Μετά από αυτό, η συμπεριφορά θα επιστρέψει στην προεπιλογή
+time_conditions.status.permanently_matched_unmatched = Μόνιμα ταιριάζει / δεν ταιριάζει
+time_conditions.status.permanently_matched_unmatched.desc =
+	Παρακάμπτει μόνιμα τη χρονική συνθήκη και στέλνει τις κλήσεις στον προορισμό «ταιριάζει/δεν ταιριάζει» μέχρι να αφαιρεθεί η παράκαμψη.
+time_conditions.blf_inverted = Αντεστραμμένο BLF
+time_conditions.blf_inverted.tooltip =
+	Από προεπιλογή η λυχνία BLF είναι πράσινη όταν η χρονική συνθήκη ταιριάζει και κόκκινη όταν δεν ταιριάζει. Αν ορίσετε
+	αυτή την επιλογή σε "yes", η συμπεριφορά θα είναι η αντίστροφη από την παραπάνω.
+time_conditions.hint = {nightmode.phone_hint}
+time_conditions.hint.tooltip = {nightmode.phone_hint.tooltip}
+time_conditions.code = {nightmode.code}
+time_conditions.code.tooltip = Κωδικός κλήσης για την εναλλαγή της κατάστασης της χρονικής συνθήκης από το τηλέφωνο.
+time_conditions.pin = PIN εξουσιοδότησης
+time_conditions.pin.tooltip = Προαιρετικός κωδικός πρόσβασης για την προστασία αυτής της χρονικής συνθήκης από τροποποίηση από μη εξουσιοδοτημένα άτομα.
+time_conditions.timezone = Ζώνη ώρας
+time_conditions.timezone.tooltip =
+	Επιτρέπει τον ορισμό της ζώνης ώρας που θα χρησιμοποιείται για την αντιστοίχιση της χρονικής ομάδας που σχετίζεται με αυτή τη χρονική συνθήκη. Αν οριστεί σε System,
+	θα λαμβάνεται η ζώνη ώρας του διακομιστή.

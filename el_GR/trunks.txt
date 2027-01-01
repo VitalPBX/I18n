@@ -1,0 +1,290 @@
+menu.trunks = Trunks
+module.trunks = Trunks
+trunks = Trunks
+trunks.advanced = Για προχωρημένους
+trunks.class_of_service_id = Κατηγορία υπηρεσίας
+trunks.class_of_service_id.tooltip = Κατηγορία υπηρεσίας για την πρόσβαση του trunk στο σχέδιο κλήσεων.
+trunks.codecs = Codecs
+trunks.codecs.tooltip = Λίστα επιτρεπόμενων codecs. Η σειρά με την οποία αναφέρονται τα codecs καθορίζει τη σειρά προτίμησής τους. Αν επιλέξετε τουλάχιστον ένα codec, θα δημιουργηθεί επίσης η παράμετρος "disallow=all".
+trunks.custom_settings = Προσαρμοσμένες ρυθμίσεις
+trunks.dahdi_trunk_parameters = Παράμετροι trunk DAHDi
+trunks.description = Περιγραφή
+trunks.description.tooltip = Σύντομη περιγραφή για την αναγνώριση αυτού του trunk
+trunks.device_for_incoming_calls = Συσκευή για εισερχόμενες κλήσεις (User)
+trunks.device_for_outgoing_calls = Συσκευή για εξερχόμενες κλήσεις (Peer)
+trunks.dialoptions = Επιλογές κλήσης
+trunks.dialoptions.tooltip = Παράμετροι επιλογών κλήσης
+trunks.dialstring = Συμβολοσειρά κλήσης
+trunks.disable = Απενεργοποίηση trunk
+trunks.disable.tooltip = Σας επιτρέπει να απενεργοποιήσετε αυτό το trunk ώστε να μην είναι προσβάσιμο.
+trunks.general = Γενικά
+trunks.group_id = Ομάδα καναλιών
+trunks.group_id.tooltip = Η ομάδα καναλιών που χρησιμοποιεί αυτό το trunk.
+trunks.group_mode = Τρόπος
+trunks.group_mode.tooltip = Τρόπος επιλογής των διαθέσιμων καναλιών.
+trunks.incoming_defaultuser = Απομακρυσμένο όνομα χρήστη
+trunks.incoming_defaultuser.tooltip = Όνομα χρήστη πιστοποίησης για τον απομακρυσμένο διακομιστή
+trunks.incoming_host = Host
+trunks.incoming_host.tooltip = Διεύθυνση του διακομιστή SIP που καλεί
+trunks.incoming_qualify = Qualify
+trunks.incoming_qualify.tooltip = Ελέγχει ότι είναι ενεργό
+trunks.incoming_remotesecret = Απομακρυσμένο μυστικό κλειδί
+trunks.incoming_remotesecret.tooltip = Μυστικό κλειδί πιστοποίησης για τον απομακρυσμένο διακομιστή
+trunks.incoming_secret = Τοπικό μυστικό κλειδί
+trunks.incoming_secret.tooltip = Μυστικό κλειδί που χρησιμοποιείται για τα αιτήματα πιστοποίησης από τον απομακρυσμένο διακομιστή.
+trunks.incoming_trunk = IAX Trunking
+trunks.incoming_trunk.tooltip = Επιτρέπει την αποστολή φωνής πολλών κλήσεων σε ένα πακέτο IAX. Μπορεί να μειώσει σημαντικά το απαιτούμενο εύρος ζώνης δικτύου.
+trunks.incoming_type = Πιστοποίηση IP
+trunks.incoming_type.tooltip = Αν είναι επιλεγμένο, επιτρέπει την πιστοποίηση των εισερχόμενων αιτημάτων με βάση τη διεύθυνση IP, επιπλέον της πιστοποίησης με όνομα χρήστη.
+trunks.incoming_username = Όνομα χρήστη
+trunks.incoming_username.duplicate = Το εισερχόμενο όνομα χρήστη υπάρχει ήδη (πρέπει να είναι μοναδικό)
+trunks.incoming_username.tooltip = Όνομα χρήστη που πρέπει να χρησιμοποιεί ο απομακρυσμένος διακομιστής για να επικοινωνήσει με αυτό το PBX. Είναι επίσης το όνομα της συσκευής που θα δημιουργηθεί.
+trunks.insecure = Insecure
+trunks.insecure.invite = Invite
+trunks.insecure.invite.tooltip = Να μην απαιτείται πιστοποίηση για τα εισερχόμενα INVITE
+trunks.insecure.not_used = Δεν χρησιμοποιείται
+trunks.insecure.port = Port
+trunks.insecure.port.tooltip = Επιτρέπει την αντιστοίχιση του peer με βάση τη διεύθυνση IP χωρίς αντιστοίχιση του αριθμού θύρας
+trunks.insecure.port_invite = Port, Invite
+trunks.insecure.port_invite.tooltip = Ο συνδυασμός αυτός παρέχει την ελάχιστη ασφάλεια, αφού δεν γίνεται έλεγχος θύρας ούτε πιστοποίηση για τα μηνύματα τύπου INVITE.
+trunks.insecure.tooltip = Επιτρέπει τη χαλάρωση της πιστοποίησης των εισερχόμενων αιτημάτων SIP.
+trunks.music_group_id = Μουσική αναμονής
+trunks.music_group_id.tooltip =
+    Αυτή η επιλογή καθορίζει ποια κλάση μουσικής αναμονής θα προτείνεται στο κανάλι του peer όταν μια εξερχόμενη κλήση τίθεται σε αναμονή.
+    Η ενεργοποίησή της παρακάμπτει τη ρύθμιση MOH που έχει οριστεί στις ρυθμίσεις για προχωρημένους του εσωτερικού για τις εξωτερικές εξερχόμενες κλήσεις.
+trunks.outgoing_defaultuser = Απομακρυσμένο όνομα χρήστη
+trunks.outgoing_defaultuser.tooltip = Όνομα χρήστη πιστοποίησης για τον απομακρυσμένο διακομιστή
+trunks.outgoing_fromdomain = From Domain
+trunks.outgoing_fromdomain.tooltip = Αντικαθιστά το τμήμα τομέα στο πεδίο κεφαλίδας "From". Ορισμένες φορές απαιτείται για σωστή πιστοποίηση στον απομακρυσμένο διακομιστή. Διαφορετικά, χρησιμοποιείται η τοπική διεύθυνση IP.
+trunks.outgoing_fromuser = From User
+trunks.outgoing_fromuser.tooltip = Αντικαθιστά το όνομα χρήστη SIP στο πεδίο κεφαλίδας "From". Ορισμένες φορές απαιτείται για σωστή πιστοποίηση στον απομακρυσμένο διακομιστή.
+trunks.outgoing_host = Απομακρυσμένος host
+trunks.outgoing_host.duplicate = Ο απομακρυσμένος host είναι υποχρεωτικός
+trunks.outgoing_host.tooltip = Διεύθυνση απομακρυσμένου διακομιστή
+trunks.outgoing_port = Απομακρυσμένη θύρα
+trunks.outgoing_port.tooltip = Ο αριθμός θύρας στην οποία θέλουμε να συνδεθούμε στην απομακρυσμένη πλευρά
+trunks.outgoing_qualify = Qualify
+trunks.outgoing_qualify.tooltip = Ελέγχει ότι είναι ενεργό
+trunks.outgoing_remotesecret = Απομακρυσμένο μυστικό κλειδί
+trunks.outgoing_remotesecret.tooltip = Μυστικό κλειδί πιστοποίησης για τον απομακρυσμένο διακομιστή
+trunks.outgoing_secret = Τοπικό μυστικό κλειδί
+trunks.outgoing_secret.tooltip = Μυστικό κλειδί που χρησιμοποιείται για τα αιτήματα πιστοποίησης από τον απομακρυσμένο διακομιστή.
+trunks.outgoing_trunk = IAX Trunking
+trunks.outgoing_trunk.tooltip = Επιτρέπει την αποστολή φωνής πολλών κλήσεων σε ένα πακέτο IAX. Μπορεί να μειώσει σημαντικά το απαιτούμενο εύρος ζώνης δικτύου.
+trunks.outgoing_type = Να επιτρέπονται εισερχόμενες κλήσεις
+trunks.outgoing_type.tooltip = Αν είναι επιλεγμένο, αυτή η συσκευή θα μπορεί επίσης να δέχεται κλήσεις.
+trunks.outgoing_username = Τοπικό όνομα χρήστη
+trunks.outgoing_username.duplicate = Το τοπικό όνομα χρήστη που δόθηκε υπάρχει ήδη (πρέπει να είναι μοναδικό)
+trunks.outgoing_username.tooltip = Όνομα χρήστη που πρέπει να χρησιμοποιεί ο απομακρυσμένος διακομιστής για να επικοινωνήσει με αυτό το PBX. Είναι επίσης το όνομα της συσκευής που θα δημιουργηθεί.
+trunks.overwrite_cid = Αντικατάσταση CID
+trunks.overwrite_cid.tooltip = Αντικατάσταση του Caller ID.
+trunks.register_flag = Χρήση προεπιλογής
+trunks.register_flag.tooltip = Χρήση της προεπιλεγμένης συμβολοσειράς εγγραφής
+trunks.register_string = Συμβολοσειρά εγγραφής
+trunks.restricted = Προεπιλογή trunk
+trunks.ringtimer = Χρόνος κουδουνίσματος
+trunks.ringtimer.tooltip = Χρόνος κουδουνίσματος του trunk
+trunks.technology = Τεχνολογία
+trunks.technology.iax2 = IAX2
+trunks.technology.sip = SIP
+trunks.technology.telephony = Τηλεφωνία
+trunks.technology.tooltip = Τεχνολογία trunk
+trunks.trkcustom.enabled = Ενεργό
+trunks.trkcustom.param = Παράμετρος
+trunks.trkcustom.type = Τύπος
+trunks.trkcustom.type.friend = Friend
+trunks.trkcustom.type.peer = Peer
+trunks.trkcustom.type.user = User
+trunks.trkcustom.value = Τιμή
+trunks.trunk_cid = CID trunk
+trunks.trunk_cid_number.invalid = Το CID του trunk δεν είναι έγκυρο. Επιτρέπονται μόνο *,#,+ και αριθμοί.
+trunks.trunk_cid.tooltip = Caller ID για αυτό το trunk.
+trunks.trunk_cid_name = Όνομα CID trunk
+trunks.trunk_cid_number = Αριθμός CID trunk
+trunks.cos.warning = Η ενέργεια που πρόκειται να εκτελέσετε μπορεί να δημιουργήσει ευπάθειες ασφαλείας. <b>Μη συνεχίσετε αν δεν είστε βέβαιοι ότι κατανοείτε τη λογική της κατηγορίας υπηρεσίας για τα trunks.</b>
+trunks.cos.warning.title = Προειδοποίηση
+trunks.cos.warning.confirm = Κατανοώ και επιβεβαιώνω
+trunks.cos.warning.cancel = Ακύρωση της αλλαγής μου
+trunks.dial_profile_id = Προφίλ κλήσης
+trunks.dial_profile_id.tooltip = Προφίλ με τις επιλογές κλήσης που χρησιμοποιούνται όταν καλείται αυτό το trunk.
+trunks.outgoing_username.invalid = Εισαγάγετε ένα έγκυρο όνομα συσκευής. Επιτρέπονται αλφαριθμητικοί χαρακτήρες με παύλα, κάτω παύλα και σύμβολο συν
+trunks.nat = NAT
+trunks.continue_on_busy = Συνέχεια όταν είναι κατειλημμένο
+trunks.continue_on_busy.tooltip =
+	Αναγκάζει την κλήση να συνεχίσει στο επόμενο ρυθμισμένο trunk όταν αυτό το trunk είναι κατειλημμένο. <br><br> <b>Σημείωση: </b> Η κλήση θα
+	συνεχίσει επίσης στο επόμενο trunk αν συμβεί οποιοδήποτε σφάλμα, ακόμη κι αν αυτό το πλαίσιο δεν είναι επιλεγμένο.
+trunks.validation.duplicated_outgoing_username = Το εξερχόμενο όνομα χρήστη που δόθηκε χρησιμοποιείται από άλλο trunk
+trunks.validation.duplicated_description = Η περιγραφή που δόθηκε χρησιμοποιείται από άλλο trunk
+trunks.validation.same_username = Το όνομα χρήστη για εξερχόμενες και εισερχόμενες κλήσεις είναι το ίδιο. Χρησιμοποιήστε διαφορετικό όνομα χρήστη στα δύο πεδία
+trunks.validation.duplicated_incoming_username = Το όνομα χρήστη στην ενότητα εισερχόμενων κλήσεων χρησιμοποιείται από άλλο trunk
+trunks.validation.no_outgoing_username = Δεν δόθηκε εξερχόμενο όνομα χρήστη
+trunks.validation.no_outgoing_host = Δεν δόθηκε εξερχόμενος host
+trunks.simultaneous_calls = Ταυτόχρονες κλήσεις
+trunks.simultaneous_calls.tooltip = Σας επιτρέπει να ορίσετε το πλήθος των ταυτόχρονων εξερχόμενων κλήσεων που επιτρέπονται για αυτό το trunk.
+trunks.plain_mode = Μετάβαση σε λειτουργία κειμένου
+trunks.visual_mode = Μετάβαση σε οπτική λειτουργία
+trunks.outgoing_settings = Παράμετροι Peer
+trunks.outgoing_settings.tooltip = Παράμετροι Peer που παρέχονται από τον πάροχο VoIP σας
+trunks.incoming_settings = Παράμετροι User
+trunks.incoming_settings.tooltip = Παράμετροι User που παρέχονται από τον πάροχο VoIP σας
+trunks.no_outgoing_settings = Δεν έχουν οριστεί εξερχόμενες ρυθμίσεις σε αυτό το trunk
+trunks.rules = Κανόνες επεξεργασίας αριθμών κλήσης
+trunks.rules.prepend = Προσθήκη προθέματος
+trunks.rules.prefix = Πρόθεμα
+trunks.rules.pattern = Μοτίβο
+trunks.rules.enabled = {trunks.trkcustom.enabled}
+trunks.get_did_from = Λήψη DID από
+trunks.get_did_from.to = To
+trunks.get_did_from.tooltip = Σας επιτρέπει να ορίσετε από ποια κεφαλίδα SIP θα εξάγεται ο αριθμός DID
+trunks.get_cid_from = Λήψη CID από
+trunks.get_cid_from.tooltip = Σας επιτρέπει να ορίσετε από ποια κεφαλίδα SIP θα εξάγονται τα στοιχεία Caller ID
+trunks.get_cid_from.from = From
+trunks.get_cid_from.contact = Contact
+trunks.outbound_registration_settings = Ρυθμίσεις εξερχόμενης εγγραφής
+trunks.outbound_registration = Απαιτείται εγγραφή
+trunks.outbound_registration.tooltip = Ορίζει αν απαιτείται εγγραφή στον απομακρυσμένο διακομιστή ή τον πάροχο VoIP
+trunks.auth_rejection_permanent = Μόνιμη απόρριψη πιστοποίησης
+trunks.auth_rejection_permanent.tooltip =
+	Αν αυτή η επιλογή είναι ενεργή και μια πρόκληση πιστοποίησης αποτύχει, δεν θα γίνει νέα προσπάθεια εγγραφής μέχρι
+	να επαναφορτωθούν οι ρυθμίσεις
+trunks.max_retries = Μέγιστες επαναλήψεις
+trunks.max_retries.tooltip = Μέγιστος αριθμός προσπαθειών εγγραφής
+trunks.expiration = Λήξη
+trunks.expiration.tooltip = Χρόνος λήξης των εγγραφών σε δευτερόλεπτα
+trunks.retry_interval = Διάστημα επανάληψης
+trunks.retry_interval.tooltip = Διάστημα σε δευτερόλεπτα μεταξύ των επαναλήψεων αν η εξερχόμενη εγγραφή δεν είναι επιτυχής
+trunks.forbidden_retry_interval = Διάστημα επανάληψης μετά από Forbidden
+trunks.forbidden_retry_interval.tooltip =
+	Ορίζει τον χρόνο αναμονής πριν από νέα προσπάθεια εγγραφής, μετά τη λήψη απάντησης 403 Forbidden.
+	Αν οριστεί 0, δεν θα γίνεται νέα προσπάθεια μετά τη λήψη απάντησης 403 Forbidden
+trunks.match = Match
+trunks.match.tooltip =
+	Η τιμή είναι λίστα διευθύνσεων IP ή ονομάτων host χωρισμένων με κόμμα. Στις διευθύνσεις IP μπορεί να προστεθεί μάσκα υποδικτύου.
+	Η μάσκα υποδικτύου μπορεί να γραφτεί είτε σε μορφή CIDR είτε σε δεκαδική μορφή με τελείες. Χωρίστε τη διεύθυνση IP και τη μάσκα υποδικτύου
+	με κάθετο ('/').
+trunks.general_conf  = Γενικές ρυθμίσεις
+trunks.transport = {profiles_pjsip_transport}
+trunks.transport.tooltip = Ρητή ρύθμιση transport που θα χρησιμοποιηθεί
+trunks.validation.pjsip.no_remote_credentials = Η εξερχόμενη εγγραφή έχει οριστεί ως υποχρεωτική, αλλά δεν έχει οριστεί το απομακρυσμένο όνομα χρήστη ή το απομακρυσμένο μυστικό κλειδί
+trunks.custom_dial_string = Συμβολοσειρά κλήσης %s
+trunks.custom_dial_string.tooltip =
+	Προσαρμοσμένη συμβολοσειρά κλήσης που χρησιμοποιείται κατά την κλήση μέσω αυτού του trunk. Χρησιμοποιήστε τη μεταβλητή $[EXTEN] στη θέση του αριθμού προς κλήση.
+	π.χ.: OH323/$[EXTEN]@10.0.1.200:10060
+trunks.validation.no_dial_string = Δεν δώσατε έγκυρη συμβολοσειρά κλήσης
+trunks.tenant_trunk = Tenant
+trunks.tenant_trunk.tooltip = Σας επιτρέπει να ορίσετε σε ποιον tenant θα δρομολογούνται οι κλήσεις που πραγματοποιούνται μέσω αυτού του trunk.
+trunks.validation.no_tenant = Δεν επιλέξατε έγκυρο tenant για αυτό το trunk
+trunks.max_reached = Φτάσατε τον μέγιστο επιτρεπόμενο αριθμό trunks
+trunks.custom_headers = Προσαρμοσμένες κεφαλίδες
+trunks.trkcustom.header = Κεφαλίδα
+trunks.profile_id = {hot_desking.profile_id}
+trunks.profile_id.tooltip = {hot_desking.profile_id.tooltip}
+trunks.dtmfmode = {hot_desking.dtmfmode}
+trunks.contacts = Contacts
+trunks.contacts.tooltip =
+	Μόνιμα contacts που εκχωρούνται σε ένα AoR. Μπορείτε να ορίσετε πολλές διευθύνσεις contact σε μορφή SIP URI. <br>
+	π.χ.: sip:198.51.100.1:5060
+trunks.validation.pjsip.no_outgoing_host = Η παράμετρος εγγραφής είναι ενεργή, αλλά δεν έχει δοθεί η παράμετρος απομακρυσμένου host
+trunks.client_uri = Client URI
+trunks.client_uri.tooltip =
+	Αυτή είναι η διεύθυνση εγγραφής (address-of-record) για την εξερχόμενη εγγραφή (δηλαδή το URI στην κεφαλίδα To του REGISTER).
+	Για εγγραφή σε ITSP, το SIP URI του client μπορεί να χρειάζεται να αποτελείται από όνομα ή αριθμό λογαριασμού και το όνομα host
+	του registrar του παρόχου, π.χ. <b>sip:1234567890@sip.example.com</b>. Αυτό μπορεί να διαφέρει μεταξύ παρόχων.<br><br>
+	Για εγγραφή σε γενικούς registrars, το SIP URI του client εξαρτάται από τις λεπτομέρειες του δικτύου και τη ρύθμιση
+	του registrar.
+trunks.server_uri = Server URI
+trunks.server_uri.tooltip =
+	Αυτό είναι το URI στο οποίο βρίσκεται ο registrar όπου αποστέλλεται το εξερχόμενο REGISTER. Αυτό το URI χρησιμοποιείται ως request URI
+	του εξερχόμενου αιτήματος REGISTER από το Asterisk. <br><br>Για εγγραφή σε ITSP, η ρύθμιση συχνά είναι απλώς ο
+	τομέας του registrar, π.χ. <b>sip:sip.example.com</b>.
+trunks.validation.pjsip.no_contacts =
+	Δεν έχουν οριστεί contacts ούτε host. Όταν δεν ορίζονται contacts, πρέπει να δώσετε απομακρυσμένο host για τη δημιουργία του προεπιλεγμένου contact URI
+trunks.contact_user = Contact User
+trunks.contact_user.tooltip =
+	ορίζει το τμήμα χρήστη του SIP URI στην κεφαλίδα SIP Contact· αυτό επηρεάζει το εσωτερικό στο οποίο φτάνει η κλήση στο dialplan όταν
+	η απομακρυσμένη πλευρά σας καλεί σε αυτή την εγγραφή.
+trunks.overwrite_cid.yes = {trunk_group.overwrite_cid.yes}
+trunks.overwrite_cid.no = {trunk_group.overwrite_cid.no}
+trunks.overwrite_cid.if_not_provided = {trunk_group.overwrite_cid.if_not_provided}
+trunks.overwrite_cid.yes.tooltip = Αναγκάζει την αντικατάσταση του CID με τις παραμέτρους CID που έχουν οριστεί σε αυτό το trunk
+trunks.overwrite_cid.no.tooltip = {trunk_group.overwrite_cid.no.tooltip}
+trunks.overwrite_cid.if_not_provided.tooltip = {trunk_group.overwrite_cid.if_not_provided.tooltip}
+trunks.none = -- Κανένα --
+trunks.qualify_frequency = {profiles_pjsip_qualify_frequency}
+trunks.qualify_frequency.tooltip = {profiles_pjsip_qualify_frequency_tooltip}
+trunks.qualify_timeout = {profiles_pjsip_qualify_timeout}
+trunks.qualify_timeout.tooltip = {profiles_pjsip_qualify_timeout_tooltip}
+trunks.outbound_proxy = {profiles_pjsip_outbound_proxy}
+trunks.outbound_proxy.tooltip = {profiles_pjsip_outbound_proxy_tooltip}
+trunks.fax_settings = Ρυθμίσεις φαξ
+trunks.t38_udptl_ec = Μέθοδος διόρθωσης σφαλμάτων
+trunks.t38_udptl_ec.tooltip = Μέθοδος διόρθωσης σφαλμάτων T.38 UDPTL
+trunks.t38_udptl_ec.none = {none}
+trunks.t38_udptl_ec.none.info = Να μη χρησιμοποιείται διόρθωση σφαλμάτων.
+trunks.t38_udptl_ec.fec = FEC
+trunks.t38_udptl_ec.fec.info =Να χρησιμοποιείται προωθητική διόρθωση σφαλμάτων (FEC).
+trunks.t38_udptl_ec.redundancy = Πλεονασμός
+trunks.t38_udptl_ec.redundancy.info = Να χρησιμοποιείται διόρθωση σφαλμάτων με πλεονασμό.
+trunks.t38_udptl_maxdatagram = Μέγιστο datagram
+trunks.t38_udptl_maxdatagram.tooltip =
+	Μέγιστο μέγεθος datagram T.38 UDPTL. Αυτή η επιλογή μπορεί να οριστεί για να παρακάμψει το μέγιστο datagram ενός απομακρυσμένου endpoint
+	σε endpoints που δεν λειτουργούν σωστά.
+trunks.fax_detect_timeout = Χρονικό όριο ανίχνευσης
+trunks.fax_detect_timeout.tooltip =
+	Η επιλογή καθορίζει μετά από πόσα δευτερόλεπτα από την έναρξη της κλήσης απενεργοποιείται η επιλογή fax_detect για την κλήση. Αν
+	οριστεί η τιμή μηδέν, το χρονικό όριο απενεργοποιείται.
+trunks.t38_udptl = T.38 UDPTL
+trunks.t38_udptl.tooltip =
+	Αν οριστεί σε yes, ενεργοποιείται η υποστήριξη T.38 UDPTL και τα αιτήματα διαπραγμάτευσης T.38 γίνονται δεκτά και αναμεταδίδονται.
+trunks.fax_detect = Ανίχνευση φαξ
+trunks.fax_detect.tooltip = Αν είναι ενεργή η ανίχνευση τόνου CNG
+trunks.t38_udptl_nat = T.38 UDPTL NAT
+trunks.t38_udptl_nat.tooltip = Αν είναι ενεργή η υποστήριξη NAT στις συνεδρίες UDPTL
+trunks.t38_udptl_ipv6 = T.38 UDPTL IPv6
+trunks.t38_udptl_ipv6.tooltip = Αν χρησιμοποιείται IPv6 για τις συνεδρίες UDPTL
+trunks.max_contacts.tooltip =
+	Μέγιστος αριθμός contacts που μπορούν να συσχετιστούν με αυτό το AoR. Η τιμή αυτή δεν επηρεάζει τον αριθμό των contacts που
+	μπορούν να προστεθούν με την επιλογή "contact". Περιορίζει μόνο τα contacts που προστίθενται μέσω εξωτερικής αλληλεπίδρασης, όπως η εγγραφή.
+trunks.disable_hangup_audios = Απενεργοποίηση ηχητικών τερματισμού
+trunks.disable_hangup_audios.tooltip =
+	Αν οριστεί σε yes, απενεργοποιούνται τα ηχητικά που αναπαράγονται ανάλογα με την αιτία τερματισμού. Η ενεργοποίηση αυτής της επιλογής είναι χρήσιμη
+	σε περιβάλλοντα όπου το PBX χρησιμοποιείται για διαμετακόμιση κλήσεων.
+trunks.dial_prefix = Πρόθεμα κλήσης
+trunks.dial_prefix.tooltip = Αν οριστεί, το πρόθεμα θα προστίθεται μπροστά σε κάθε αριθμό που καλείται μέσω αυτού του trunk.
+trunks.identify_by = Αναγνώριση με βάση
+trunks.identify_by.tooltip =
+	Τα endpoints και τα AoR μπορούν να αναγνωρίζονται με πολλούς τρόπους. Αυτή η επιλογή είναι λίστα με τις μεθόδους αναγνώρισης του endpoint.
+	Αν δεν επιλεγεί καμία, θα χρησιμοποιούνται από προεπιλογή το "Όνομα χρήστη" και η "IP".
+trunks.identify_by.username = Όνομα χρήστη
+trunks.identify_by.ip = IP
+trunks.identify_by.auth_username = Όνομα χρήστη πιστοποίησης
+trunks.identify_by.header = Κεφαλίδα
+trunks.identify_by.username.tooltip = Αναγνώριση με βάση το όνομα χρήστη και τον τομέα των κεφαλίδων From ή To.
+trunks.identify_by.ip.tooltip = Αναγνώριση με βάση τη διεύθυνση IP προέλευσης.
+trunks.identify_by.auth_username.tooltip = Αναγνώριση με βάση το όνομα χρήστη και το realm της κεφαλίδας Authorization.
+trunks.identify_by.header.tooltip = Αναγνώριση με βάση την τιμή μιας ρυθμισμένης κεφαλίδας SIP.
+trunks.match_header = Match Header
+trunks.match_header.tooltip =
+	Κεφαλίδα SIP της οποίας η τιμή χρησιμοποιείται για αντιστοίχιση. Τα αιτήματα SIP που περιέχουν την κεφαλίδα με την καθορισμένη τιμή
+	θα αντιστοιχίζονται στο καθορισμένο endpoint. Η κεφαλίδα πρέπει να δηλώνεται με <b>:</b>, όπως στο <b>match_header = SIPHeader: value</b>.
+	Η τιμή της κεφαλίδας SIP μπορεί να είναι κανονική έκφραση (regex) αν έχει τη μορφή <b>/ regex/</b>.
+	Έχετε υπόψη ότι η χρήση regex είναι απαιτητική σε πόρους, οπότε βεβαιωθείτε ότι χρειάζεστε πραγματικά regex για την αντιστοίχιση του endpoint σας.
+profiles_pjsip_transport_tls-ms-teams = TLS + MS Teams
+trunks.record = {vitalpbx.record}
+trunks.record.tooltip = Αν οριστεί σε yes, θα καταγράφονται όλες οι κλήσεις που χρησιμοποιούν αυτό το trunk. Ισχύει μόνο για τις εξερχόμενες κλήσεις.
+trunks.validation.ext_device_duplicated = Το όνομα χρήστη trunk "{0}" χρησιμοποιείται ήδη από τη συσκευή εσωτερικού "{1}".
+trunks.contact_header = Κεφαλίδα Contact
+trunks.contact_header.tooltip = Στα εξερχόμενα αιτήματα, επιβάλλει αυτή την τιμή στο τμήμα χρήστη της κεφαλίδας Contact.
+trunks.trust_id_inbound = Trust ID Inbound
+trunks.trust_id_inbound.tooltip =
+    Αυτή η επιλογή καθορίζει αν το Asterisk θα αποδέχεται στοιχεία ταυτότητας από το endpoint μέσω κεφαλίδων όπως η P-Asserted-Identity ή η Remote-Party-ID.
+    Ισχύει τόσο για κλήσεις που προέρχονται από το endpoint όσο και για κλήσεις που προέρχονται από το Asterisk. Αν οριστεί σε no, θα χρησιμοποιείται πάντα το ρυθμισμένο Caller ID ως
+    ταυτότητα του endpoint.
+trunks.trust_id_outbound = Trust ID Outbound
+trunks.trust_id_outbound.tooltip = Όταν οριστεί σε "Ναι", τα ιδιωτικά στοιχεία ταυτότητας (PAI & RPI) θα αποστέλλονται στον πάροχο κατά την πραγματοποίηση ανώνυμων κλήσεων.
+trunks.inband_progress = Inband Progress
+trunks.inband_progress.tooltip = Όταν οριστεί σε "Ναι", το σύστημα θα υποδεικνύει το κουδούνισμα με inband progress.
+trunks.validation.pjsip.invalid_client_uri = Το "Client URI" που δόθηκε δεν είναι έγκυρο. Η μορφή πρέπει να είναι "sip:1234567890@sip.example.com."
+trunks.validation.pjsip.invalid_server_uri = Το "Server URI" που δόθηκε δεν είναι έγκυρο. Η μορφή πρέπει να είναι "sip:sip.example.com."
+trunks.validation.pjsip.invalid_contact = Το contact "{0}" έχει μη έγκυρη μορφή. Η μορφή πρέπει να είναι "sip:sip.example.com."
+trunks.validation.pjsip.invalid_match = Η τιμή "{0}" του πεδίου "Match" δεν είναι έγκυρη. Πρέπει να δώσετε έγκυρη IP/τομέα.

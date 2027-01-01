@@ -1,0 +1,52 @@
+menu.dynamic_destinations = Δυναμικοί προορισμοί
+dynamic_destinations = {menu.dynamic_destinations}
+module.dynamic_destinations = {menu.dynamic_destinations}
+dynamic_destinations.general = {vitalpbx.general}
+dynamic_destinations.condition = Απόκριση
+dynamic_destinations.destination = Προορισμός
+dynamic_destinations.enabled = Ενεργό
+dynamic_destinations.description = Περιγραφή {0}
+dynamic_destinations.description.tooltip = Σύντομη περιγραφή για αυτό το στοιχείο
+dynamic_destinations.host = Host {0}
+dynamic_destinations.host.tooltip = Σας επιτρέπει να ορίσετε το host ή τη διεύθυνση IP όπου βρίσκεται το script
+dynamic_destinations.path = Διαδρομή {0}
+dynamic_destinations.path.tooltip = Όνομα του script που θα εκτελεστεί
+dynamic_destinations.query_string = Query string
+dynamic_destinations.query_string.tooltip =
+	Σειρά παραμέτρων που θα αποστέλλονται ως μέρος του script.
+	Η ειδική τιμή ορίσματος <b>[CIDNUM]</b> θα αντικαθίσταται από τον αριθμό CID του καλούντος.
+	<br><br> Παράδειγμα: <br> <b>caller_num=[CIDNUM]&ctype=vip</b>
+dynamic_destinations.port = {cid_lookup.port}
+dynamic_destinations.port.tooltip = {cid_lookup.port.tooltip}
+dynamic_destinations.auth_user = {cid_lookup.user}
+dynamic_destinations.auth_user.tooltip = {cid_lookup.user.tooltip}
+dynamic_destinations.auth_password = {cid_lookup.password}
+dynamic_destinations.auth_password.tooltip = {cid_lookup.password.tooltip}
+dynamic_destinations.secure = {cid_lookup.secure}
+dynamic_destinations.secure.tooltip = {cid_lookup.secure.tooltip}
+dynamic_destinations.default_destination = Προεπιλεγμένος προορισμός {0}
+dynamic_destinations.default_destination.tooltip = Προορισμός που θα εκτελείται σε περίπτωση λήψης μη ορισμένης απόκρισης
+dynamic_destinations.destinations = Προορισμοί
+dynamic_destinations.destinations.title = Προορισμοί που θα εκτελούνται ανάλογα με την απόκριση που λαμβάνεται μετά την εκτέλεση του script
+dynamic_destinations.mod_dest = Μονάδα προεπιλεγμένου προορισμού
+dynamic_destinations.conditions.empty = Δεν έχουν οριστεί έγκυροι προορισμοί
+dynamic_destinations.type  = Τύπος πηγής
+dynamic_destinations.type.tooltip = Τύπος πηγής που θα χρησιμοποιηθεί
+dynamic_destinations.type.option.api = URL
+dynamic_destinations.type.option.mysql = {cid_lookup.source.option.mysql}
+dynamic_destinations.database = Βάση δεδομένων {0}
+dynamic_destinations.database.tooltip = {cid_lookup.database.tooltip}
+dynamic_destinations.query = Ερώτημα {0}
+dynamic_destinations.query.tooltip =
+	Ερώτημα προς εκτέλεση. Το ειδικό token <b>[CIDNUM]</b> θα αντικαθίσταται από τον αριθμό του καλούντος. π.χ.:
+	<b> SELECT 'VIP_CUSTOMER' as `response` FROM `customers` WHERE `number` = '[CIDNUM]' </b>
+dynamic_destinations.mysql_password = Κωδικός πρόσβασης
+dynamic_destinations.mysql_password.tooltip = {cid_lookup.mysql_password.tooltip}
+dynamic_destinations.mysql_host = Host {0}
+dynamic_destinations.mysql_host.tooltip = {cid_lookup.mysql_host.tooltip}
+dynamic_destinations.mysql_username = Όνομα χρήστη {0}
+dynamic_destinations.mysql_username.tooltip = {cid_lookup.username.tooltip}
+dynamic_destinations.validation.no_valid_host = {cid_lookup.validation.no_valid_host}
+dynamic_destinations.validation.no_valid_port = {cid_lookup.validation.no_valid_port}
+dynamic_destinations.timeout = {cid_lookup.timeout}
+dynamic_destinations.timeout.tooltip = {cid_lookup.timeout.tooltip}

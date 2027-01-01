@@ -1,0 +1,36 @@
+module.domotic_units = Μονάδες
+domotic_units.menu = {module.domotic_units}
+domotic_units.show_menu = Εμφάνιση μενού μονάδων
+
+domotic_units.general.tab = {vitalpbx.general}
+
+domotic_units.model_id = Μοντέλο
+domotic_units.model_id.help = Σας επιτρέπει να επιλέξετε τον τύπο της έξυπνης μονάδας.
+domotic_units.description = Περιγραφή
+domotic_units.description.help = Σύντομη περιγραφή για την αναγνώριση αυτής της μονάδας.
+domotic_units.ip_address = Διεύθυνση IP
+domotic_units.ip_address.help = Η διεύθυνση IP για την αποστολή/λήψη αιτημάτων.
+domotic_units.port = Θύρα
+domotic_units.port.help = Μέρος της διεύθυνσης. Ορίστε την αν απαιτείται.
+
+domotic_units.validation.empty_model = Το μοντέλο της μονάδας είναι υποχρεωτικό
+domotic_units.validation.empty_desc = Η περιγραφή είναι υποχρεωτική
+domotic_units.validation.empty_ip = Η διεύθυνση IP είναι υποχρεωτική
+domotic_units.validation.invalid_ip = Ορίστηκε μη έγκυρη διεύθυνση IP
+domotic_units.validation.invalid_port = Ορίστηκε μη έγκυρη θύρα
+domotic_units.validation.invalid_model = Δόθηκε μη έγκυρο μοντέλο μονάδας
+
+domotic_units.delete = {vitalpbx.delete}
+domotic_units.delete.message = Είστε βέβαιοι ότι θέλετε να διαγράψετε αυτή τη μονάδα;
+
+domotic_units.save.btn = {vitalpbx.save}
+domotic_units.sync.btn = Συγχρονισμός
+domotic_units.update.btn = {vitalpbx.update}
+domotic_units.delete.btn = {vitalpbx.delete}
+domotic_units.cancel.btn = {vitalpbx.cancel}
+
+domotic_units.sync_error = Αποτυχία συγχρονισμού
+domotic_units.sync_error.msg = Ο συγχρονισμός απέτυχε
+
+domotic_units.sync_success = Επιτυχής συγχρονισμός
+domotic_units.sync_success.msg = Ο συγχρονισμός ολοκληρώθηκε με επιτυχία

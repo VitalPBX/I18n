@@ -1,0 +1,13 @@
+menu.custom_contexts = Προσαρμοσμένα contexts
+module.custom_contexts = Προσαρμοσμένα contexts
+custom_contexts.description = Περιγραφή
+custom_contexts.description.help = Σύντομη περιγραφή για την αναγνώριση αυτού του προσαρμοσμένου context
+custom_contexts.context = Context
+custom_contexts.context.help = Όνομα του προσαρμοσμένου context που δημιουργήσατε εσείς.
+custom_contexts.extension = Extension
+custom_contexts.extension.help = Η προτεραιότητα που ορίζεται στο προσαρμοσμένο context σας.
+custom_contexts.priority = Προτεραιότητα
+custom_contexts.priority.priority = Η προτεραιότητα από την οποία θα ξεκινήσει η κλήση.
+custom_contexts.dest = Προορισμός
+custom_contexts.max_custom_contexts = Δεν μπορείτε να δημιουργήσετε περισσότερα από ένα προσαρμοσμένα contexts. Αγοράστε άδεια χρήσης για να δημιουργείτε απεριόριστα προσαρμοσμένα contexts.
+custom_contexts.general = {vitalpbx.general}

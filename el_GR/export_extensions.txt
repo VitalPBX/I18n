@@ -1,0 +1,10 @@
+menu.export_extensions = Εξαγωγή εσωτερικών
+module.export_extensions = Εξαγωγή εσωτερικών
+export_extensions = Εξαγωγή εσωτερικών
+export_extensions.add_extension = Προσθήκη εσωτερικών
+export_extensions.extensions = Εσωτερικά
+export_extensions.export_extensions.tooltip = Εσωτερικά προς εξαγωγή
+export_extensions.export_extensions = Εξαγωγή εσωτερικών
+export_extensions.general = Γενικά
+export_extensions.no_extensions_selected = Δεν έχουν επιλεγεί εσωτερικά
+export_extensions.select_extensions = Επιλέξτε εσωτερικά για εξαγωγή

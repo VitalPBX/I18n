@@ -1,0 +1,16 @@
+app_keys = Κλειδιά εφαρμογών
+menu.app_keys = {app_keys}
+module.app_keys = {app_keys}
+app_keys.general = {vitalpbx.general}
+app_keys.description = Περιγραφή
+app_keys.description.tooltip = Σύντομη περιγραφή της εφαρμογής σας
+app_keys.enabled = Ενεργό
+app_keys.enabled.tooltip = Ορίζει αν αυτό το κλειδί εφαρμογής είναι ενεργό ή όχι
+app_keys.key = Κλειδί
+app_keys.key.tooltip = Κλειδί που χρησιμοποιείται για την πιστοποίηση εφαρμογών τρίτων
+app_keys.tenant = Tenant
+app_keys.tenant.tooltip =
+	Σας επιτρέπει να ορίσετε ποιος tenant θα συσχετιστεί με αυτό το κλειδί API, ώστε όταν κάποιος χρησιμοποιεί αυτό το κλειδί
+	να λαμβάνει μόνο δεδομένα που σχετίζονται με τον εκχωρημένο tenant. Ωστόσο, αν οριστεί σε "Οποιοσδήποτε tenant", θα μπορείτε να ανακτάτε πληροφορίες
+	οποιουδήποτε tenant, δίνοντας απλώς το ID ή τη διαδρομή του tenant σε κάθε αίτημα.
+app_keys.all = -- Οποιοσδήποτε tenant --

@@ -1,0 +1,21 @@
+ms_teams = Microsoft Teams
+menu.ms_teams = {ms_teams}
+module.ms_teams = {ms_teams}
+ms_teams.allowed_numbers = Επιτρεπόμενοι αριθμοί
+ms_teams.csv = CSV
+ms_teams.csv.tooltip = CSV με τη λίστα των αριθμών που επιτρέπεται να λαμβάνουν/πραγματοποιούν κλήσεις από/προς το MS Teams.
+ms_teams.general = {vitalpbx.general}
+ms_teams.description = Περιγραφή
+ms_teams.description.tooltip = Όνομα ή περιγραφή του αριθμού MS Teams.
+ms_teams.number = Αριθμός
+ms_teams.number.tooltip = Αριθμός στην ίδια μορφή με την οποία αποστέλλεται ή λαμβάνεται από/προς το MS Teams.
+ms_teams.import = Εισαγωγή
+ms_teams.add_number = Προσθήκη αριθμού
+ms_teams.edit_number = Επεξεργασία αριθμού
+ms_teams.csv.missing_columns = Δεν έχετε δώσει τη στήλη αριθμού.
+ms_teams.validation.no_number = Δεν έχετε δώσει έγκυρο αριθμό.
+ms_teams.validation.duplicated_number = Ο αριθμός που προσπαθείτε να προσθέσετε υπάρχει ήδη.
+ms_teams.numbers_imported =
+	[one] Εισήχθη ένα στοιχείο.
+    [other] Εισήχθησαν {0} στοιχεία.
+ms_teams.validation.max_numbers_reached = Η τρέχουσα άδεια χρήσης σας επιτρέπει να προσθέσετε μόνο {0} στοιχεία, επομένως δεν μπορείτε να προσθέσετε άλλα.

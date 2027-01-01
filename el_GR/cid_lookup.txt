@@ -1,0 +1,57 @@
+module.cid_lookup = Αναζήτηση CID
+menu.cid_lookup = {module.cid_lookup}
+cid_lookup.general = {vitalpbx.general}
+cid_lookup.description = Περιγραφή {0}
+cid_lookup.description.tooltip = Μια σύντομη περιγραφή για την αναγνώριση αυτής της αναζήτησης CID
+cid_lookup.source = Πηγή {0}
+cid_lookup.source.tooltip = Ορίζει τη μέθοδο λήψης του ονόματος CID ενός εισερχόμενου καλούντος
+cid_lookup.source.option.opencnam = OpenCNAM
+cid_lookup.source.option.api = HTTP/HTTPS
+cid_lookup.source.option.phonebook = Τηλεφωνικός κατάλογος
+cid_lookup.opencnam.sid = SID {0}
+cid_lookup.opencnam.sid.tooltip = OpenCNAM SID
+cid_lookup.opencnam.token = Token {0}
+cid_lookup.opencnam.token.tooltip = OpenCNAM Token
+cid_lookup.host = Host {0}
+cid_lookup.host.tooltip = Ορίζει τον host του API στον οποίο θα γίνεται το αίτημα
+cid_lookup.port = Θύρα
+cid_lookup.port.tooltip = Ορίζει τη θύρα στην οποία θα γίνεται το αίτημα. Προεπιλογή 80 για αιτήματα HTTP και 443 για αιτήματα HTTPS
+cid_lookup.user = Χρήστης αυθεντικοποίησης
+cid_lookup.user.tooltip = Ορίζει τον χρήστη για την αυθεντικοποίηση του αιτήματος HTTP/HTTPS
+cid_lookup.password = Κωδικός αυθεντικοποίησης
+cid_lookup.password.tooltip = Ορίζει τον κωδικό πρόσβασης για την αυθεντικοποίηση του αιτήματος HTTP/HTTPS
+cid_lookup.path = Διαδρομή
+cid_lookup.path.tooltip = Ορίζει το όνομα του αρχείου script που θα εκτελείται στο αίτημα. Παράδειγμα: <b>cid_lookup.php</b>
+cid_lookup.arguments = Query string
+cid_lookup.arguments.tooltip =
+	Ορίζει τα ορίσματα που απαιτούνται για την εκτέλεση του script.
+	η ειδική τιμή ορίσματος <b>[CIDNUM]</b> θα αντικατασταθεί από τον αριθμό CID του καλούντος.
+	<br><br> Παράδειγμα: <br> <b>caller_num=[CIDNUM]&ctype=vip</b>
+cid_lookup.secure = Ασφαλές
+cid_lookup.secure.tooltip = Αν είναι επιλεγμένο, το αίτημα θα γίνεται μέσω HTTPS, διαφορετικά θα γίνεται μέσω HTTP
+cid_lookup.validation.no_description = Δεν έχει δοθεί περιγραφή.
+cid_lookup.validation.invalid_source = Έχει δοθεί μη έγκυρος τύπος πηγής.
+cid_lookup.validation.no_valid_host = Έχει δοθεί μη έγκυρο όνομα host ή διεύθυνση IP.
+cid_lookup.validation.no_valid_port = Έχει δοθεί μη έγκυρος αριθμός θύρας.
+cid_lookup.validation.no_sid = Δεν έχει δοθεί το SID.
+cid_lookup.validation.no_token = Δεν έχει δοθεί το Token.
+cid_lookup.source.option.mysql = MySQL
+cid_lookup.mysql_host.tooltip = MySQL Host
+cid_lookup.database = Βάση δεδομένων {0}
+cid_lookup.database.tooltip = Βάση δεδομένων MySQL
+cid_lookup.username = Όνομα χρήστη {0}
+cid_lookup.username.tooltip = Όνομα χρήστη για την αυθεντικοποίηση στη MySQL
+cid_lookup.mysql_password = Κωδικός πρόσβασης
+cid_lookup.mysql_password.tooltip = Κωδικός πρόσβασης για την αυθεντικοποίηση στη MySQL
+cid_lookup.query = Ερώτημα {0}
+cid_lookup.query.tooltip =
+	Ερώτημα προς εκτέλεση. Το ειδικό token <b>[CIDNUM]</b> θα αντικατασταθεί από τον αριθμό του καλούντος. π.χ.:
+	<b> SELECT `name` FROM `customers` WHERE `number` = '[CIDNUM]' </b>
+cid_lookup.validation.no_database = Δεν έχει δοθεί όνομα βάσης δεδομένων
+cid_lookup.validation.no_query = Δεν έχει δοθεί ερώτημα
+cid_lookup.validation.no_mysql_username = Δεν έχει δοθεί όνομα χρήστη
+cid_lookup.phonebook = Τηλεφωνικός κατάλογος {0}
+cid_lookup.phonebook.tooltip = Τηλεφωνικός κατάλογος που θα χρησιμοποιείται ως πηγή αναζήτησης CID. Εμφανίζονται μόνο οι εξωτερικοί τηλεφωνικοί κατάλογοι
+cid_lookup.validation.no_phonebook = Δεν έχετε επιλέξει τηλεφωνικό κατάλογο
+cid_lookup.timeout = Χρονικό όριο
+cid_lookup.timeout.tooltip = Μέγιστος χρόνος σε δευτερόλεπτα που επιτρέπετε να διαρκέσει η φάση σύνδεσης με τον διακομιστή. Η προεπιλεγμένη τιμή είναι 5 δευτερόλεπτα

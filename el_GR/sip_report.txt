@@ -1,0 +1,15 @@
+sip_report = Συσκευές SIP
+menu.sip_report = {sip_report}
+module.sip_report = {sip_report}
+sip_report.devices = Συσκευές
+sip_report.trunks = Trunks
+sip_report.registrations = Εγγραφές
+sip_report.extension = Εσωτερικό
+sip_report.device = Συσκευή
+sip_report.host = Host
+sip_report.port = Θύρα
+sip_report.status = Κατάσταση
+sip_report.user_agent = User Agent
+sip_report.trunk_name = Περιγραφή trunk
+sip_report.refresh = Ανανέωση
+sip_report.state = Κατάσταση

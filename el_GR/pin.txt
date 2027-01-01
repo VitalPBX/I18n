@@ -1,0 +1,16 @@
+menu.pin_lists = Λίστες PIN
+module.pin = Λίστες PIN
+pin = Λίστα PIN
+pin.general = Γενικά
+pin.confirm_delete = Είστε βέβαιοι ότι θέλετε να διαγράψετε αυτή τη λίστα PIN;
+pin.delete = Διαγραφή
+pin.description = Περιγραφή
+pin.description.invalid = Η περιγραφή είναι υποχρεωτική
+pin.description.tooltip = Σύντομη περιγραφή για αυτή τη λίστα PIN.
+pin.none = Κανένα
+pin.passwords = Λίστα PIN
+pin.passwords.duplicate = Διπλότυπα PIN
+pin.passwords.empty = Απαιτείται τουλάχιστον ένα PIN στη λίστα PIN
+pin.passwords.invalid = Μη έγκυρο PIN στη λίστα PIN. Χρησιμοποιήστε μόνο αριθμούς και το σύμβολο "*" (αστερίσκος). Γράψτε κάθε PIN σε νέα γραμμή
+pin.passwords.tooltip = Λίστα PIN που μπορούν να χρησιμοποιηθούν. Ένα PIN μπορεί να αποτελείται από οποιονδήποτε συνδυασμό αριθμών και του συμβόλου “*” (αστερίσκος). Αν θέλετε να προσθέσετε πολλά PIN, γράψτε το καθένα σε νέα γραμμή.
+pin.pin_list_not_found = Δεν υπάρχει λίστα PIN προς διαγραφή

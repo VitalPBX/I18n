@@ -1,0 +1,102 @@
+menu.system_general = Γενικές ρυθμίσεις συστήματος
+module.system_general = Γενικές ρυθμίσεις συστήματος
+system_general.ast_agi_dir = Κατάλογος AGI
+system_general.ast_dir = Κατάλογος
+system_general.ast_libs_dir = Κατάλογος βιβλιοθηκών
+system_general.ast_log_dir = Κατάλογος αρχείων καταγραφής
+system_general.ast_module_dir = Κατάλογος μονάδων
+system_general.ast_sound_dir = Κατάλογος ήχων
+system_general.ast_spool_dir = Κατάλογος spool
+system_general.auto_hints = Δημιουργία hints
+system_general.auto_hints.tooltip = Αν είναι ενεργό, τα hints θα ενεργοποιούνται αυτόματα κάθε φορά που δημιουργείτε ένα εσωτερικό.
+system_general.auto_portal = Ενεργοποίηση portal
+system_general.auto_portal.tooltip = Αν είναι ενεργό, το portal θα ενεργοποιείται αυτόματα κάθε φορά που δημιουργείτε ένα εσωτερικό.
+system_general.auto_voicemail = Ενεργοποίηση φωνητικού ταχυδρομείου
+system_general.auto_voicemail.tooltip = Αν είναι ενεργό, το φωνητικό ταχυδρομείο θα ενεργοποιείται αυτόματα κάθε φορά που δημιουργείτε ένα εσωτερικό.
+system_general.dialoptions = Επιλογές κλήσης εσωτερικών
+system_general.dialoptions.tooltip = Προεπιλεγμένες επιλογές για την κλήση εσωτερικών όταν δεν έχουν οριστεί επιλογές κλήσης (στη μονάδα εσωτερικών).
+system_general.dialplan_settings = Ρυθμίσεις σχεδίου κλήσεων
+system_general.extension_settings = Ρυθμίσεις εσωτερικών
+system_general.general = Γενικά
+system_general.recording_format = Μορφή ηχογράφησης
+system_general.recording_format.tooltip = Προεπιλεγμένη μορφή ήχου για την καταγραφή κλήσεων.
+system_general.ringtime = Προεπιλεγμένος χρόνος κουδουνίσματος
+system_general.ringtime.placeholder = Τιμή σε δευτερόλεπτα
+system_general.ringtime.tooltip = Προεπιλεγμένος χρόνος κουδουνίσματος για κλήσεις όταν ο χρόνος κουδουνίσματος δεν έχει οριστεί ή έχει οριστεί ως προεπιλογή (στη μονάδα εσωτερικών).
+system_general.save = Αποθήκευση
+system_general.system_directories = Κατάλογοι συστήματος
+system_general.table.description = Περιγραφή
+system_general.table.path = Διαδρομή
+system_general.trunk_dialoptions = Επιλογές κλήσης trunk
+system_general.trunk_dialoptions.tooltip = Προεπιλεγμένες επιλογές για την κλήση εξωτερικών αριθμών όταν δεν έχουν οριστεί επιλογές κλήσης trunk (στη μονάδα trunks).
+system_general.recording_script = Script ηχογράφησης
+system_general.recording_script.tooltip = Script που θα εκτελείται όταν ολοκληρώνεται η ηχογράφηση. Οι παράμετροι του script μπορούν να οριστούν ως ακολουθία συμβολοσειρών χωρισμένων με κενό, όπως ^{{<i><b>name</b></i>}}, όπου <i><b>name</b></i> μπορεί να είναι οποιαδήποτε μεταβλητή καναλιού ή MixMonitor. Για παράδειγμα, <br> ^{{UNIQUEID}} - αναγνωριστικό καναλιού<br> ^{{MIXMONITOR_FILENAME}} - όνομα αρχείου ηχογράφησης.
+system_general.recording_script.invalid = Το script ηχογράφησης δεν βρέθηκε
+system_general.default_ast_lang = Προεπιλεγμένη γλώσσα
+system_general.default_ast_lang.tooltip = Γλώσσα που θα επιλέγεται από προεπιλογή κατά τη δημιουργία νέου εσωτερικού
+system_general.devices_prefix = Πρόθεμα συσκευών
+system_general.devices_prefix.tooltip = Πρόθεμα που θα προστίθεται από προεπιλογή στο όνομα των συσκευών
+system_general.sounds = Μηνύματα συστήματος
+system_general.dnd = DND
+system_general.dnd.tooltip =
+	Σας επιτρέπει να ορίσετε ένα προσαρμοσμένο μήνυμα που θα αναπαράγεται όταν ένα εσωτερικό έχει ενεργό το DND
+system_general.blacklisted = Στη μαύρη λίστα
+system_general.blacklisted.tooltip =
+	Σας επιτρέπει να ορίσετε ένα προσαρμοσμένο μήνυμα που θα αναπαράγεται σε καλούντες που βρίσκονται στη μαύρη λίστα
+system_general.transferdigittimeout = Χρονικό όριο ψηφίων μεταφοράς
+system_general.transferdigittimeout.placeholder = {system_general.ringtime.placeholder}
+system_general.transferdigittimeout.tooltip = Δευτερόλεπτα αναμονής μεταξύ ψηφίων κατά τη μεταφορά κλήσης (προεπιλογή: 3 δευτερόλεπτα)
+system_general.featuredigittimeout = Χρονικό όριο ψηφίων λειτουργιών
+system_general.featuredigittimeout.tooltip = Μέγιστος χρόνος (ms) μεταξύ ψηφίων για την ενεργοποίηση λειτουργιών (προεπιλογή: 1000 ms)
+system_general.featuredigittimeout.placeholder = Τιμή σε χιλιοστά του δευτερολέπτου
+system_general.gui_settings = Ρυθμίσεις GUI
+system_general.queues_callback = Επανάκληση ουρών
+system_general.search_frequency = Συχνότητα αναζήτησης
+system_general.search_frequency.tooltip = Ορίζει πόσο συχνά η υπηρεσία επανάκλησης ουρών θα αναζητά προγραμματισμένες επανακλήσεις.
+system_general.search_frequency.placeholder = {system_general.ringtime.placeholder}
+system_general.email_credentials = Αποστολή διαπιστευτηρίων με email
+system_general.email_credentials.tooltip =
+	Ενεργοποιήστε αυτή τη λειτουργία για να αποστέλλεται email στον χρήστη του νέου εσωτερικού με τα στοιχεία του εσωτερικού και του λογαριασμού του.
+	Το πρότυπο αυτού του email βρίσκεται στο Admin > System Settings > Email Templates.
+system_general.show_addons_menu = Εμφάνιση μενού πρόσθετων
+system_general.show_addons_menu.tooltip =
+	Αν οριστεί σε ναι, θα εμφανίζεται ένα κουμπί μενού στην οθόνη σύνδεσης για πρόσβαση σε εξωτερικά πρόσθετα όπως το Sonata ή το VitXi
+system_general.fqdn = Δημόσιος τομέας
+system_general.fqdn.tooltip =
+	Σας επιτρέπει να ορίσετε τον δημόσιο τομέα (domain) του τηλεφωνικού κέντρου. Αυτή η πληροφορία θα χρησιμοποιείται στις ειδοποιήσεις email για τη μετάφραση
+	ή αντικατάσταση της μεταβλητής δημόσιου τομέα στα πρότυπα, αντί το σύστημα να προσπαθεί να εντοπίσει αυτόματα τον δημόσιο τομέα.
+system_general.fqdn.invalid = Ο τομέας που δόθηκε δεν είναι έγκυρος
+system_general.atxfernoanswertimeout = Χρονικό όριο μεταφοράς με συνεννόηση
+system_general.atxfernoanswertimeout.tooltip = Σας επιτρέπει να ορίσετε το χρονικό όριο για τις μεταφορές με συνεννόηση. Είναι ο χρόνος (σε δευτερόλεπτα) κατά τον οποίο το Asterisk θα προσπαθεί να καλέσει τον προορισμό πριν εγκαταλείψει.
+system_general.atxfernoanswertimeout.placeholder = Τιμή σε δευτερόλεπτα
+system_general.atxferdropcall = Απόρριψη επανακλήσεων μεταφοράς με συνεννόηση
+system_general.atxferdropcall.tooltip =
+	Σας επιτρέπει να αλλάξετε την προεπιλεγμένη συμπεριφορά επανάκλησης. Η προεπιλογή είναι 'no', οπότε το Asterisk καλεί ξανά τον
+	εκκινητή μιας μεταφοράς όταν αυτός κλείσει νωρίς και λήξει το χρονικό όριο της μεταφοράς με συνεννόηση. Αν οριστεί σε 'yes', το κανάλι
+	προορισμού της μεταφοράς θα συνδέεται αμέσως με το κανάλι που μεταφέρεται μόλις κλείσει ο εκκινητής.
+system_general.auto_generated_pwd_length = Μήκος αυτόματα δημιουργούμενων κωδικών πρόσβασης
+system_general.auto_generated_pwd_length.tooltip =
+	Σας επιτρέπει να ορίσετε το προεπιλεγμένο μήκος των αυτόματα δημιουργούμενων κωδικών πρόσβασης συσκευών
+system_general.route_internally_tenant_dids = Εσωτερική δρομολόγηση κλήσεων προς DID των tenants
+system_general.route_internally_tenant_dids.tooltip =
+	Όταν οριστεί σε ναι, οι κλήσεις προς DID που έχουν οριστεί στους tenants του τηλεφωνικού κέντρου δρομολογούνται τοπικά αντί να αποστέλλονται μέσω
+	του παρόχου VoIP.
+system_general.send_diversion_headers = Αποστολή κεφαλίδων Diversion
+system_general.send_diversion_headers.tooltip =
+    Αν είναι ενεργό, το τηλεφωνικό κέντρο θα στέλνει πρόσθετες κεφαλίδες με τα στοιχεία εκτροπής κατά την προώθηση κλήσης, όπως follow-me,
+    άμεση προώθηση κλήσεων και άλλες. Όταν υπάρχουν αυτές οι κεφαλίδες, ορισμένες συσκευές SBC ενδέχεται να παρουσιάζουν προβλήματα.
+system_general.play_cw_tone = Αναπαραγωγή τόνου αναμονής κλήσης
+system_general.play_cw_tone.tooltip =
+    Όταν οριστεί σε "Ναι", ο καλών θα ακούει τόνο αναμονής κλήσης όταν το εσωτερικό που καλεί βρίσκεται σε άλλη κλήση.
+    Ο τόνος θα ακούγεται σύμφωνα με τη ζώνη τόνων που έχει ρυθμιστεί στις ρυθμίσεις PJSIP.
+system_general.limits = Διαχείριση χωρητικότητας
+system_general.maximum_extensions = Μέγιστος αριθμός εσωτερικών
+system_general.maximum_extensions.tooltip = Καθορίστε τον μέγιστο επιτρεπόμενο αριθμό εσωτερικών στο σύστημα. Η υπέρβαση αυτού του ορίου μπορεί να επηρεάσει την απόδοση.
+system_general.maximum_tenants = Μέγιστος αριθμός tenants
+system_general.maximum_tenants.tooltip = Προσαρμόστε τον συνολικό επιτρεπόμενο αριθμό tenants. Τα όρια αυτά προτείνονται για να εξασφαλίζεται η βέλτιστη απόδοση, ανάλογα με τους πόρους του διακομιστή σας.
+system_general.maximum_queue_members = Μέγιστος αριθμός μελών ουράς
+system_general.maximum_queue_members.tooltip =
+    Καθορίστε τον μέγιστο αριθμό μελών ουράς για τη στρατηγική 'Ring All'. Τα προτεινόμενα όρια στοχεύουν στη βέλτιστη
+    απόδοση του τηλεφωνικού κέντρου, αλλά θα πρέπει να προσαρμόζονται ανάλογα με τις προδιαγραφές του διακομιστή σας.
+system_general.enable_global_limits = Ενεργοποίηση καθολικών ορίων
+system_general.enable_global_limits.tooltip = Ενεργοποιήστε ή απενεργοποιήστε τα καθολικά όρια για εσωτερικά, tenants και μέλη ουρών. Λάβετε υπόψη την απόδοση του διακομιστή σας όταν τροποποιείτε αυτές τις τιμές.

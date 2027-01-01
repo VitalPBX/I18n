@@ -1,0 +1,15 @@
+custom_dest = Προσαρμοσμένοι προορισμοί
+custom_dest.class_of_service_id = Κατηγορία υπηρεσίας
+custom_dest.class_of_service_id.tooltip = Κατηγορία υπηρεσίας στην οποία θα αναζητηθεί ο αριθμός κλήσης
+custom_dest.description = Περιγραφή
+custom_dest.description.tooltip = Όνομα που προσδιορίζει αυτόν τον προσαρμοσμένο προορισμό
+custom_dest.destination = Αριθμός κλήσης
+custom_dest.destination.invalid = Ο αριθμός κλήσης δεν είναι έγκυρος. Επιτρέπονται μόνο *, #, + και αριθμοί.
+custom_dest.destination.tooltip = Εσωτερικός ή εξωτερικός αριθμός κλήσης
+custom_dest.general = Γενικά
+menu.custom_destinations = Προσαρμοσμένοι προορισμοί
+module.custom_dest = Προσαρμοσμένοι προορισμοί
+custom_dest.cid = {disa.cid}
+custom_dest.cid.tooltip = Προσαρμοσμένο Caller ID που θα ορίζεται κατά τη χρήση αυτού του προσαρμοσμένου προορισμού.
+custom_dest.cid_name = {disa.cid_name}
+custom_dest.cid_number = {disa.cid_number}

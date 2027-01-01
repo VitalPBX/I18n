@@ -1,0 +1,10 @@
+menu.announcements = Ανακοινώσεις
+module.preannoun = Ανακοινώσεις
+preannoun = Ανακοινώσεις
+preannoun.description = Περιγραφή
+preannoun.description.tooltip = Σύντομη περιγραφή για την αναγνώριση αυτής της ανακοίνωσης.
+preannoun.destination = Προορισμός μετά την αναπαραγωγή της ανακοίνωσης %s
+preannoun.general = Γενικά
+preannoun.mod_dest = Λειτουργική μονάδα προορισμού
+preannoun.recording_id = Προσαρμοσμένη ηχογράφηση
+preannoun.recording_id.tooltip = Η ηχογράφηση που θα αναπαραχθεί σε αυτή την ανακοίνωση.
