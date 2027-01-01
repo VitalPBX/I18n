@@ -1,0 +1,85 @@
+backup_and_restore.backup = Αντίγραφο ασφαλείας
+backup_and_restore.intro = Για να επαναφέρετε ένα υπάρχον αντίγραφο ασφαλείας, επιλέξτε το επιθυμητό αντίγραφο από το μενού στα δεξιά.
+backup_and_restore.backup_invalid = Δεν ήταν δυνατή η φόρτωση του ζητούμενου αντιγράφου ασφαλείας
+backup_and_restore.backup_created = Το αντίγραφο ασφαλείας δημιουργήθηκε με επιτυχία
+backup_and_restore.backup_restored = Το αντίγραφο ασφαλείας επαναφέρθηκε με επιτυχία
+backup_and_restore.backup_error = Δεν ήταν δυνατή η δημιουργία του αντιγράφου ασφαλείας όπως ζητήθηκε
+backup_and_restore.restore_error = Δεν ήταν δυνατή η επαναφορά του ζητούμενου αντιγράφου ασφαλείας
+backup_and_restore.backups = Αντίγραφα ασφαλείας
+backup_and_restore.cancel = Άκυρο
+backup_and_restore.list_content = {0} {1}
+backup_and_restore.list_description = {0,datetime}
+backup_and_restore.restore = Επαναφορά
+backup_and_restore.title = {0} {1} - {2,longdatetime}
+menu.backup_and_restore = Αντίγραφα ασφαλείας και επαναφορά
+module.backup_and_restore = Αντίγραφα ασφαλείας και επαναφορά
+backup_and_restore.product = Προϊόν
+backup_and_restore.product.tooltip = Όνομα προϊόντος αυτού του αντιγράφου ασφαλείας
+backup_and_restore.version = Έκδοση
+backup_and_restore.version.tooltip = Έκδοση προϊόντος αυτού του αντιγράφου ασφαλείας
+backup_and_restore.created = Δημιουργήθηκε
+backup_and_restore.created.tooltip = Ημερομηνία και ώρα δημιουργίας αυτού του αντιγράφου ασφαλείας
+backup_and_restore.created.format = {0,longdatetime}
+backup_and_restore.click_to_restore = Πατήστε το κουμπί "Επαναφορά" παρακάτω για να χρησιμοποιήσετε αυτό το αντίγραφο ασφαλείας και να ξεκινήσετε τη διαδικασία επαναφοράς. Η διαδικασία μπορεί να διαρκέσει αρκετά λεπτά.
+backup_and_restore.download = Λήψη
+backup_and_restore.comment = Σχόλιο
+backup_and_restore.comment.tooltip = Σχόλιο του χρήστη που θα προστεθεί στο αντίγραφο ασφαλείας
+backup_and_restore.include_cdr = Συμπερίληψη εγγραφών CDR
+backup_and_restore.include_cdr.tooltip = Αν ενεργοποιηθεί, οι εγγραφές CDR θα προστεθούν στο αντίγραφο ασφαλείας
+backup_and_restore.include_recordings = Συμπερίληψη καταγραφών κλήσεων
+backup_and_restore.include_recordings.tooltip = Αν ενεργοποιηθεί, οι καταγραφές κλήσεων θα προστεθούν στο αντίγραφο ασφαλείας
+backup_and_restore.include_voicemail = Συμπερίληψη φωνητικού ταχυδρομείου
+backup_and_restore.include_voicemail.tooltip = Αν ενεργοποιηθεί, οι θυρίδες φωνητικού ταχυδρομείου θα προστεθούν στο αντίγραφο ασφαλείας
+backup_and_restore.restore_cdr = Επαναφορά εγγραφών CDR
+backup_and_restore.restore_cdr.tooltip = Αν ενεργοποιηθεί, οι υπάρχουσες εγγραφές CDR θα αντικατασταθούν από αυτές που περιέχονται στο αντίγραφο ασφαλείας
+backup_and_restore.restore_recordings = Επαναφορά ηχογραφήσεων
+backup_and_restore.restore_recordings.tooltip = Αν ενεργοποιηθεί, οι υπάρχουσες καταγραφές κλήσεων θα αντικατασταθούν από αυτές που περιέχονται στο αντίγραφο ασφαλείας
+backup_and_restore.restore_voicemail = Επαναφορά φωνητικού ταχυδρομείου
+backup_and_restore.restore_voicemail.tooltip = Αν ενεργοποιηθεί, οι υπάρχουσες θυρίδες φωνητικού ταχυδρομείου θα αντικατασταθούν από αυτές που περιέχονται στο αντίγραφο ασφαλείας
+backup_and_restore.restore_file = Μεταφόρτωση αντιγράφου ασφαλείας
+backup_and_restore.restore_file.tooltip = Επιλέξτε ένα αντίγραφο ασφαλείας που έχετε κατεβάσει προηγουμένως για επαναφορά
+backup_and_restore.restore_file.invalid = Δόθηκε μη έγκυρο αντίγραφο ασφαλείας
+backup_and_restore.delete = Διαγραφή
+backup_and_restore.confirm_delete = Είστε βέβαιοι ότι θέλετε να διαγράψετε αυτό το αντίγραφο ασφαλείας;
+backup_and_restore.backup_deleted = Το αντίγραφο ασφαλείας διαγράφηκε
+backup_and_restore.name = Όνομα
+backup_and_restore.name.tooltip = Περιγραφικό όνομα για αυτό το αντίγραφο ασφαλείας
+backup_and_restore.include_faxes = Συμπερίληψη φαξ
+backup_and_restore.include_faxes.tooltip = Αν ενεργοποιηθεί, τα φαξ θα προστεθούν στο αντίγραφο ασφαλείας
+backup_and_restore.restore_faxes = Επαναφορά φαξ
+backup_and_restore.restore_faxes.tooltip = Αν ενεργοποιηθεί, τα υπάρχοντα φαξ θα αντικατασταθούν από αυτά που περιέχονται στο αντίγραφο ασφαλείας
+backup_and_restore.import = Εισαγωγή αντιγράφου ασφαλείας
+backup_and_restore.execute = Εκτέλεση αντιγράφου ασφαλείας τώρα!
+backup_and_restore.general = {general}
+backup_and_restore.automatic_backup = Αυτόματη εκτέλεση
+backup_and_restore.automatic_backup.tooltip =
+	Σας επιτρέπει να χρησιμοποιήσετε ένα Cron που έχει δημιουργηθεί προηγουμένως στο <b>"PBX >> Tools >> Cron Profiles"</b> για την αυτόματη
+	δημιουργία αντιγράφου ασφαλείας με τις επιλεγμένες ρυθμίσεις.
+backup_and_restore.limit = Όριο
+backup_and_restore.limit.tooltip =
+	Σας επιτρέπει να ορίσετε τον αριθμό των αντιγράφων ασφαλείας που θα διατηρούνται. Όταν επιτευχθεί το όριο,
+	θα διαγράφεται το παλαιότερο αντίγραφο
+backup_and_restore.validations.name = Δώστε ένα έγκυρο όνομα. Επιτρέπονται αλφαριθμητικοί χαρακτήρες, κενά, παύλα, κάτω παύλα και τελείες.
+backup_and_restore.validations.duplicated_name = Υπάρχει ήδη αντίγραφο ασφαλείας με το ίδιο όνομα.
+backup_and_restore.backups_list = Λίστα αντιγράφων ασφαλείας
+backup_and_restore.date_time = Ημερομηνία και ώρα
+backup_and_restore.app_version = Έκδοση {0}
+backup_and_restore.actions = Ενέργειες
+backup_and_restore.validations.no_backup_data = Δεν ελήφθησαν επαρκή στοιχεία για τη δημιουργία αντιγράφου ασφαλείας
+backup_and_restore.backup_not_deleted = Το αντίγραφο ασφαλείας δεν διαγράφηκε
+backup_and_restore.cannot_restore = Λυπούμαστε, το επιλεγμένο αντίγραφο ασφαλείας δεν μπορεί να επαναφερθεί
+backup_and_restore.backup = Αντίγραφο ασφαλείας
+backup_and_restore.created = Δημιουργήθηκε στις
+backup_and_restore.product_version = Έκδοση εφαρμογής
+backup_and_restore.cannot_create_backup_group = Δεν είναι δυνατή η δημιουργία της ομάδας αντιγράφων ασφαλείας "{0}"
+backup_and_restore.confirm_group_delete =
+	Είστε βέβαιοι ότι θέλετε να διαγράψετε αυτή την ομάδα αντιγράφων ασφαλείας και όλα τα αντίγραφα που δημιουργήθηκαν από αυτή;
+backup_and_restore.cannot_delete_group = Η ομάδα αντιγράφων ασφαλείας δεν μπορεί να διαγραφεί
+backup_and_restore.old_backup =
+	Αντίγραφα ασφαλείας από την έκδοση {0} δεν μπορούν να επαναφερθούν στο {1} με εκδόσεις μεγαλύτερες από {2}. Το αντίγραφο ασφαλείας πρέπει να προέρχεται
+	τουλάχιστον από έκδοση μεγαλύτερη από {3}
+backup_and_restore.addons = Πρόσθετα
+backup_and_restore.addons.tooltip = Αυτό το πεδίο σας επιτρέπει να καθορίσετε τις βάσεις δεδομένων ποιων πρόσθετων θέλετε να συμπεριληφθούν στο αντίγραφο ασφαλείας.
+backup_and_restore.uuid = Αναγνωριστικό αντιγράφου ασφαλείας
+backup_and_restore.uuid.tooltip = Μοναδική αναφορά που χρησιμοποιείται για εργαλεία CLI, αυτοματοποίηση και υποστήριξη.
+backup_and_restore.uuid.copied = Το αναγνωριστικό αντιγράφου ασφαλείας αντιγράφηκε στο πρόχειρο!

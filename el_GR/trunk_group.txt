@@ -1,0 +1,59 @@
+menu.outbound_routes = Εξερχόμενες δρομολογήσεις
+menu.trunk_group = {menu.outbound_routes}
+module.trunk_group = Εξερχόμενες δρομολογήσεις
+trunk_group = Εξερχόμενες δρομολογήσεις
+trunk_group.description = Περιγραφή
+trunk_group.description.tooltip = Σύντομη περιγραφή για την αναγνώριση αυτής της εξερχόμενης δρομολόγησης
+trunk_group.general = Γενικά
+trunk_group.pin_list_id = PIN
+trunk_group.pin_list_id.tooltip = Επιλέξτε ομάδα PIN.
+trunk_group.select_outbound_route = -- Επιλέξτε εξερχόμενη δρομολόγηση --
+trunk_group.trklist = Trunks
+trunk_group.trklist.empty = Δεν έχουν επιλεγεί trunks για αυτή την εξερχόμενη δρομολόγηση.
+trunk_group.trklist.tooltip = Λίστα trunks προς κλήση
+trunk_group.trkpattern = Μοτίβα κλήσης %s
+trunk_group.trkpattern.pattern = Μοτίβο
+trunk_group.trkpattern.pattern.invalid = Μοτίβο στη γραμμή {0}
+trunk_group.trkpattern.pattern.placeholder = Μοτίβο αντιστοίχισης
+trunk_group.trkpattern.pattern.tooltip = Η αντιστοίχιση μοτίβων επιτρέπει τη δημιουργία μοτίβων εσωτερικών στο dial-plan που αντιστοιχούν σε περισσότερους από έναν πιθανούς καλούμενους αριθμούς
+trunk_group.trkpattern.prefix = Πρόθεμα
+trunk_group.trkpattern.prefix.placeholder = Πρόθεμα
+trunk_group.trkpattern.prefix.tooltip = Πρόθεμα που αφαιρείται κατά την αντιστοίχιση.
+trunk_group.trkpattern.prepend = Προσθήκη προθέματος
+trunk_group.trkpattern.prepend.placeholder = Προσθήκη προθέματος
+trunk_group.trkpattern.prepend.tooltip = Ψηφία που προστίθενται στην αρχή κατά την αντιστοίχιση.
+trunk_group.virttrk = Trunks tenant
+trunk_group.virttrk.tooltip = Λίστα tenants που μπορεί να καλεί αυτός ο tenant ως trunk
+trunk_group.intra_company = Ενδοεταιρική
+trunk_group.intra_company.tooltip =
+	Αν επιλεγεί, μέσω αυτής της εξερχόμενης δρομολόγησης θα αποστέλλεται το εσωτερικό Caller ID αντί για το εξωτερικό Caller ID
+	του εσωτερικού που καλεί.
+trunk_group.no_patterns = Δεν έχουν ρυθμιστεί μοτίβα για αυτή την εξερχόμενη δρομολόγηση
+trunk_group.no_description = Δεν δόθηκε περιγραφή
+trunk_group.failover_destination = Εναλλακτικός προορισμός
+trunk_group.failover_destination.tooltip =
+	Προαιρετικός προορισμός που εκτελείται σε περίπτωση που η κλήση αποτύχει αφού δοκιμαστούν όλα τα trunks της λίστας.
+trunk_group.trkpattern.cid_pattern = Μοτίβο CID
+trunk_group.trkpattern.cid_pattern.placeholder = Μοτίβο αντιστοίχισης CID
+trunk_group.trkpattern.cid_pattern.tooltip =
+	Αν οριστεί, οι κλήσεις που αντιστοιχούν στο ορισμένο μοτίβο πρέπει να αντιστοιχούν και σε αυτό το μοτίβο αναγνώρισης καλούντος για να
+	ακολουθήσουν αυτή τη δρομολόγηση. Το Caller ID που ελέγχεται είναι το εσωτερικό CID και όχι το εξωτερικό CID.
+trunk_group.cid = Εξερχόμενο CID
+trunk_group.cid.tooltip = Σας επιτρέπει να ορίσετε συγκεκριμένο αριθμό/όνομα Caller ID που θα χρησιμοποιείται σε αυτή την εξερχόμενη δρομολόγηση όταν είναι ενεργή η ρύθμιση "Αντικατάσταση CID"
+trunk_group.cid_name = Όνομα CID
+trunk_group.cid_number = Αριθμός CID
+trunk_group.overwrite_cid = Αντικατάσταση CID
+trunk_group.overwrite_cid.tooltip = Αν ενεργοποιηθεί, το εξερχόμενο CID του εσωτερικού θα αντικαθίσταται με τις παραμέτρους CID που ορίζονται σε αυτή την εξερχόμενη δρομολόγηση
+trunk_group.no_cid = Η ρύθμιση "Αντικατάσταση CID" είναι ενεργή, αλλά δεν ορίσατε τις παραμέτρους εξερχόμενου CID.
+trunk_group.overwrite_cid.yes = {vitalpbx.yes}
+trunk_group.overwrite_cid.no = {vitalpbx.no}
+trunk_group.overwrite_cid.if_not_provided = Αν δεν παρέχεται
+trunk_group.overwrite_cid.yes.tooltip = Επιβάλλει την αντικατάσταση του CID με τις παραμέτρους CID που ορίζονται σε αυτή την εξερχόμενη δρομολόγηση
+trunk_group.overwrite_cid.no.tooltip = Διατηρεί οποιοδήποτε CID παρέχεται κατά την κλήση. Δεν πραγματοποιείται καμία αντικατάσταση
+trunk_group.overwrite_cid.if_not_provided.tooltip = Αντικαθιστά τις πληροφορίες CID μόνο αν δεν παρέχεται εξωτερικό CID κατά την κλήση
+trunk_group.record = {vitalpbx.record}
+trunk_group.record.tooltip = Αν οριστεί σε ναι, θα καταγράφονται όλες οι κλήσεις που χρησιμοποιούν αυτή την εξερχόμενη δρομολόγηση.
+trunk_group.csv = CSV
+trunk_group.csv.tooltip = Σας επιτρέπει να μεταφορτώσετε ένα αρχείο CSV με τα μοτίβα κλήσης για αυτή την εξερχόμενη δρομολόγηση.
+trunk_group.csv.missing_columns = Το αρχείο CSV δεν περιέχει τη στήλη "pattern", η οποία είναι υποχρεωτική.
+trunk_group.export = Εξαγωγή μοτίβων

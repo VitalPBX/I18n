@@ -1,0 +1,7 @@
+menu.user_profile = Προφίλ
+module.user_profile = Το προφίλ μου
+user_profile = Προφίλ χρήστη
+user_profile.general = {users.general}
+user_profile.settings = {users.settings}
+users_profiles.select_all = Επιλογή όλων
+users_profiles.unselect_all = Αποεπιλογή όλων

@@ -1,0 +1,16 @@
+menu.asterisk_sounds = Ήχοι PBX
+module.asterisk_sounds = {menu.asterisk_sounds}
+asterisk_sounds.general = {vitalpbx.general}
+asterisk_sounds.sound = Πακέτο ήχων
+asterisk_sounds.installed_version = Εγκατεστημένη έκδοση
+asterisk_sounds.available_version = Διαθέσιμη έκδοση
+asterisk_sounds.actions = Ενέργειες
+asterisk_sounds.invalid_data = Δόθηκαν μη έγκυρα δεδομένα
+asterisk_sounds.successfully_installed = Το πακέτο ήχων Asterisk εγκαταστάθηκε με επιτυχία
+asterisk_sounds.not_installed = Το πακέτο ήχων Asterisk δεν έχει εγκατασταθεί ακόμη
+asterisk_sounds.successfully_updated = Το πακέτο ήχων Asterisk ενημερώθηκε με επιτυχία
+asterisk_sounds.cannot_update = Το πακέτο ήχων Asterisk δεν μπορεί να ενημερωθεί επειδή δεν έχει εγκατασταθεί ακόμη
+asterisk_sounds.cannot_remove = Το πακέτο ήχων Asterisk δεν μπορεί να αφαιρεθεί επειδή δεν έχει εγκατασταθεί ακόμη
+asterisk_sounds.cannot_reinstall = Το πακέτο ήχων Asterisk δεν μπορεί να επανεγκατασταθεί επειδή δεν έχει εγκατασταθεί ακόμη
+asterisk_sounds.successfully_removed  = Το πακέτο ήχων Asterisk αφαιρέθηκε με επιτυχία
+asterisk_sounds.successfully_reinstalled = Το πακέτο ήχων Asterisk επανεγκαταστάθηκε με επιτυχία.

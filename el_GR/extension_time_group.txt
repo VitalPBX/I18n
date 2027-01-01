@@ -1,0 +1,15 @@
+extension_time_group.default.description = Χρονική ομάδα portal %s
+extension_time_group.general = Γενικά
+extension_time_group.no_extension = Δεν έχετε εσωτερικό για τον χρήστη του portal
+extension_time_group.schedules = Προγράμματα
+extension_time_group.schedules.mday_end = Ημέρα μήνα λήξης
+extension_time_group.schedules.mday_start = Ημέρα μήνα έναρξης
+extension_time_group.schedules.month_end = Μήνας λήξης
+extension_time_group.schedules.month_start = Μήνας έναρξης
+extension_time_group.schedules.tend = Ώρα λήξης
+extension_time_group.schedules.tstart = Ώρα έναρξης
+extension_time_group.schedules.wday_end = Ημέρα εβδομάδας λήξης
+extension_time_group.schedules.wday_start = Ημέρα εβδομάδας έναρξης
+extension_time_group.select_time = -- Επιλέξτε ώρα --
+menu.my_time_group = Οι χρονικές ομάδες μου
+module.extension_timegroup = {menu.my_time_group}

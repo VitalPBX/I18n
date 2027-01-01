@@ -1,0 +1,5 @@
+dahdi_settings.general = Γενικά
+dahdi_settings.save = Αποθήκευση
+dahdi_settings.tonezone = Ζώνη τόνων
+dahdi_settings.tonezone.tooltip = Προεπιλεγμένη ζώνη τόνων για όλους τους χρήστες/peers
+module.dahdi_settings = Ρυθμίσεις τηλεφωνίας

@@ -1,0 +1,12 @@
+cel_events = Ρυθμίσεις CEL
+module.cel_events = {cel_events}
+menu.cel_events = {cel_events}
+cel_events.general = {vitalpbx.general}
+cel.enable = Ενεργοποίηση
+cel.enable.tooltip = Ενεργοποίηση / απενεργοποίηση της καταγραφής συμβάντων καναλιών (CEL) του Asterisk
+cel.apps = Εφαρμογές
+cel.apps.tooltip = Σας επιτρέπει να ορίσετε τη λίστα των εφαρμογών για τις οποίες θέλετε να λαμβάνετε συμβάντα CEL
+cel.events = Συμβάντα
+cel.events.tooltip = Σας επιτρέπει να ορίσετε τη λίστα των συμβάντων που θέλετε να καταγράφονται όταν συμβαίνουν.
+cel.dateformat = Μορφή ημερομηνίας
+cel.dateformat.tooltip = Σας επιτρέπει να ορίσετε τη μορφή ημερομηνίας που χρησιμοποιείται όταν καταγράφονται συμβάντα CEL.

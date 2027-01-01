@@ -1,0 +1,14 @@
+accountcode = Κωδικοί πελατών
+accountcode.code = Κωδικός πελάτη
+accountcode.code.invalid = Ο κωδικός πελάτη δεν είναι έγκυρος. Χρησιμοποιήστε μόνο αριθμούς και το σύμβολο "*" (αστερίσκος).
+accountcode.code.tooltip = Αριθμός κωδικού πελάτη.
+accountcode.description = Περιγραφή
+accountcode.description.tooltip = Σύντομη περιγραφή για την αναγνώριση αυτού του κωδικού πελάτη.
+accountcode.enabled = Ενεργό
+accountcode.enabled.tooltip = Ενεργοποίηση/απενεργοποίηση αυτού του κωδικού πελάτη.
+accountcode.general = Γενικά
+accountcode.not_found = Ο κωδικός πελάτη δεν βρέθηκε.
+accountcode.search = Αναζήτηση
+module.accountcode = Κωδικοί πελατών
+menu.account_codes = Κωδικοί πελατών
+accountcode.duplicated_code = Ο κωδικός που δώσατε χρησιμοποιείται ήδη

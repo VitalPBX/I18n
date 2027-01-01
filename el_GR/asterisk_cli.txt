@@ -1,0 +1,5 @@
+asterisk_cli.commands_updated = Όλες οι εντολές ενημερώθηκαν με επιτυχία
+asterisk_cli.general = Γενικά
+asterisk_cli.input-cmd.placeholder = Πληκτρολογήστε εντολή εδώ!
+menu.asterisk_cli = PBX CLI
+module.asterisk_cli = PBX CLI

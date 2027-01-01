@@ -1,0 +1,142 @@
+menu.multi_tenant = Multi-Tenant
+module.tenants = Tenants
+menu.tenants = {module.tenants}
+tenants.general = Γενικά
+tenants.name = Όνομα
+tenants.description = Περιγραφή
+tenants.description.required = Περιγραφή {0}
+tenants.description.tooltip = Σύντομη περιγραφή για την αναγνώριση αυτού του tenant.
+tenants.name.required = Όνομα {0}
+tenants.name.tooltip = Ένα μοναδικό όνομα για αυτόν τον tenant. Αυτό το όνομα θα χρησιμοποιείται για τη δημιουργία φακέλων, τη σύνδεση πληροφοριών CDR κ.λπ.
+tenants.validation.enter_valid_tenant = Εισαγάγετε έγκυρο όνομα tenant: επιτρέπονται γράμματα, αριθμοί, παύλα και κάτω παύλα
+tenants.user_name.required = Email διαχειριστή {0}
+tenants.user_name = Email διαχειριστή
+tenants.user_name.tooltip = Η διεύθυνση email του χρήστη που θα διαχειρίζεται αυτόν τον tenant.
+tenants.user_password.required = Κωδικός πρόσβασης διαχειριστή {0}
+tenants.user_password = Κωδικός πρόσβασης διαχειριστή
+tenants.user_password.tooltip = Κωδικός πρόσβασης για την πιστοποίηση του χρήστη που θα διαχειρίζεται αυτόν τον tenant.
+tenants.limitations = Δικαιώματα
+tenants.unlimited = Απεριόριστο
+tenants.extensions = Εσωτερικά
+tenants.extensions.tooltip = Σας επιτρέπει να ορίσετε τον μέγιστο αριθμό εσωτερικών για αυτόν τον tenant
+tenants.trunks = Trunks
+tenants.trunks.tooltip = Σας επιτρέπει να ορίσετε τον μέγιστο αριθμό trunks για αυτόν τον tenant
+tenants.queues = Ουρές
+tenants.queues.tooltip = Σας επιτρέπει να ορίσετε τον μέγιστο αριθμό ουρών για αυτόν τον tenant
+tenants.ivrs = IVR
+tenants.ivrs.tooltip = Σας επιτρέπει να ορίσετε τον μέγιστο αριθμό IVR για αυτόν τον tenant
+tenants.conferences = Συνδιασκέψεις
+tenants.conferences.tooltip = Σας επιτρέπει να ορίσετε τον μέγιστο αριθμό συνδιασκέψεων για αυτόν τον tenant
+tenants.parking_lots = Θέσεις στάθμευσης
+tenants.parking_lots.tooltip = Σας επιτρέπει να ορίσετε τον μέγιστο αριθμό θέσεων στάθμευσης κλήσεων για αυτόν τον tenant
+tenants.duplicated_name = Το όνομα που δώσατε χρησιμοποιείται ήδη
+tenants.user_settings = Διαχειριστής tenant
+tenants.role = {users.role}
+tenants.role.tooltip =
+	Προφίλ ρόλου για τον διαχειριστή αυτού του tenant. <b>Προσέξτε να μην αναθέσετε υπερβολικά ελαστικό ρόλο, ο οποίος
+	μπορεί να επηρεάσει άλλους tenants.</b>
+tenants.startup = {users.startup}
+tenants.startup.tooltip = {users.startup.tooltip}
+tenants.no_role = Δεν έχετε επιλέξει έγκυρο ρόλο για τον διαχειριστή αυτού του tenant
+tenants.allowed_tenant_trunks = Επιτρεπόμενα trunks tenant
+tenants.allowed_tenant_trunks.tooltip = Σας επιτρέπει να ορίσετε ποιοι tenants μπορούν να χρησιμοποιηθούν ως trunks tenant
+tenants.path = Διαδρομή
+tenants.path.tooltip =
+	Όνομα διαδρομής που χρησιμοποιείται για τον φάκελο αποθήκευσης αυτού του tenant και ως δέντρο της βάσης δεδομένων του Asterisk
+tenants.no_license = Έχετε φτάσει τον μέγιστο αριθμό δωρεάν tenants. Ενεργοποιήστε αυτό το πρόσθετο με έγκυρη άδεια χρήσης για να δημιουργήσετε απεριόριστους tenants
+tenants.confirm_delete =
+	Είστε βέβαιοι ότι θέλετε να διαγράψετε αυτόν τον tenant; <br> Αυτή η ενέργεια είναι μη αναστρέψιμη και όλα τα δεδομένα
+	που σχετίζονται με αυτόν τον tenant θα διαγραφούν οριστικά
+tenants.prefix = Πρόθεμα
+tenants.prefix.tooltip =
+	Σας επιτρέπει να ορίσετε ένα πρόθεμα που θα χρησιμοποιείται για τις συσκευές εσωτερικών και άλλα. Αν μείνει κενό, θα χρησιμοποιηθεί
+	αυτόματο πρόθεμα
+tenants.prefix.placeholder = Αυτόματη δημιουργία
+tenants.enabled = Ενεργό
+tenants.enabled.tooltip =
+	Σας επιτρέπει να ενεργοποιήσετε/απενεργοποιήσετε έναν tenant. Αν ο tenant είναι ανενεργός, οι χρήστες που ανήκουν σε αυτόν δεν θα μπορούν
+	να συνδεθούν ούτε να εκτελέσουν οποιαδήποτε ενέργεια
+tenants.allow_recordings = Να επιτρέπονται οι ηχογραφήσεις
+tenants.allow_recordings.tooltip = Σας επιτρέπει να ορίσετε αν αυτός ο tenant θα μπορεί να καταγράφει κλήσεις ή όχι
+tenants.recordings_maintenance = Ρυθμίσεις συντήρησης ηχογραφήσεων
+tenants.disabled = Η πρόσβαση σε αυτόν τον tenant έχει απενεργοποιηθεί. Επικοινωνήστε με τον πάροχο του PBX σας.
+tenants.assign_to_existing_user = Ανάθεση σε υπάρχοντα χρήστη
+tenants.assign_to_existing_user.tooltip = Αν είναι επιλεγμένο, αντί να δημιουργηθεί νέος χρήστης για τον tenant, μπορείτε να του αναθέσετε έναν υπάρχοντα
+tenants.user = Χρήστης
+tenants.user.tooltip = Ο χρήστης που θα είναι υπεύθυνος για τη διαχείριση αυτού του tenant
+tenants.duplicated_prefix = Το πρόθεμα που δώσατε χρησιμοποιείται ήδη από άλλον tenant
+tenants.no_user = Ο tenant δεν έχει ανατεθεί σε κανέναν χρήστη
+tenants.full_name = Ονοματεπώνυμο
+tenants.full_name.tooltip = Ονοματεπώνυμο του διαχειριστή· αν δεν οριστεί, θα χρησιμοποιηθεί η περιγραφή του tenant.
+tenants.allowed_outbound_routes = Επιτρεπόμενες εξερχόμενες δρομολογήσεις
+tenants.allowed_outbound_routes.tooltip =
+	Δρομολογήσεις που θα χρησιμοποιούνται όταν αυτός ο tenant πραγματοποιεί κλήσεις μέσω ενός trunk tenant που οδηγεί στον κύριο tenant.
+	Οι κλήσεις προς οποιονδήποτε άλλο tenant εκτός του κύριου θα αποστέλλονται μέσω των ορισμών εισερχόμενων δρομολογήσεων
+tenants.inbound_numbers = Εισερχόμενα DID
+tenants.inbound_numbers.tooltip =
+	Λίστα αριθμών/μοτίβων που ανήκουν σε αυτόν τον tenant. Οι κλήσεις που ταιριάζουν με αυτούς τους αριθμούς θα προωθούνται αυτόματα
+	στις εισερχόμενες δρομολογήσεις αυτού του tenant. Η ρύθμιση αυτών των αριθμών έχει προτεραιότητα έναντι των ορισμών εισερχόμενων δρομολογήσεων
+	του κύριου tenant.
+tenants.scom_devices = Συσκευές softphone
+tenants.scom_devices.tooltip = Σας επιτρέπει να ορίσετε πόσες συσκευές Sonata Communicator μπορούν να ενεργοποιηθούν σε αυτόν τον tenant
+tenants.routing = Δρομολόγηση κλήσεων
+tenants.did_pattern = Μοτίβο DID
+tenants.did_pattern.placeholder = 1NXXNXXXXXX
+tenants.outbound_profiles = Προφίλ εξερχόμενων
+tenants.outbound_profiles.tooltip =
+	Σας επιτρέπει να ορίσετε ποια στοιχεία επιλογής διαδρομών μπορούν να χρησιμοποιηθούν ως προφίλ εξερχόμενων σε αυτόν τον tenant.
+tenants.name.validation.alphanumeric = Το όνομα του tenant πρέπει να είναι έγκυρη αλφαριθμητική τιμή
+tenants.send_welcome_email = Αποστολή email καλωσορίσματος
+tenants.send_welcome_email.tooltip =
+	Αν είναι ενεργό, θα σταλεί email με τα στοιχεία του λογαριασμού στον διαχειριστή του tenant. Μπορείτε να βρείτε το πρότυπο
+	αυτού του email στο Admin > System Settings > Email Templates.
+tenants.settings = Ρυθμίσεις
+tenants.timezone = Ζώνη ώρας
+tenants.timezone.tooltip =
+	Ορίζει την προεπιλεγμένη ζώνη ώρας για αυτόν τον tenant. Αν επιλεγεί η επιλογή "Σύστημα", θα χρησιμοποιηθεί η ζώνη ώρας
+	του διακομιστή.
+tenants.addons = Εξωτερικά πρόσθετα
+tenants.addons.tooltip =
+	Σας επιτρέπει να επιλέξετε ποια εξωτερικά πρόσθετα θα εμφανίζονται σε αυτόν τον tenant στο μενού του χρήστη.
+tenants.cid = Προεπιλεγμένο εξωτερικό CID
+tenants.cid_name = Όνομα CID
+tenants.cid_number = Αριθμός CID
+tenants.cid.tooltip =
+	Σας επιτρέπει να ορίσετε το προεπιλεγμένο εξωτερικό όνομα και αριθμό CID που θα χρησιμοποιούνται στις εξερχόμενες κλήσεις.
+tenants.restricted_cid = Περιορισμένο CID
+tenants.restricted_cid.tooltip  = Σας επιτρέπει να ορίσετε αν οι αριθμοί Caller ID για τις εξωτερικές κλήσεις θα είναι περιορισμένοι ή όχι.
+tenants.restricted_cid.disabled = Ανενεργό
+tenants.restricted_cid.disabled.tooltip = Δεν θα εφαρμόζεται κανένας περιορισμός. Ο tenant θα μπορεί να χρησιμοποιεί οποιονδήποτε εξωτερικό αριθμό CID.
+tenants.restricted_cid.default = Προεπιλογή
+tenants.restricted_cid.default.tooltip = Όλες οι εξωτερικές κλήσεις αυτού του tenant θα χρησιμοποιούν υποχρεωτικά τα στοιχεία CID που ορίζονται στο πεδίο "Προεπιλεγμένο εξωτερικό CID".
+tenants.restricted_cid.dids = DID
+tenants.restricted_cid.dids.tooltip = Ο εξωτερικός αριθμός CID πρέπει να ταιριάζει με τα μοτίβα/αριθμούς DID που ορίζονται για αυτόν τον tenant.
+tenants.no_default_cid = Το πεδίο "Περιορισμένο CID" έχει οριστεί σε "Προεπιλογή", αλλά δεν έχει οριστεί προεπιλεγμένος εξωτερικός αριθμός CID
+tenants.no_dids = Το πεδίο "Περιορισμένο CID" έχει οριστεί σε "DID", αλλά δεν έχουν οριστεί DID
+tenants.calls_limit = Όριο εξερχόμενων κλήσεων
+tenants.calls_limit.tooltip = Σας επιτρέπει να ορίσετε τον αριθμό ταυτόχρονων εξερχόμενων κλήσεων που επιτρέπονται για αυτόν τον tenant.
+tenants.calls_limit.placeholder = Χωρίς όριο
+tenants.calls_limit.invalid = Δώσατε μη έγκυρη τιμή στο πεδίο ορίου εξερχόμενων κλήσεων. Η τιμή πρέπει να είναι έγκυρος ακέραιος αριθμός.
+tenants.main = (Κύριος)
+tenants.duplicated_did = Το DID "{0}" χρησιμοποιείται ήδη από τον tenant "{1}."
+tenants.vpbx_devices = Συσκευές VitalPBX Connect
+tenants.vpbx_devices.tooltip = Σας επιτρέπει να ορίσετε τον αριθμό συσκευών VitalPBX Connect που μπορούν να προσθέσουν οι χρήστες αυτού του tenant.
+tenants.calls_sms_routing = Δρομολόγηση κλήσεων και SMS
+tenants.sms_numbers = Αριθμοί SMS
+tenants.sms_numbers.tooltip = Σας επιτρέπει να μοιραστείτε με tenants τους αριθμούς SMS που έχουν ρυθμιστεί στους παρόχους μηνυμάτων.
+tenants.disable_trunks_prefix = Απενεργοποίηση προθέματος trunks
+tenants.disable_trunks_prefix.tooltip =
+    Αν ορίσετε αυτήν την παράμετρο σε "Ναι", θα απενεργοποιηθεί η προσθήκη του προθέματος του tenant στις συσκευές trunk· αυτό μπορεί να
+    είναι χρήσιμο αν χρειάζεται να δημιουργήσετε περισσότερα από ένα trunks (σε διαφορετικούς tenants) από τον ίδιο πάροχο με τη μέθοδο "Username Auth".<br><br>
+    <b>Προειδοποίηση:</b> η απενεργοποίηση του προθέματος trunk για πολλούς tenants μπορεί να οδηγήσει σε διπλότυπα ονόματα συσκευών (trunks με το
+    ίδιο Local Username)· τελικά, αυτό μπορεί να προκαλέσει κατάρρευση της υπηρεσίας Asterisk.
+tenants.did_description = {description}
+tenants.did_description.placeholder = Προαιρετική περιγραφή
+tenants.inbound_calls_limit = Όριο εισερχόμενων κλήσεων
+tenants.inbound_calls_limit.placeholder = {tenants.calls_limit.placeholder}
+tenants.inbound_calls_limit.tooltip = Σας επιτρέπει να ορίσετε τον αριθμό ταυτόχρονων εισερχόμενων κλήσεων που επιτρέπονται για αυτόν τον tenant.
+tenants.inbound_calls_limit.invalid = Δώσατε μη έγκυρη τιμή στο πεδίο ορίου εισερχόμενων κλήσεων. Η τιμή πρέπει να είναι έγκυρος ακέραιος αριθμός.
+tenants.mfa_allowed = Να επιτρέπεται 2FA
+tenants.mfa_allowed.tooltip = Όταν είναι ενεργό, οι χρήστες αυτού του tenant μπορούν να ενεργοποιήσουν και να χρησιμοποιήσουν τον έλεγχο ταυτότητας δύο παραγόντων (2FA) για πρόσθετη ασφάλεια.
+tenants.shared_trunks = Κοινόχρηστα trunks
+tenants.shared_trunks.tooltip = Επιλέξτε trunks που μπορεί να χρησιμοποιεί αυτός ο tenant για κλήσεις έκτακτης ανάγκης ή αποστολή fax.

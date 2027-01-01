@@ -1,0 +1,14 @@
+module.jmeet = Βιντεοδιάσκεψη
+menu.jmeet = {module.jmeet}
+jmeet.general = {vitalpbx.general}
+jmeet.vitalpbx = {app.name}
+jmeet.jitsi = Jitsi
+jmeet.custom = Προσαρμοσμένο
+jmeet.server = Διακομιστής
+jmeet.server.tooltip = Επιλέξτε τον διακομιστή όπου θα φιλοξενηθεί η συνδιάσκεψη
+jmeet.custom_server = Προσαρμοσμένος διακομιστής
+jmeet.custom_server.tooltip = Εδώ μπορείτε να ορίσετε τον δικό σας διακομιστή όπου θα πραγματοποιείται η συνδιάσκεψη
+jmeet.room = Όνομα αίθουσας
+jmeet.room.tooltip = Όνομα αίθουσας για συμμετοχή ή έναρξη νέας συνδιάσκεψης
+jmeet.join_create = Συμμετοχή / Δημιουργία
+jmeet.url = URL

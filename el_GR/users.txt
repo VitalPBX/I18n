@@ -1,0 +1,66 @@
+menu.users = Χρήστες
+module.users = Χρήστες
+users = Χρήστες
+users.confirm_delete = Είστε βέβαιοι ότι θέλετε να διαγράψετε αυτόν τον χρήστη;
+users.delete = Διαγραφή
+users.deleting_last_privileged_user = Δεν είναι δυνατή η διαγραφή του τελευταίου χρήστη που μπορεί να αλλάζει δικαιώματα χρηστών.
+users.deleting_self = Δεν μπορείτε να διαγράψετε τον εαυτό σας.
+users.dept = Τμήμα
+users.dept.tooltip = Τμήμα χρήστη (π.χ.: Ανάπτυξη)
+users.general = Γενικά
+users.locale = Γλώσσα
+users.locale.tooltip = Γλώσσα περιβάλλοντος.
+users.multitab = Πολλαπλές καρτέλες
+users.multitab.tooltip = Επιλέξτε αν θέλετε πολλαπλές καρτέλες στο περιβάλλον!
+users.name = Ονοματεπώνυμο
+users.name.tooltip = Ονοματεπώνυμο του χρήστη.
+users.password = Κωδικός πρόσβασης
+users.password.tooltip.add = Ο ασφαλής κωδικός πρόσβασής σας για σύνδεση.
+users.password.tooltip.edit = Κωδικός πρόσβασης χρήστη (αφήστε κενό για να διατηρηθεί ο ίδιος κωδικός).
+users.role = Προφίλ
+users.role.tooltip = Προφίλ που χρησιμοποιεί αυτός ο χρήστης.
+users.settings = Ρυθμίσεις
+users.startup = Αρχική οθόνη
+users.startup.tooltip = Ποια οθόνη θα εμφανίζεται κατά τη σύνδεση στο σύστημα.
+users.theme = Θέμα GUI
+users.theme.tooltip = Θέμα για την εμφάνιση του GUI.
+users.timezone = Ζώνη ώρας
+users.timezone.tooltip =
+	Ζώνη ώρας χρήστη. Χρησιμοποιείται για την εμφάνιση αναφορών και άλλων δεδομένων που σχετίζονται με ώρα και ημερομηνία. Η επιλογή <b>System</b>
+	σας επιτρέπει να λαμβάνεται η ζώνη ώρας αυτού του χρήστη απευθείας από το σύστημα του τηλεφωνικού κέντρου.
+users.username.duplicate = Το όνομα σύνδεσης %s χρησιμοποιείται ήδη.
+users.user = Όνομα χρήστη
+users.user.tooltip = Όνομα που χρησιμοποιείται για σύνδεση (ψευδώνυμο).
+users.portalexten = Εκχωρημένο εσωτερικό
+users.portalexten.tooltip = Εσωτερικό που έχει εκχωρηθεί για πρόσβαση στην πύλη.
+users.validate.blank_username = Το όνομα χρήστη δεν μπορεί να είναι κενό και πρέπει να έχει τουλάχιστον 4 χαρακτήρες
+users.validate.blank_password = Ο κωδικός πρόσβασης δεν μπορεί να είναι κενός
+users.validate.profile = Το προφίλ χρήστη δεν είναι έγκυρο
+users.validate.displayname = Το ονοματεπώνυμο δεν μπορεί να είναι κενό
+users.change_language = Αλλαγή γλώσσας
+users.deleting_default = Δεν μπορείτε να διαγράψετε αυτόν τον χρήστη επειδή έχει οριστεί ως προεπιλεγμένος χρήστης
+users.username.duplicated = Το όνομα χρήστη που δώσατε χρησιμοποιείται ήδη
+users.email.duplicated = Το email που δώσατε χρησιμοποιείται ήδη
+users.email = E-mail
+users.email.tooltip = Διεύθυνση email του χρήστη για σύνδεση
+users.email.duplicate = Η διεύθυνση e-mail που δώσατε χρησιμοποιείται ήδη
+users.tenants = Tenants
+users.tenants.tooltip = Σας επιτρέπει να ορίσετε σε ποιους tenants θα έχει πρόσβαση αυτός ο χρήστης
+users.validations.no_tenants = Δεν έχουν εκχωρηθεί tenants σε αυτόν τον χρήστη. Εκχωρήστε τουλάχιστον έναν tenant.
+users.dark_mode = Σκούρο θέμα
+users.dark_mode.tooltip = Ενεργοποίηση/απενεργοποίηση σκούρου θέματος για το GUI
+users.visible_by_others = Ορατός σε άλλους
+users.visible_by_others.tooltip =
+	Σας επιτρέπει να ορίσετε αν αυτός ο χρήστης θα είναι ορατός σε άλλους ώστε να μπορούν να τον ενημερώσουν. Ωστόσο, οι διαχειριστές θα μπορούν πάντα
+	να βλέπουν όλους τους χρήστες, ακόμη κι αν αυτή η επιλογή είναι απενεργοποιημένη.
+users.mfa_enabled = Ενεργοποίηση 2FA
+users.mfa_enabled.tooltip =
+    Όταν είναι ενεργό, ο χρήστης θα πρέπει να εισάγει έναν εξαψήφιο κωδικό (που δημιουργείται από την εφαρμογή <b>Google Authenticator</b>) μετά
+    την επικύρωση των στοιχείων σύνδεσης.
+users.auth_app_credentials = Προσθήκη εφαρμογής ελέγχου ταυτότητας
+users.not_found = Δεν είναι δυνατή η εύρεση του ζητούμενου χρήστη.
+users.ga.qr = Σάρωση QR
+users.ga.code = Κλειδί ρύθμισης
+users.ga.qr_help = Κατεβάστε τη δωρεάν εφαρμογή {0}, προσθέστε νέο λογαριασμό και σαρώστε αυτόν τον κωδικό QR για να ρυθμίσετε τον λογαριασμό σας.
+users.ga.code_help = Κατεβάστε τη δωρεάν εφαρμογή {0}, προσθέστε νέο λογαριασμό και εισαγάγετε αυτόν τον κωδικό για να ρυθμίσετε τον λογαριασμό σας.
+users.ga.code_copied = Το κλειδί ρύθμισης αντιγράφηκε στο πρόχειρο.

@@ -1,0 +1,23 @@
+module.domotic_notifications = Ειδοποιήσεις οικιακού αυτοματισμού
+
+domotic_notifications.general.tab = {vitalpbx.general}
+
+domotic_notifications.unit_id = Μονάδα
+domotic_notifications.unit_id.help = Ανάλογα με τη μονάδα που θα επιλέξετε, θα εμφανιστούν οι συσκευές προς ρύθμιση.
+domotic_notifications.device_id = Συσκευή
+domotic_notifications.device_id.help = Η συσκευή για την οποία θα ρυθμιστεί η ειδοποίηση.
+domotic_notifications.device_id.select_one = -- Επιλέξτε --
+domotic_notifications.recording_id = Μήνυμα καλωσορίσματος
+domotic_notifications.recording_id.help = Ήχος που θα αναπαράγεται όταν ενεργοποιηθεί η συσκευή
+domotic_notifications.enabled = Ενεργό
+domotic_notifications.enabled.help = Ενεργοποίηση των ειδοποιήσεων για αυτή τη συσκευή
+domotic_notifications.destination = Προορισμός
+
+domotic_notifications.validation.device_id = Η συσκευή είναι υποχρεωτική.
+domotic_notifications.validation.recording_id = Ο ήχος της ειδοποίησης είναι υποχρεωτικός.
+domotic_notifications.validation.mod_destination = Η λειτουργική μονάδα προορισμού είναι υποχρεωτική.
+domotic_notifications.validation.destination = Ο προορισμός είναι υποχρεωτικός.
+
+domotic_notifications.delete = {vitalpbx.delete}
+domotic_notifications.delete.message = Είστε βέβαιοι ότι θέλετε να διαγράψετε αυτή την ειδοποίηση;
+

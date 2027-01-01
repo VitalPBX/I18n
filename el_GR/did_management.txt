@@ -1,0 +1,12 @@
+did_management = Διαχείριση DID
+menu.did_management = {did_management}
+module.did_management = {did_management}
+did_management.general = {vitalpbx.general}
+did_management.did = DID
+did_management.tenant = Tenant
+did_management.actions = {actions}
+did_management.add = Προσθήκη DID
+did_management.did.tooltip = Ο αριθμός DID προς ανάθεση.
+did_management.tenant.tooltip = Ο tenant στον οποίο θα ανήκει το DID.
+did_management.description = {description}
+did_management.description.tooltip = Σύντομη περιγραφή για αναφορά.

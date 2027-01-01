@@ -1,0 +1,33 @@
+menu.rtp_settings = Ρυθμίσεις RTP
+module.rtp_settings = Ρυθμίσεις RTP
+rtp_settings.general = Γενικά
+rtp_settings.certificate_id = Πιστοποιητικό
+rtp_settings.certificate_id.tooltip = Αρχείο πιστοποιητικού του διακομιστή.
+rtp_settings.rtpstart = Αρχή RTP
+rtp_settings.rtpstart.tooltip = Υποδεικνύει από πού ξεκινά το εύρος θυρών.
+rtp_settings.rtpend = Τέλος RTP
+rtp_settings.rtpend.tooltip = Υποδεικνύει το τέλος του εύρους θυρών.
+rtp_settings.strictrtp = Αυστηρό RTP
+rtp_settings.strictrtp.tooltip = Ενεργοποίηση αυστηρής προστασίας RTP. Απορρίπτονται τα πακέτα RTP που δεν προέρχονται από την πηγή της ροής RTP.
+rtp_settings.rtpchecksums = Checksums RTP
+rtp_settings.rtpchecksums.tooltip = Ενεργοποίηση ή απενεργοποίηση των UDP checksums στην κίνηση RTP.
+rtp_settings.icesupport = Υποστήριξη ICE
+rtp_settings.icesupport.tooltip = Ενεργοποίηση ή απενεργοποίηση της υποστήριξης ICE. Η επιλογή αυτή είναι απενεργοποιημένη από προεπιλογή.
+rtp_settings.stunaddr = Διακομιστής STUN
+rtp_settings.stunaddr.tooltip = Όνομα host ή διεύθυνση του διακομιστή STUN που χρησιμοποιείται για τον προσδιορισμό της εξωτερικής διεύθυνσης IP και θύρας στην οποία είναι προσβάσιμη μια συνεδρία RTP. Ο αριθμός θύρας είναι προαιρετικός.
+rtp_settings.turnaddr = Διακομιστής TURN
+rtp_settings.turnaddr.tooltip = Όνομα host ή διεύθυνση του διακομιστή TURN που θα χρησιμοποιείται ως αναμεταδότης (relay). Ο αριθμός θύρας είναι προαιρετικός.
+rtp_settings.turnusername = Όνομα χρήστη διακομιστή TURN
+rtp_settings.turnusername.tooltip = Όνομα χρήστη για την ταυτοποίηση στον διακομιστή αναμετάδοσης TURN.
+rtp_settings.turnpassword = Κωδικός πρόσβασης διακομιστή TURN
+rtp_settings.turnpassword.tooltip = Κωδικός πρόσβασης για την ταυτοποίηση στον διακομιστή αναμετάδοσης TURN.
+rtp_settings.ice_host_candidates = Ρυθμίσεις ICE host
+rtp_settings.local_address = Τοπική διεύθυνση
+rtp_settings.advertised_address = Δημοσιοποιούμενη διεύθυνση
+rtp_settings.include_local_address = Συμπερίληψη τοπικής διεύθυνσης
+rtp_settings.ice_host_candidates.tooltip =
+	Όταν το Asterisk βρίσκεται πίσω από στατικό NAT ένα-προς-ένα και χρησιμοποιείται ICE, το ICE θα εκθέσει την εσωτερική διεύθυνση IP του διακομιστή
+	ως έναν από τους host candidates. Παρόλο που η χρήση STUN (δείτε την επιλογή διαμόρφωσης 'stunaddr') παρέχει μια
+	δημόσια προσβάσιμη IP, η εσωτερική IP θα αποστέλλεται και πάλι στο απομακρυσμένο άκρο. Για να αποκρύψετε την τοπολογία του εσωτερικού
+	δικτύου σας, μπορείτε να παρακάμψετε τους host candidates που στέλνει το Asterisk στο απομακρυσμένο άκρο. Αν ορίσετε οτιδήποτε
+	εδώ, σχεδόν σίγουρα ΔΕΝ θα θέλετε να ορίσετε τις διευθύνσεις 'Διακομιστής STUN' ή 'Διακομιστής TURN'.

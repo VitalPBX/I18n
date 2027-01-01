@@ -1,0 +1,25 @@
+ha_monitor = Παρακολούθηση HA
+menu.ha_monitor = {ha_monitor}
+module.ha_monitor = Παρακολούθηση HA
+ha_monitor.master = Κύριος (Master)
+ha_monitor.standby = Αναμονή (Standby)
+ha_monitor.unstandby = Εκκίνηση διακομιστή
+ha_monitor.started = Σε λειτουργία
+ha_monitor.stopped = Σε διακοπή
+ha_monitor.hdd = Συγχρονισμός δίσκου
+ha_monitor.database = Βάση δεδομένων
+ha_monitor.dahdi = DAHDI
+ha_monitor.asterisk = Asterisk
+ha_monitor.vitalpbx = VitalPBX
+ha_monitor.bascul = Εναλλαγή ρόλων
+ha_monitor.confirm_bascul.title = Αλλαγή των ρόλων των διακομιστών στην υψηλή διαθεσιμότητα
+ha_monitor.confirm_bascul =
+    <strong>ΠΡΟΣΟΧΗ!</strong> Όλες οι κλήσεις σε εξέλιξη θα χαθούν και το σύστημα θα είναι μη διαθέσιμο για λίγα δευτερόλεπτα.<br>
+    <strong>Είστε βέβαιοι ότι θέλετε να γίνει εναλλαγή από {0} σε {1}; </strong>
+ha_monitor.success = Η εναλλαγή ρόλων εκτελέστηκε με επιτυχία
+ha_monitor.executed = Η εναλλαγή ρόλων εκτελείται στο παρασκήνιο
+ha_monitor.confirm_unstandby.title = Επιβεβαίωση εκκίνησης
+ha_monitor.confirm_unstandby =
+    Είστε βέβαιοι ότι θέλετε να εκτελέσετε την εκκίνηση τώρα;
+ha_monitor.executed_unstandby = Η λειτουργία αναμονής εκτελέστηκε με επιτυχία
+ha_monitor.off = Διακομιστής εκτός λειτουργίας

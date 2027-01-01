@@ -1,0 +1,26 @@
+menu.emergency_numbers = Αριθμοί έκτακτης ανάγκης
+module.emergency_numbers = {menu.emergency_numbers}
+emergency_numbers.general = {vitalpbx.general}
+emergency_numbers.trunks = Trunks
+emergency_numbers.trunks.tooltip = Λίστα trunks που μπορούν να χρησιμοποιηθούν σε περίπτωση κλήσης έκτακτης ανάγκης
+emergency_numbers.legend = Λίστα αριθμών έκτακτης ανάγκης
+emergency_numbers.number = Αριθμός
+emergency_numbers.number.tooltip = Τηλεφωνικός αριθμός επικοινωνίας με τις τοπικές υπηρεσίες έκτακτης ανάγκης για βοήθεια
+emergency_numbers.number.placeholder = π.χ.: 911
+emergency_numbers.description = Όνομα υπηρεσίας
+emergency_numbers.description.tooltip = Όνομα της υπηρεσίας που αντιστοιχεί σε αυτόν τον τηλεφωνικό αριθμό. π.χ.: Αστυνομία, Πυροσβεστική, Ασθενοφόρο κ.λπ.
+emergency_numbers.description.placeholder = π.χ.: Αστυνομία, Πυροσβεστική, Ασθενοφόρο κ.λπ.
+emergency_numbers.validation.invalid_number =
+	Ο αριθμός <b>"{0}"</b> έχει μη έγκυρη μορφή. Παρακαλώ εισαγάγετε έγκυρο αριθμό τηλεφώνου.
+	Μπορεί να περιέχει τους εξής χαρακτήρες: *,#,+
+emergency_numbers.cat_description = Περιγραφή
+emergency_numbers.cat_description.tooltip = Σύντομη περιγραφή για την εύκολη αναγνώριση αυτής της λίστας αριθμών έκτακτης ανάγκης
+emergency_numbers.validation.no_desc = Δεν δόθηκε περιγραφή. Παρακαλώ εισαγάγετε έγκυρη περιγραφή
+emergency_numbers.validation.no_trunks = Δεν επιλέχθηκαν trunks. Παρακαλώ επιλέξτε τουλάχιστον ένα trunk.
+emergency_numbers.validation.no_numbers = Δεν δόθηκαν αριθμοί. Παρακαλώ προσθέστε τουλάχιστον έναν αριθμό.
+emergency_numbers.validation.n_duplicated =
+	Ο αριθμός έκτακτης ανάγκης {0} χρησιμοποιείται ήδη από την εξής κατηγορία αριθμών έκτακτης ανάγκης: <b>{1}</b>.
+emergency_numbers.email_addresses = Διευθύνσεις email
+emergency_numbers.email_addresses.tooltip =
+	Διευθύνσεις email που θα λαμβάνουν ειδοποίηση όταν καλείται οποιοσδήποτε από τους αριθμούς έκτακτης ανάγκης που ορίζονται εδώ
+emergency_numbers.validation.invalid_email = Η διεύθυνση email <b>{0}</b> δεν είναι έγκυρη.

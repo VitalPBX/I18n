@@ -1,0 +1,59 @@
+maintenance = Συντήρηση
+menu.maintenance = {maintenance}
+module.maintenance = {maintenance}
+maintenance.general = {vitalpbx.general}
+maintenance.cdr_preservation = Διαγραφή παλαιότερων CDR
+maintenance.cdr_preservation.tooltip =
+	Σας επιτρέπει να ορίσετε τον μέγιστο αριθμό ημερών που θα διατηρούνται τα CDR. Τα CDR με μεγαλύτερη ηλικία
+    από τις ημέρες που ορίζονται εδώ θα διαγράφονται
+maintenance.recordings_preservation = Διαγραφή παλαιότερων ηχογραφήσεων
+maintenance.recordings_preservation.tooltip =
+	Σας επιτρέπει να ορίσετε τον μέγιστο αριθμό ημερών που θα διατηρούνται οι ηχογραφήσεις. Οι ηχογραφήσεις με μεγαλύτερη ηλικία
+	από τις ημέρες που ορίζονται εδώ θα διαγράφονται
+maintenance.recordings_min_duration = Διαγραφή σύντομων ηχογραφήσεων
+maintenance.recordings_min_duration.tooltip =
+	Σας επιτρέπει να ορίσετε την ελάχιστη διάρκεια σε δευτερόλεπτα κάτω από την οποία μια ηχογράφηση θεωρείται πολύ σύντομη και διαγράφεται
+maintenance.convert_recordings = Μετατροπή ηχογραφήσεων
+maintenance.convert_recordings.tooltip = Ενεργοποίηση / απενεργοποίηση της μετατροπής των καταγραφών κλήσεων σε MP3
+maintenance.schedule = Χρονοπρογραμματισμός
+maintenance.schedule.tooltip =
+	Σας επιτρέπει να ορίσετε το χρονοδιάγραμμα με το οποίο θα εκτελείται η συντήρηση του PBX (μετατροπή ηχογραφήσεων,
+	εκκαθάριση ηχογραφήσεων και CDR κ.λπ.). Αν δεν επιλεγεί χρονοδιάγραμμα, όλες οι επιλογές συντήρησης θα απενεργοποιηθούν
+maintenance.execute = Εκτέλεση τώρα
+maintenance.confirm_mcp.title = Επιβεβαίωση συντήρησης
+maintenance.confirm_mcp =
+	Είστε βέβαιοι ότι θέλετε να εκτελέσετε τη συντήρηση τώρα; <br> Αυτό μπορεί να διαρκέσει αρκετά λεπτά, ειδικά αν έχετε
+	πολλές ηχογραφήσεις προς μετατροπή
+maintenance.executed = Η συντήρηση εκτελείται στο παρασκήνιο
+maintenance.no_license_notification =
+	Οι ακόλουθες λειτουργίες: "Διαγραφή παλαιότερων ηχογραφήσεων" & "Μετατροπή ηχογραφήσεων", δεν θα λειτουργούν μέχρι να ενεργοποιήσετε αυτό το πρόσθετο
+	με έγκυρη άδεια χρήσης.
+maintenance.enabled = Ενεργό
+maintenance.enabled.tooltip =
+	Σας επιτρέπει να ενεργοποιήσετε ή να απενεργοποιήσετε τη συντήρηση του PBX.
+maintenance.validation.enabled_without_cron = Η συντήρηση έχει ενεργοποιηθεί, αλλά δεν έχει επιλεγεί προφίλ cron
+maintenance.tenant = Tenant
+maintenance.tenant.tooltip = Σας επιτρέπει να επιλέξετε το tenant στο οποίο θα εφαρμοστούν οι ρυθμίσεις συντήρησης
+maintenance.mcp.invalid_tenant = Η συντήρηση δεν μπορεί να εκτελεστεί επειδή δώσατε μη έγκυρα στοιχεία
+maintenance.voicemail_preservation = Διαγραφή παλαιότερων φωνητικών μηνυμάτων
+maintenance.voicemail_preservation.tooltip =
+	Σας επιτρέπει να ορίσετε τον μέγιστο αριθμό ημερών που θα διατηρούνται οι ηχογραφήσεις του φωνητικού ταχυδρομείου. Οι ηχογραφήσεις
+	φωνητικού ταχυδρομείου με μεγαλύτερη ηλικία από τις ημέρες που ορίζονται εδώ θα διαγράφονται
+maintenance.conversion_quality = Ποιότητα ήχου
+maintenance.conversion_quality.tooltip =
+	Η ποιότητα ήχου που θα εφαρμόζεται κατά τη μετατροπή από WAV σε MP3. Οι υψηλότερες ποιότητες δίνουν καλύτερο ήχο, αλλά καταλαμβάνουν περισσότερο χώρο
+	στον σκληρό δίσκο· οι χαμηλότερες ποιότητες δίνουν μικρότερα αρχεία ήχου, αλλά με χαμηλότερη ποιότητα.
+maintenance.good = Καλή ({0}k)
+maintenance.medium = Μέτρια ({0}k)
+maintenance.best = Βέλτιστη ({0}k)
+maintenance.high = Υψηλή ({0}k)
+maintenance.sms_preservation = Διαγραφή παλαιότερων SMS
+maintenance.sms_preservation.tooltip =
+    Αν οριστεί, τα SMS που είναι παλαιότερα από τον αριθμό ημερών που ορίζεται εδώ διαγράφονται.
+    Για να απενεργοποιήσετε τη διαγραφή SMS, αφήστε κενό αυτό το πεδίο ή ορίστε το σε μηδέν.
+maintenance.logger_preservation = Διαγραφή παλαιότερων συμβάντων καταγραφής
+maintenance.logger_preservation.tooltip =
+    Σας επιτρέπει να ορίσετε τον μέγιστο αριθμό ημερών που θα διατηρούνται τα συμβάντα καταγραφής. Τα συμβάντα
+    με μεγαλύτερη ηλικία από τις ημέρες που ορίζονται εδώ θα διαγράφονται.
+
+

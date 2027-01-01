@@ -1,0 +1,16 @@
+pjsip_endpoints = PJSIP Endpoints
+menu.pjsip_endpoints = {pjsip_endpoints}
+module.pjsip_endpoints = {pjsip_endpoints}
+pjsip_endpoints.endpoints = Endpoints
+pjsip_endpoints.max_contacts = Μέγιστες επαφές
+pjsip_endpoints.contacts = Επαφές
+pjsip_endpoints.endpoint = Endpoint
+pjsip_endpoints.extension = Εσωτερικό
+pjsip_endpoints.trunk_name = Όνομα trunk
+pjsip_endpoints.match = Αντιστοίχιση
+pjsip_endpoints.trunks = Trunks
+pjsip_endpoints.registrations = Εξερχόμενες εγγραφές
+pjsip_endpoints.client_uri = URI πελάτη
+pjsip_endpoints.server_uri = URI διακομιστή
+pjsip_endpoints.status = Κατάσταση
+pjsip_endpoints.tenant = Tenant

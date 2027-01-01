@@ -1,0 +1,44 @@
+rooms_statuses = Κωδικοί κατάστασης δωματίων
+minibar_items = Είδη minibar
+pms_settings = Γενικές ρυθμίσεις
+menu.hotel = Διαχείριση ξενοδοχείου
+menu.rooms_statuses = {rooms_statuses}
+module.rooms_statuses = {rooms_statuses}
+menu.minibar_items = {minibar_items}
+module.minibar_items = {minibar_items}
+feature_code.hotel_services = Υπηρεσίες ξενοδοχείου
+feature_code.mini_bar = Minibar
+rooms_statuses.general = {vitalpbx.general}
+rooms_statuses.extension = {extension}
+rooms_statuses.extension.tooltip = Ο αριθμός που καλείτε για να ενημερώσετε την κατάσταση του δωματίου.
+rooms_statuses.description = {description}
+rooms_statuses.description.tooltip = Σύντομη περιγραφή για την αναγνώριση αυτού του στοιχείου.
+rooms_statuses.status = Κωδικός κατάστασης
+rooms_statuses.status.tooltip = Ο κωδικός που θα αποστέλλεται στο PMS.
+minibar_items.general = {vitalpbx.general}
+minibar_items.description = {description}
+minibar_items.description.tooltip = {rooms_statuses.description.tooltip}
+minibar_items.extension = Εσωτερικό
+minibar_items.extension.tooltip = Εσωτερικό που καλείτε για να προσθέσετε ένα είδος minibar στην κατανάλωση του δωματίου.
+minibar_items.code = Κωδικός
+minibar_items.code.tooltip = Ο κωδικός που θα αποστέλλεται στο PMS.
+minibar_items.extension.validation.duplicated = Υπάρχει ήδη άλλο είδος με τον ίδιο αριθμό εσωτερικού.
+minibar_items.code.validation.duplicated = Υπάρχει ήδη άλλο είδος με τον ίδιο κωδικό.
+minibar_items.announ = Ανακοίνωση
+minibar_items.announ.tooltip = Ήχος που αναπαράγεται μετά την προσθήκη των ειδών minibar στην κατανάλωση του δωματίου. Από προεπιλογή αναπαράγεται ένας χαρακτηριστικός ήχος (beep).
+rooms_statuses.announ = {minibar_items.announ}
+rooms_statuses.announ.tooltip = Ήχος που αναπαράγεται μετά την ενημέρωση της κατάστασης του δωματίου. Από προεπιλογή αναπαράγεται ένας χαρακτηριστικός ήχος (beep).
+hotel_management.max_numbers_of_items_reached =
+    Δεν μπορείτε να προσθέσετε περισσότερα από δύο στοιχεία σε αυτή τη μονάδα με τη δωρεάν έκδοση του πρόσθετου Hotel Management.
+menu.pms_settings = {pms_settings}
+module.pms_settings = {pms_settings} ξενοδοχείου
+pms_settings.general = {vitalpbx.general}
+pms_settings.cos = {class_of_service}
+pms_settings.cos.tooltip =
+    Κατηγορία υπηρεσίας που θα ρυθμίζεται σε ένα εσωτερικό μετά από επιτυχή αναχώρηση (checkout) από το δωμάτιο. Αν επιλέξετε την τιμή
+    "Default", το σύστημα θα χρησιμοποιήσει την προεπιλεγμένη κατηγορία υπηρεσίας του τηλεφωνικού κέντρου.
+pms_settings.mwc = Πολλαπλές κλήσεις αφύπνισης
+pms_settings.mwc.tooltip = Αν οριστεί σε "Ναι", ένα δωμάτιο θα μπορεί να έχει περισσότερες από μία υπηρεσίες κλήσης αφύπνισης.
+pms_settings.show_language = Εμφάνιση γλώσσας στην οθόνη
+pms_settings.show_language.tooltip =
+    Αν οριστεί σε "Ναι", η γλώσσα που έχει ρυθμιστεί για το εσωτερικό θα προστίθεται στην αρχή του ονόματος Caller ID.

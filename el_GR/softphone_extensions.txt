@@ -1,0 +1,5 @@
+module.softphone_extensions = Συσκευές softphone
+menu.softphone_extensions = {module.softphone_extensions}
+softphone_extensions.max_reached =
+	Δεν επιτρέπεται να προσθέσετε περισσότερες από {0} συσκευές
+softphone_extensions.general = {vitalpbx.general}

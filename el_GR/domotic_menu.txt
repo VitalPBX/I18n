@@ -1,0 +1,6 @@
+menu.domotic = Οικιακός αυτοματισμός
+menu.domotic_conf = Διαμόρφωση
+menu.domotic_units = Μονάδες
+menu.domotic_devices = Συσκευές
+menu.domotic_scenes = Σκηνές
+menu.domotic_notifications = Ειδοποιήσεις

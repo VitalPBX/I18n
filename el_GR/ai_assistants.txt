@@ -1,0 +1,143 @@
+ai_assistants = Βοηθοί AI
+ai_api_keys = Κλειδιά API
+ai_tools = Εργαλεία AI
+menu.ai_assistants = {ai_assistants}
+menu.ai_api_keys  = {ai_api_keys}
+menu.ai_tools  = {ai_tools}
+ai_assistants.unlicensed = {sms.unlicensed}
+module.ai_api_keys = Κλειδιά API AI
+module.ai_assistants = {ai_assistants}
+module.ai_tools = {ai_tools}
+ai_assistants.description = {description}
+ai_assistants.description.tooltip = Μια σύντομη περιγραφή για την αναγνώριση αυτού του στοιχείου
+ai_assistants.api_key = {voice_hub.api_key}
+ai_assistants.api_key.tooltip = Το κλειδί API που παρέχεται από την OpenAI.
+ai_api_keys.general = {vitalpbx.general}
+ai_assistants.validation.no_description = Το πεδίο "Περιγραφή" είναι υποχρεωτικό.
+ai_assistants.validation.duplicated_api_key = Το "Κλειδί API" πρέπει να είναι μοναδικό.
+ai_assistants.validation.no_api_key = Το πεδίο "Κλειδί API" είναι υποχρεωτικό.
+ai_assistants.validation.api_key_in_use = Αυτό το κλειδί API δεν μπορεί να διαγραφεί επειδή χρησιμοποιείται από τους ακόλουθους βοηθούς AI: "{0}".
+ai_assistants.general = {vitalpbx.general}
+ai_assistants.voice_profile = {recmanagement.voice_profile}
+ai_assistants.voice_profile.tooltip = Η φωνή που θα χρησιμοποιείται για την απάντηση στις ερωτήσεις των καλούντων.
+ai_assistants.model = Μοντέλο GPT
+ai_assistants.model.tooltip = Το μοντέλο GPT που χρησιμοποιεί ο βοηθός.
+ai_assistants.name = Όνομα βοηθού
+ai_assistants.name.tooltip = Το όνομα του εικονικού βοηθού.
+ai_assistants.instructions = Οδηγίες βοηθού
+ai_assistants.instructions.tooltip = Οι οδηγίες συστήματος που χρησιμοποιεί ο βοηθός.
+ai_assistants.max_interactions = Μέγιστος αριθμός αλληλεπιδράσεων
+ai_assistants.max_interactions.tooltip =
+    Ο μέγιστος αριθμός ερωτήσεων που μπορεί να απαντήσει ο βοηθός πριν στείλει τον καλούντα στον "Τελικό προορισμό".
+    Αφήστε κενό για χωρίς όριο.
+ai_assistants.welcome_msg = Μήνυμα υποδοχής
+ai_assistants.welcome_msg.tooltip =
+    Ο πρώτος ήχος που θα ακούσει ο καλών πριν αρχίσει να αλληλεπιδρά με τον βοηθό AI. Μπορεί να περιέχει ένα γενικό
+    μήνυμα υποδοχής καθώς και οδηγίες για το πώς να αλληλεπιδράσει με τον βοηθό AI.
+ai_assistants.wait_msg = Μήνυμα αναμονής
+ai_assistants.wait_msg.tooltip = Ο ήχος που θα ακούει ο καλών ενώ ο βοηθός AI επεξεργάζεται τις πληροφορίες.
+ai_assistants.inaudible_msg = Μήνυμα μη κατανοητής ομιλίας
+ai_assistants.inaudible_msg.tooltip =
+    Ο ήχος που ενημερώνει τον καλούντα ότι ο βοηθός AI δεν κατάλαβε τι είπε. Αν ο βοηθός δεν κατανοήσει
+    τι λέει ο καλών δύο φορές στη σειρά, η κλήση αποστέλλεται στον "Τελικό προορισμό".
+ai_assistants.listening_msg = Τόνος ακρόασης
+ai_assistants.listening_msg.tooltip = Ένας ήχος ή τόνος που δείχνει στον καλούντα ότι ο εικονικός βοηθός ακούει.
+ai_assistants.final_destination = Τελικός προορισμός
+ai_assistants.max_silence = Μέγιστη σιωπή
+ai_assistants.max_silence.tooltip = Ο μέγιστος χρόνος σιωπής σε δευτερόλεπτα πριν από την επεξεργασία της ερώτησης του καλούντος.
+ai_assistants.validation.field_required = Το πεδίο "{0}" είναι υποχρεωτικό.
+ai_assistants.validation.duplicated_name = Υπάρχει ήδη βοηθός με το ίδιο όνομα.
+ai_assistants.validation.invalid_api_key = Το επιλεγμένο κλειδί API δεν είναι έγκυρο.
+ai_assistants.validation.invalid_model = Το επιλεγμένο μοντέλο GPT δεν είναι έγκυρο.
+ai_assistants.validation.invalid_voice_profile = Το επιλεγμένο φωνητικό προφίλ δεν είναι έγκυρο.
+ai_assistants.validation.min = Η ελάχιστη τιμή για το πεδίο "{0}" είναι "{1}".
+ai_assistants.validation.no_numeric = Το πεδίο "{0}" απαιτεί έγκυρο αριθμό.
+ai_assistants.add_file = Προσθήκη αρχείου
+ai_assistants.files = Συνημμένα αρχεία
+ai_assistants.created_at = Ημερομηνία / ώρα
+ai_assistants.file = Αρχείο
+ai_assistants.file.tooltip =
+    Αρχείο που θα χρησιμοποιεί ο βοηθός AI για να απαντά σε ερωτήσεις εκτός του μοντέλου του. Οι έγκυρες μορφές αρχείων είναι docx, pdf, json, md και txt.
+ai_assistants.upload = Μεταφόρτωση
+ai_assistants.no_file = Δεν έχετε επιλέξει αρχείο για μεταφόρτωση!
+ai_assistants.invalid_file = Το αρχείο "{0}" με τύπο MIME "{1}" δεν είναι έγκυρο!
+ai_assistants.file_successfully_added = Το αρχείο προστέθηκε επιτυχώς σε αυτόν τον agent.
+ai_assistants.file_successfully_removed = Το αρχείο αφαιρέθηκε επιτυχώς από αυτόν τον agent.
+ai_assistants.ask_a_question = Κάντε μια ερώτηση
+ai_assistants.question = Ερώτηση
+ai_assistants.question.tooltip = Μια ερώτηση για τη δοκιμή του agent AI.
+ai_assistants.ask = Ερώτηση
+ai_assistants.ask_another_question = Κάντε άλλη ερώτηση
+ai_assistants.internal_directory = Εσωτερικός κατάλογος
+ai_assistants.internal_directory.tooltip =
+    Ανάλογα με τις επιλεγμένες τιμές, οι καλούντες μπορούν να ζητήσουν μεταφορά σε συγκεκριμένο εσωτερικό χρήστη, ουρά ή ομάδα κλήσης. Η αναζήτηση γίνεται με βάση το όνομα
+    ή την περιγραφή.
+ai_assistants.id.extensions = {menu.extensions}
+ai_assistants.id.queues = {menu.queues}
+ai_assistants.id.ring_groups = {menu.ring_groups}
+ai_assistants.notifications_email = Διευθύνσεις email ειδοποιήσεων
+ai_assistants.notifications_email.tooltip =
+    Διευθύνσεις email στις οποίες θα αποστέλλεται η σύνοψη της συνομιλίας ή οποιαδήποτε ζητούμενα δεδομένα. Έχετε υπόψη ότι πρέπει να δώσετε οδηγία στο
+    AI να στείλει email μετά το τέλος της συνομιλίας.
+ai_assistants.temperature = Θερμοκρασία
+ai_assistants.temperature.tooltip =
+    Η θερμοκρασία δειγματοληψίας που θα χρησιμοποιείται, μεταξύ 0 και 2. Υψηλότερες τιμές, όπως 0.8, κάνουν την έξοδο πιο τυχαία, ενώ
+    χαμηλότερες τιμές, όπως 0.2, την κάνουν πιο εστιασμένη και ντετερμινιστική.
+ai_assistants.validation.temperature.range =
+    Πρέπει να δώσετε έγκυρη αριθμητική τιμή μεταξύ μηδέν και δύο για το πεδίο "Θερμοκρασία".
+ai_tools.general = {vitalpbx.general}
+ai_tools.ai_api_key = {voice_hub.api_key}
+ai_tools.ai_api_key.tooltip = Το κλειδί API που θα χρησιμοποιείται για τις λειτουργίες που είναι ενεργές σε αυτή την ενότητα.
+ai_tools.voicemail_transcription = Απομαγνητοφώνηση φωνητικού ταχυδρομείου
+ai_tools.voicemail_transcription.tooltip = Όταν είναι ενεργό, θα εμφανίζεται ένα πλαίσιο επιλογής σε κάθε εσωτερικό για την ενεργοποίηση ή απενεργοποίηση της απομαγνητοφώνησης.
+ai_tools.call_recordings_transcription = Απομαγνητοφώνηση καταγραφών κλήσεων
+ai_tools.call_recordings_transcription.tooltip = Όταν είναι ενεργό, θα εμφανίζεται ένα εικονίδιο στην ενότητα CDR για την απομαγνητοφώνηση των καταγραφών κλήσεων.
+ai_tools.validation.no_api_key = Δεν έχει επιλεγεί κλειδί API. Επιλέξτε ένα κλειδί API για να ενεργοποιήσετε τις λειτουργίες απομαγνητοφώνησης AI.
+ai_assistants.validation.api_key_in_use_by_tools = Αυτό το κλειδί API δεν μπορεί να διαγραφεί επειδή χρησιμοποιείται αυτή τη στιγμή από την ενότητα Εργαλεία AI.
+ai_tools.language = Γλώσσα
+ai_tools.language.tooltip =
+    Ορίζει τη γλώσσα του ήχου εισόδου για την απομαγνητοφώνηση. Η επιλογή της σωστής γλώσσας βελτιώνει την ακρίβεια της απομαγνητοφώνησης.
+    Όταν είναι επιλεγμένο το 'Αυτόματα', το AI θα προσπαθήσει να ανιχνεύσει αυτόματα τη γλώσσα.
+ai_tools.auto = Αυτόματα
+ai_tools.temperature = Θερμοκρασία
+ai_tools.temperature.tooltip =
+    Αυτή η ρύθμιση προσαρμόζει τη μεταβλητότητα των αποτελεσμάτων της απομαγνητοφώνησης. Υψηλότερες τιμές (π.χ. 0.8) κάνουν την απομαγνητοφώνηση
+    πιο δημιουργική και ευέλικτη, ενώ χαμηλότερες τιμές (π.χ. 0.2) την κάνουν πιο ακριβή και συνεπή. Αν οριστεί 0,
+    το AI θα βελτιστοποιεί αυτόματα τη ρύθμιση για μέγιστη ακρίβεια.
+ai_tools.pbx_assistant = Βοηθός PBX
+ai_tools.pbx_assistant.tooltip =
+    Όταν είναι ενεργό, θα εμφανίζεται ένα εικονίδιο chatbot στην επάνω γραμμή πλοήγησης, που επιτρέπει στους χρήστες να συνομιλούν με έναν βοηθό AI εξειδικευμένο
+    στις ρυθμίσεις του PBX.
+ai_tools.pbx_assistant.disable = Ο βοηθός PBX είναι αυτή τη στιγμή απενεργοποιημένος. Για να τον ενεργοποιήσετε, μεταβείτε στην ενότητα Εργαλεία AI.
+conversational_ai = Συνομιλιακό AI
+menu.conversational_ai = {conversational_ai}
+module.conversational_ai = {conversational_ai}
+conversational_ai.general = {vitalpbx.general}
+conversational_ai.description = {ai_assistants.description}
+conversational_ai.description.tooltip = Μια σύντομη περιγραφή
+conversational_ai.instructions = {ai_assistants.instructions}
+conversational_ai.instructions.tooltip =
+    Οι προεπιλεγμένες οδηγίες συστήματος (δηλ. μήνυμα συστήματος) που προτάσσονται στις κλήσεις του μοντέλου. Αυτό το πεδίο σας επιτρέπει να καθοδηγείτε
+    το μοντέλο ως προς τις επιθυμητές απαντήσεις. Μπορείτε να δώσετε οδηγίες για το περιεχόμενο και τη μορφή των απαντήσεων (π.χ. "να είσαι εξαιρετικά
+    σύντομος", "να είσαι φιλικός", "ακολουθούν παραδείγματα καλών απαντήσεων") και για τη συμπεριφορά του ήχου (π.χ. "μίλα γρήγορα",
+    "βάλε συναίσθημα στη φωνή σου", "γέλα συχνά"). Δεν είναι εγγυημένο ότι οι οδηγίες θα ακολουθηθούν από
+    το μοντέλο, αλλά το καθοδηγούν ως προς την επιθυμητή συμπεριφορά.
+conversational_ai.api_key = {ai_assistants.api_key}
+conversational_ai.api_key.tooltip = {ai_assistants.api_key.tooltip}
+conversational_ai.model = {ai_assistants.model}
+conversational_ai.model.tooltip = Το μοντέλο GPT που θα χρησιμοποιηθεί.
+conversational_ai.voice = Φωνή
+conversational_ai.voice.tooltip = Η φωνή που θα χρησιμοποιεί το AI για να απαντά.
+conversational_ai.providers.twilio = Twilio
+conversational_ai.provider = Πάροχος
+conversational_ai.provider.tooltip = Ο πάροχος φωνής που θα διαχειρίζεται τη ροή πολυμέσων για απρόσκοπτη αμφίδρομη επικοινωνία σε πραγματικό χρόνο.
+conversational_ai.webhook_url = Webhook URL
+conversational_ai.webhook_url.tooltip = Το Webhook URL που πρέπει να ρυθμίσετε στην πύλη του παρόχου VoIP σας.
+conversational_ai.url_copied = Το Webhook URL αντιγράφηκε στο πρόχειρο!
+ai_assistants.transcription_model = Μοντέλο απομαγνητοφώνησης
+ai_assistants.transcription_model.tooltip = Το μοντέλο που χρησιμοποιείται για τη μετατροπή του ήχου του καλούντος σε κείμενο πριν σταλεί στους βοηθούς AI για επεξεργασία.
+ai_tools.transcription_model = {ai_assistants.transcription_model}
+ai_tools.transcription_model.tooltip = Το μοντέλο που χρησιμοποιείται για τη μετατροπή του ήχου των φωνητικών μηνυμάτων σε κείμενο.
+ai_assistants.agent_unlinked =
+    Ο OpenAI Agent που ήταν συνδεδεμένος με αυτό το στοιχείο έχει διαγραφεί. Για να συνεχίσετε να χρησιμοποιείτε τις λειτουργίες AI, ενημερώστε αυτό το στοιχείο ώστε να
+    δημιουργηθεί νέος OpenAI Agent.

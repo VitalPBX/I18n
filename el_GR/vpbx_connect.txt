@@ -1,0 +1,47 @@
+menu.vpbx_connect = VitalPBX Connect
+menu.mobile_settings = Ρυθμίσεις
+menu.mobile_devices = Συσκευές
+module.mobile_settings = Ρυθμίσεις VPBX Connect
+module.mobile_devices = Συσκευές VPBX Connect
+mobile_settings.general = {vitalpbx.general}
+mobile_settings.host = Domain / IP
+mobile_settings.provisioning_host = Domain / IP provisioning
+mobile_settings.host.tooltip =
+    Σας επιτρέπει να ορίσετε το δημόσιο Domain / IP στο οποίο θα συνδέεται η εφαρμογή κινητού VitalPBX Connect
+    για τη λήψη των πληροφοριών provisioning.
+mobile_settings.licensing = Χρήση αδειών
+mobile_settings.licensing.tooltip = Εμφανίζει τον αριθμό των στοιχείων που έχουν δημιουργηθεί σε σχέση με τον αριθμό των επιτρεπόμενων στοιχείων.
+mobile_settings.host.invalid = Δώστε έγκυρη IP ή domain.
+mobile_devices.general = {vitalpbx.general}
+mobile_devices.device = Συσκευή
+mobile_devices.device.tooltip = Η συσκευή που θα ρυθμιστεί στην εφαρμογή VitalPBX Connect.
+mobile_devices.description = {description}
+mobile_devices.tenant = Tenant
+mobile_devices.tenant.tooltip = Ο tenant στον οποίο ανήκουν οι συσκευές.
+mobile_devices.enabled = Ενεργό
+mobile_devices.enabled.tooltip = Αν οριστεί σε Όχι, ο χρήστης που σχετίζεται με αυτήν τη συσκευή δεν θα μπορεί να χρησιμοποιήσει την εφαρμογή VitalPBX Connect.
+mobile_devices.actions = Ενέργειες
+mobile_devices.add = Προσθήκη νέας συσκευής
+mobile_devices.add_device = {mobile_devices.add}
+mobile_devices.validation.no_host = Δεν είναι δυνατή η προσθήκη συσκευής κινητού αν δεν έχει οριστεί το Host στις ρυθμίσεις του VitalPBX Connect.
+mobile_devices.validation.invalid_device = Φαίνεται ότι η επιλεγμένη συσκευή δεν είναι έγκυρη.
+mobile_devices.confirm_delete =
+    Η διαγραφή αυτού του στοιχείου θα έχει ως αποτέλεσμα ο χρήστης σας να χάσει τη σύνδεση με το PBX από την εφαρμογή VitalPBX Connect. Θέλετε να συνεχίσετε;
+mobile_devices.edit_device = Επεξεργασία συσκευής
+mobile_devices.protocol = Πρωτόκολλο
+mobile_devices.duplicated_device = Η επιλεγμένη συσκευή έχει ήδη προστεθεί.
+mobile_devices.validation.license_limit = Έχετε φτάσει τον μέγιστο επιτρεπόμενο αριθμό συσκευών VitalPBX Connect.
+mobile_devices.validation.tenant_limit = Δεν επιτρέπεται να προσθέσετε περισσότερες από {0} συσκευές κινητού. Επικοινωνήστε με τον πάροχο του PBX σας.
+mobile_settings.reg_host = Domain / IP εγγραφής
+mobile_settings.reg_host.tooltip =
+    Το Domain / IP που θα χρησιμοποιεί η εφαρμογή κινητού για την εγγραφή SIP. Αφήστε κενό αυτό το πεδίο αν η τιμή είναι
+    ίδια με το πεδίο "Domain / IP provisioning".
+mobile_devices.qr = Κωδικός QR
+mobile_devices.validation.cannot_show_qr = Δεν είναι δυνατή η εμφάνιση του QR επειδή τα δεδομένα που δόθηκαν δεν είναι έγκυρα.
+mobile_devices.app_link = Σύνδεσμος εφαρμογής κινητού
+mobile_settings.reg_port = Θύρα εγγραφής
+mobile_settings.reg_port.tooltip =
+    Ο αριθμός θύρας UDP/TCP για την εγγραφή SIP στην εφαρμογή κινητού. Αν μείνει κενό, η εφαρμογή θα χρησιμοποιήσει τις προεπιλεγμένες θύρες που ορίζονται στις ρυθμίσεις PJSIP.
+mobile_settings.port.validation = Ο αριθμός θύρας που εισαγάγατε δεν είναι σωστός. Εισαγάγετε έγκυρο αριθμό θύρας από 1 έως 65535.
+mobile_settings.sync_devices = Συγχρονισμός συσκευών
+mobile_settings.devices_synced = Όλες οι συσκευές συγχρονίστηκαν.

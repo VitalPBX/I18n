@@ -1,0 +1,52 @@
+menu.music_on_hold = Μουσική αναμονής
+module.music_on_hold = Μουσική αναμονής
+music_on_hold = Μουσική αναμονής
+music_on_hold.actions = Ενέργειες
+music_on_hold.close = Κλείσιμο
+music_on_hold.confirm_delete = Είστε βέβαιοι ότι θέλετε να διαγράψετε αυτή την ομάδα;
+music_on_hold.default = Προεπιλογή
+music_on_hold.default.tooltip =
+	Αν επιλεγεί, οι ήχοι αυτής της ομάδας μουσικής θα χρησιμοποιούνται για την προεπιλεγμένη κατηγορία μουσικής αναμονής. Μόνο μία ομάδα μουσικής μπορεί
+	να οριστεί ως προεπιλογή.
+music_on_hold.delete = Διαγραφή
+music_on_hold.delete.tooltip = Οριστική διαγραφή αυτού του αρχείου
+music_on_hold.download = Λήψη
+music_on_hold.duration = Διάρκεια
+music_on_hold.error = Σφάλμα
+music_on_hold.file = Αρχείο ήχου
+music_on_hold.file.invalid = Το αρχείο που δόθηκε δεν φαίνεται να είναι αρχείο ήχου
+music_on_hold.file.tooltip = Μεταφορτώστε ένα αρχείο wav ή mp3
+music_on_hold.file_not_found = Το ζητούμενο αρχείο δεν φαίνεται να υπάρχει
+music_on_hold.general = Γενικά
+music_on_hold.listen = Ακρόαση
+music_on_hold.listen.tooltip = Ακρόαση αυτού του αρχείου ήχου
+music_on_hold.name = Όνομα
+music_on_hold.name.invalid = Το όνομα δεν μπορεί να είναι κενό και πρέπει να είναι μοναδικό
+music_on_hold.name.tooltip = Όνομα για αυτή την κατηγορία μουσικής.
+music_on_hold.none = Καμία (ήχος κλήσης)
+music_on_hold.order = Ταξινόμηση
+music_on_hold.order.invalid = Η σειρά ταξινόμησης πρέπει να είναι Γραμμική ή Τυχαία
+music_on_hold.order.linear = Γραμμική
+music_on_hold.order.linear.tooltip = Αναπαραγωγή των αρχείων ήχου με τη σειρά
+music_on_hold.order.shuffle = Τυχαία
+music_on_hold.order.shuffle.tooltip = Αναπαραγωγή των αρχείων ήχου με τυχαία σειρά
+music_on_hold.order.tooltip = Σειρά αναπαραγωγής των αρχείων ήχου
+music_on_hold.sound_player = Αναπαραγωγή ήχου
+music_on_hold.mode = Λειτουργία
+music_on_hold.mode.tooltip = Ορίζει τον τρόπο αναπαραγωγής ή λήψης της μουσικής αναμονής.
+music_on_hold.mode.files = Αρχεία
+music_on_hold.mode.files.tooltip = Ανάγνωση αρχείων από φάκελο, σε οποιαδήποτε μορφή πολυμέσων υποστηρίζει το Asterisk
+music_on_hold.mode.custom = Προσαρμοσμένη
+music_on_hold.mode.custom.tooltip = Εκτέλεση προσαρμοσμένης εφαρμογής.
+music_on_hold.application = Εφαρμογή
+music_on_hold.application.tooltip =
+	Εφαρμογή που θα χρησιμοποιείται για την αναπαραγωγή ροής (streaming). Αν δεν δοθεί εφαρμογή, θα χρησιμοποιηθεί η εφαρμογή mpg123
+	με την εξής μορφή: <b>/usr/bin/mpg123 -q -r 8000 -f 8192 --mono -s</b>
+music_on_hold.streaming_url = URL ροής
+music_on_hold.streaming_url.tooltip = URL που θα μεταδίδεται από την ορισμένη εφαρμογή
+music_on_hold.streaming_format = Μορφή
+music_on_hold.streaming_format.tooltip = Η επιλογή 'format' καθορίζει τη μορφή ήχου που θα παρέχει η 'application' στο Asterisk.
+music_on_hold.insufficient_arguments = Δεν δώσατε ούτε το script της εφαρμογής ούτε URL ροής. Πρέπει να συμπληρωθεί τουλάχιστον ένα από αυτά τα πεδία.
+music_on_hold.empty = -- Κανένα --
+music_on_hold.order.randstart = Τυχαία έναρξη
+music_on_hold.order.randstart.tooltip = Όπως η «Γραμμική», αλλά το πρώτο αρχείο επιλέγεται τυχαία.

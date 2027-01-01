@@ -1,0 +1,317 @@
+menu.profiles = Προφίλ συσκευών
+module.profiles = Προφίλ συσκευών
+profiles = Προφίλ
+profiles_advanced = Για προχωρημένους
+profiles_advanced_add = Προσθήκη
+profiles_advanced_parameter = Παράμετρος
+profiles_advanced_value = Τιμή
+profiles_confirm_delete = Είστε βέβαιοι ότι θέλετε να διαγράψετε αυτό το προφίλ;
+profiles_default_delete = Τα προεπιλεγμένα προφίλ δεν μπορούν να διαγραφούν.
+profiles_delete = Διαγραφή
+profiles_description = Περιγραφή
+profiles_description_tooltip = Περιγραφή για αυτό το προφίλ.
+profiles_general = Γενικά
+profiles_general_section = Γενικά
+profiles_iax_description = Περιγραφή
+profiles_iax_description_tooltip = Περιγραφή για αυτό το προφίλ.
+profiles_iax_general_section = Γενικά
+profiles_iax_host = Host
+profiles_iax_host_invalid = Δεν ορίστηκε host.
+profiles_iax_host_tooltip = Όνομα host ή διεύθυνση της συσκευής.
+profiles_iax_name = Όνομα
+profiles_iax_name_duplicate = Διπλότυπο όνομα προφίλ.
+profiles_iax_name_invalid = Δεν ορίστηκε όνομα προφίλ.
+profiles_iax_name_tooltip = Όνομα για αυτό το προφίλ.
+profiles_iax_network_section = Δίκτυο
+profiles_iax_peertype = Τύπος
+profiles_iax_peertype_friend = Friend
+profiles_iax_peertype_invalid = Μη έγκυρη τιμή για τον τύπο δικτύου
+profiles_iax_peertype_peer = Peer
+profiles_iax_peertype_tooltip = Ορίζει τον τύπο της συσκευής. "User" είναι μια συσκευή που πραγματοποιεί κλήσεις και απαιτεί αυθεντικοποίηση. "Peer" είναι μια συσκευή trunk, που αντιστοιχίζεται με βάση τον host. "Friend" είναι συνδυασμός των "User" και "Peer".
+profiles_iax_peertype_user = User
+profiles_iax_qualifyfreq = Συχνότητα qualify
+profiles_iax_qualifyfreq_invalid = Η συχνότητα qualify πρέπει να είναι αριθμός από 0 και πάνω.
+profiles_iax_qualifyfreq_tooltip = Ορίζει το διάστημα qualify σε δευτερόλεπτα. Η τιμή μηδέν απενεργοποιεί αυτή τη λειτουργία.
+profiles_iax_qualify = Χρονικό όριο qualify
+profiles_iax_qualify_invalid = Το qualify πρέπει να είναι αριθμός από 0 και πάνω.
+profiles_iax_qualify_tooltip = Ορίζει τον μέγιστο χρόνο απόκρισης σε χιλιοστά του δευτερολέπτου πριν μια συσκευή θεωρηθεί μη προσβάσιμη. Η τιμή μηδέν απενεργοποιεί αυτή τη λειτουργία.
+profiles_iax_requirecalltoken = Call Token
+profiles_iax_requirecalltoken_auto = Αυτόματα
+profiles_iax_requirecalltoken_invalid = Το Call Token πρέπει να είναι ένα από τα: Ναι, Όχι, Αυτόματα.
+profiles_iax_requirecalltoken_no = Όχι
+profiles_iax_requirecalltoken_tooltip = Χρήση requirecalltoken για αυθεντικοποίηση.
+profiles_iax_requirecalltoken_yes = Ναι
+profiles_iax_transfer = Μεταφορά
+profiles_iax_transfer_invalid = Η μεταφορά πρέπει να είναι ένα από τα: Ναι, Όχι, Μόνο πολυμέσα.
+profiles_iax_transfer_media = Μόνο πολυμέσα
+profiles_iax_transfer_no = Όχι
+profiles_iax_transfer_tooltip = Να επιτρέπονται μεταφορές από αυτή τη συσκευή.
+profiles_iax_transfer_yes = Ναι
+profiles_iax_transfer_ =
+profiles_name = Όνομα
+profiles_name_duplicate = Διπλότυπο όνομα προφίλ.
+profiles_name_invalid = Δεν ορίστηκε όνομα προφίλ.
+profiles_name_tooltip = Όνομα για αυτό το προφίλ.
+profiles_profile_deleted = Το προφίλ διαγράφηκε επιτυχώς.
+profiles_sip_avpf = AVPF
+profiles_sip_avpf_tooltip = Ενεργοποιεί τη διαλειτουργικότητα με ροές πολυμέσων που χρησιμοποιούν το προφίλ RTP AVPF.
+profiles_sip_callerid = Caller ID
+profiles_sip_callerid_section = Caller ID
+profiles_sip_description = Περιγραφή
+profiles_sip_description_tooltip = Περιγραφή για αυτό το προφίλ.
+profiles_sip_directmedia = Direct Media
+profiles_sip_directmedia_invalid = Το Direct RTP πρέπει να είναι ένα από τα: Ναι, Όχι, Ναι αν δεν υπάρχει NAT, Χρήση UPDATE.
+profiles_sip_directmedia_nonat = Ναι, αν δεν υπάρχει NAT
+profiles_sip_directmedia_no = Όχι
+profiles_sip_directmedia_tooltip = Ενεργοποιεί την απευθείας αποστολή RTP μεταξύ των συμμετεχόντων στην κλήση.
+profiles_sip_directmedia_update = Χρήση UPDATE
+profiles_sip_directmedia_yes = Ναι
+profiles_sip_encryption = Κρυπτογράφηση RTP
+profiles_sip_encryption_tooltip = Ενεργοποιεί την κρυπτογράφηση φωνής sRTP.
+profiles_sip_general_section = Γενικά
+profiles_sip_host = Host
+profiles_sip_host_invalid = Δεν ορίστηκε host.
+profiles_sip_host_tooltip = Όνομα host ή διεύθυνση της συσκευής.
+profiles_sip_icesupport = ICE
+profiles_sip_icesupport_tooltip = Χρήση του πρωτοκόλλου ICE για τη διέλευση από τείχη προστασίας.
+profiles_sip_name = Όνομα
+profiles_sip_name_duplicate = Διπλότυπο όνομα προφίλ.
+profiles_sip_name_invalid = Δεν ορίστηκε όνομα προφίλ.
+profiles_sip_name_tooltip = Όνομα για αυτό το προφίλ.
+profiles_sip_network_section = Δίκτυο
+profiles_sip_peertype = Τύπος
+profiles_sip_peertype_friend = Friend
+profiles_sip_peertype_invalid = Μη έγκυρη τιμή για τον τύπο δικτύου
+profiles_sip_peertype_peer = Peer
+profiles_sip_peertype_tooltip = Ορίζει τον τύπο της συσκευής. "User" είναι μια συσκευή που πραγματοποιεί κλήσεις και απαιτεί αυθεντικοποίηση. "Peer" είναι μια συσκευή trunk, που αντιστοιχίζεται με βάση τον host. "Friend" είναι συνδυασμός των "User" και "Peer".
+profiles_sip_peertype_user = User
+profiles_sip_qualifyfreq = Συχνότητα qualify
+profiles_sip_qualifyfreq_invalid = Η συχνότητα qualify πρέπει να είναι αριθμός από 0 και πάνω.
+profiles_sip_qualifyfreq_tooltip = Ορίζει το διάστημα qualify σε δευτερόλεπτα. Η τιμή μηδέν απενεργοποιεί αυτή τη λειτουργία.
+profiles_sip_qualify = Χρονικό όριο qualify
+profiles_sip_qualify_invalid = Το qualify πρέπει να είναι αριθμός από 0 και πάνω.
+profiles_sip_qualify_tooltip = Ορίζει τον μέγιστο χρόνο απόκρισης σε χιλιοστά του δευτερολέπτου πριν μια συσκευή θεωρηθεί μη προσβάσιμη. Η τιμή μηδέν απενεργοποιεί αυτή τη λειτουργία.
+profiles_sip_sendrpid = Αποστολή Remote Party ID
+profiles_sip_sendrpid_invalid = Η αποστολή Remote Party ID πρέπει να είναι ένα από τα: Ναι, Όχι, Χρήση RPID, Χρήση PAI.
+profiles_sip_sendrpid_no = Όχι
+profiles_sip_sendrpid_pai = Χρήση PAI (Privacy Asserted Identity)
+profiles_sip_sendrpid_rpid = Χρήση RPID (Remote Party ID)
+profiles_sip_sendrpid_tooltip = Προσθήκη κεφαλίδας Remote Party ID στα SIP INVITE.
+profiles_sip_sendrpid_yes = Ναι
+profiles_sip_transport = Μεταφορά (transport)
+profiles_sip_transport_tooltip = Ορίζει τα προεπιλεγμένα transports. Η σειρά καθορίζει το κύριο προεπιλεγμένο transport.
+profiles_sip_transport_invalid = Το transport πρέπει να είναι ένα από τα: TCP, UDP, TLS, WS ή/και WSS.
+profiles_sip_transport_tcp = TCP
+profiles_sip_transport_tls = TLS
+profiles_sip_transport_udp = UDP
+profiles_sip_transport_wss = WSS
+profiles_sip_transport_ws = WS
+profiles_sip_trustrpid = Εμπιστοσύνη στο Remote Party ID
+profiles_sip_trustrpid_tooltip = Θεωρείται ότι η κεφαλίδα Remote Party ID είναι σωστή.
+profiles_technology = Τύπος προφίλ
+profiles_technology_duplicate_name = Το όνομα προφίλ πρέπει να είναι μοναδικό.
+profiles_technology_iax = IAX2
+profiles_technology_invalid = Επιλέχθηκε μη έγκυρος τύπος τεχνολογίας.
+profiles_technology_sip = SIP
+profiles_technology_tooltip = Τύπος τεχνολογίας για αυτό το προφίλ.
+profiles_technology_pjsip = PJSIP
+profiles_pjsip_general_section = Γενικά
+profiles_pjsip_name = Όνομα
+profiles_pjsip_name_tooltip = Όνομα για αυτό το προφίλ.
+profiles_pjsip_description = Περιγραφή
+profiles_pjsip_description_tooltip = Περιγραφή για αυτό το προφίλ.
+profiles_pjsip_transport = Transport
+profiles_pjsip_transport_tooltip =
+	Αναγκάζει το endpoint να χρησιμοποιεί την καθορισμένη ρύθμιση transport για την αποστολή μηνυμάτων SIP. Πρέπει να γνωρίζετε ήδη
+	τι είδους transport (UDP/TCP/TLS/κ.λπ.) θα χρησιμοποιεί η συσκευή του endpoint. Αν οριστεί σε "Auto", τότε ως προεπιλεγμένο
+	transport επιλέγεται το πρώτο συμβατό transport στο αρχείο ρυθμίσεων για το contact URL.
+profiles_pjsip_dtls_cert_file = Αρχείο πιστοποιητικού DTLS
+profiles_pjsip_dtls_cert_file_tooltip = Διαδρομή του αρχείου πιστοποιητικού που θα παρουσιάζεται στο άλλο μέρος
+profiles_pjsip_dtls_private_key = Ιδιωτικό κλειδί DTLS
+profiles_pjsip_dtls_private_key_tooltip = Διαδρομή του ιδιωτικού κλειδιού για το αρχείο πιστοποιητικού.
+profiles_pjsip_media_encryption = Κρυπτογράφηση πολυμέσων
+profiles_pjsip_media_encryption_tooltip = Καθορίζει αν το res_pjsip θα χρησιμοποιεί και θα επιβάλλει τη χρήση κρυπτογράφησης πολυμέσων για αυτό το endpoint.
+profiles_pjsip_dtls_setup = Ρύθμιση DTLS
+profiles_pjsip_dtls_setup_tooltip =
+	Αν δεχόμαστε συνδέσεις, συνδεόμαστε στο άλλο μέρος ή και τα δύο.
+	Έγκυρες επιλογές:  <br>
+	<b>Active</b> (θέλουμε να συνδεθούμε στο άλλο μέρος), <br>
+	<b>Passive</b> (θέλουμε μόνο να δεχόμαστε συνδέσεις), <br>
+	<b>Actpass</b> (θα κάνουμε και τα δύο). <br>
+	Αυτή η τιμή θα χρησιμοποιείται στο εξερχόμενο SDP κατά την προσφορά και για τις εισερχόμενες προσφορές SDP όταν το άλλο μέρος στέλνει actpass
+profiles_pjsip_force_rport = Force rport
+profiles_pjsip_force_rport_tooltip = Επιβάλλει συμπεριφορά συμβατή με το RFC3581 ακόμη και όταν δεν υπάρχει παράμετρος rport. Ουσιαστικά οι αποκρίσεις SIP αποστέλλονται πάντα πίσω στην ίδια θύρα από την οποία λάβαμε τα αιτήματα SIP.
+profiles_pjsip_ice_support = Υποστήριξη ICE
+profiles_pjsip_ice_support_tooltip = Ενεργοποιεί τον μηχανισμό ICE για τη διευκόλυνση της διέλευσης από NAT
+profiles_pjsip_rtp_symmetric = Συμμετρικό RTP
+profiles_pjsip_rtp_symmetric_tooltip = Επιβάλλει το RTP να είναι συμμετρικό. Το RTP αποστέλλεται πίσω στην ίδια διεύθυνση/θύρα από την οποία το λάβαμε.
+profiles_pjsip_rewrite_contact = Επανεγγραφή Contact
+profiles_pjsip_rewrite_contact_tooltip = Επιτρέπει την επανεγγραφή της κεφαλίδας Contact με τη διεύθυνση IP-θύρα προέλευσης. Απαραίτητο αν το endpoint δεν γνωρίζει/δεν δηλώνει τη δημόσια ip:θύρα του
+profiles_pjsip_direct_media = Direct Media
+profiles_pjsip_direct_media_tooltip = Καθορίζει αν τα πολυμέσα μπορούν να ρέουν απευθείας μεταξύ των endpoints.
+profiles_pjsip_disable_direct_media_on_nat = Απενεργοποίηση Direct Media σε NAT
+profiles_pjsip_disable_direct_media_on_nat_tooltip = Απενεργοποιεί τις ανανεώσεις συνεδρίας direct media όταν το NAT εμποδίζει τη συνεδρία πολυμέσων
+profiles_pjsip_dtls_verify = Επαλήθευση DTLS
+profiles_pjsip_dtls_verify_tooltip = Επαληθεύει ότι το πιστοποιητικό που παρέχει το άλλο μέρος είναι έγκυρο
+profiles_pjsip_use_avpf = Χρήση AVPF
+profiles_pjsip_use_avpf_tooltip = Καθορίζει αν το res_pjsip θα χρησιμοποιεί και θα επιβάλλει τη χρήση AVPF για αυτό το endpoint.
+profiles_pjsip_rtcp_mux = RTCP Mux
+profiles_pjsip_rtcp_mux_tooltip =
+	Με αυτή την επιλογή ενεργή, το Asterisk θα προσπαθεί να διαπραγματευτεί τη χρήση του χαρακτηριστικού "rtcp-mux" σε όλες τις ροές πολυμέσων.
+	Αυτό έχει ως αποτέλεσμα την αποστολή και λήψη RTP και RTCP στην ίδια θύρα. Έτσι η λογική αποπολυπλεξίας μεταφέρεται
+	στην εφαρμογή αντί για το επίπεδο μεταφοράς. Η επιλογή είναι χρήσιμη για τη διαλειτουργικότητα με endpoints WebRTC,
+	καθώς αυτά απαιτούν τη χρήση της.
+profiles_pjsip_media_use_received_transport = Χρήση ληφθέντος transport πολυμέσων
+profiles_pjsip_media_use_received_transport_tooltip = Καθορίζει αν το res_pjsip θα χρησιμοποιεί το transport πολυμέσων που λήφθηκε στο SDP της προσφοράς στο αντίστοιχο SDP της απάντησης.
+profiles_pjsip_media_encryption_optimistic = Αισιόδοξη κρυπτογράφηση πολυμέσων
+profiles_pjsip_media_encryption_optimistic_tooltip = Καθορίζει αν θα χρησιμοποιείται κρυπτογράφηση όταν είναι δυνατό, χωρίς να τερματίζεται η συνεδρία αν αυτό δεν επιτευχθεί.
+profiles_pjsip_asymmetric_rtp_codec = Ασύμμετρο codec RTP
+profiles_pjsip_asymmetric_rtp_codec_tooltip = Επιτρέπει να διαφέρουν το codec RTP αποστολής και λήψης
+profiles_pjsip_media_encryption_no = Όχι
+profiles_pjsip_media_encryption_sdes = SDES
+profiles_pjsip_media_encryption_dtls = DTLS
+profiles_pjsip_dtls_setup_active = Active
+profiles_pjsip_dtls_setup_passive = Passive
+profiles_pjsip_dtls_setup_actpass = Actpass
+profiles_pjsip_network_section = Δίκτυο
+profiles_pjsip_media_section = Πολυμέσα
+profiles_pjsip_dtls_section = DTLS
+profiles_pjsip_name_invalid = Δεν ορίστηκε όνομα προφίλ.
+profiles_pjsip_none = -- Κανένα --
+profiles_pjsip_dtls_cert_id = Πιστοποιητικό DTLS
+profiles_pjsip_dtls_cert_id_tooltip = Πιστοποιητικό που θα χρησιμοποιείται στις συνδέσεις DTLS
+profiles_pjsip_dtls_verify_yes = Ναι
+profiles_pjsip_dtls_verify_no = Όχι
+profiles_pjsip_dtls_verify_fingerprint = Αποτύπωμα
+profiles_pjsip_dtls_verify_certificate = Πιστοποιητικό
+profiles_pjsip_dtls_fingerprint = Hash αποτυπώματος DTLS
+profiles_pjsip_dtls_fingerprint_tooltip = Το hash που θα χρησιμοποιείται για το αποτύπωμα στο SDP
+profiles_pjsip_dtls_fingerprint_sha-256 = SHA-256
+profiles_pjsip_dtls_fingerprint_sha-1 = SHA-1
+profiles_pjsip_dtls_rekey = Διάστημα rekey DTLS
+profiles_pjsip_dtls_rekey_tooltip =
+	Διάστημα στο οποίο γίνεται επαναδιαπραγμάτευση της συνεδρίας TLS και ανανέωση κλειδιών της συνεδρίας SRTP. Αν δεν οριστεί ή η τιμή
+	είναι 0, η ανανέωση κλειδιών θα είναι απενεργοποιημένη
+profiles_sip_none = {profiles_pjsip_none}
+profiles_sip_dtls_section = {profiles_pjsip_dtls_section}
+profiles_sip_dtlsenable = Ενεργοποίηση
+profiles_sip_dtlsenable_tooltip = Ενεργοποίηση ή απενεργοποίηση της υποστήριξης DTLS-SRTP
+profiles_sip_dtls_cert_id = {profiles_pjsip_dtls_cert_id}
+profiles_sip_dtls_cert_id_tooltip = {profiles_pjsip_dtls_cert_id_tooltip}
+profiles_sip_dtlssetup = {profiles_pjsip_dtls_setup}
+profiles_sip_dtlssetup_tooltip = {profiles_pjsip_dtls_setup_tooltip}
+profiles_sip_dtlssetup_active = {profiles_pjsip_dtls_setup_active}
+profiles_sip_dtlssetup_passive = {profiles_pjsip_dtls_setup_passive}
+profiles_sip_dtlssetup_actpass = {profiles_pjsip_dtls_setup_actpass}
+profiles_sip_dtlsverify = {profiles_pjsip_dtls_verify}
+profiles_sip_dtlsverify_tooltip = {profiles_pjsip_dtls_verify_tooltip}
+profiles_sip_dtlsverify_no = {profiles_pjsip_dtls_verify_no}
+profiles_sip_dtlsverify_yes = {profiles_pjsip_dtls_verify_yes}
+profiles_sip_dtlsverify_fingerprint = {profiles_pjsip_dtls_verify_fingerprint}
+profiles_sip_dtlsverify_certificate = {profiles_pjsip_dtls_verify_certificate}
+profiles_sip_dtlsfingerprint = {profiles_pjsip_dtls_fingerprint}
+profiles_sip_dtlsfingerprint_tooltip = {profiles_pjsip_dtls_fingerprint_tooltip}
+profiles_sip_dtlsfingerprint_sha-256 = {profiles_pjsip_dtls_fingerprint_sha-256}
+profiles_sip_dtlsfingerprint_sha-1 = {profiles_pjsip_dtls_fingerprint_sha-1}
+profiles_sip_dtlsrekey = {profiles_pjsip_dtls_rekey}
+profiles_sip_dtlsrekey_tooltip = {profiles_pjsip_dtls_rekey_tooltip}
+profiles_sip_force_avp = Force AVP
+profiles_sip_force_avp_tooltip =
+	Επιβάλλει τη χρήση 'RTP/AVP', 'RTP/AVPF', 'RTP/SAVP' και 'RTP/SAVPF' για τις ροές πολυμέσων όπου ενδείκνυται, ακόμη και αν
+	υπάρχει ροή DTLS.
+profiles_sip_rtcp_mux = RTCP MUX
+profiles_sip_rtcp_mux_tooltip = Ενεργοποιεί την υποστήριξη πολυπλεξίας RTCP κατά RFC 5761, η οποία απαιτείται για την υποστήριξη WebRTC
+profiles_pjsip_qualify_frequency = Συχνότητα qualify
+profiles_pjsip_qualify_frequency_tooltip = Διάστημα μεταξύ των προσπαθειών qualify για τον έλεγχο προσβασιμότητας της επαφής. Αν είναι 0, δεν γίνεται ποτέ qualify. Χρόνος σε δευτερόλεπτα.
+profiles_pjsip_qualify_timeout = Χρονικό όριο qualify
+profiles_pjsip_qualify_timeout_tooltip = Αν η επαφή δεν απαντήσει στο αίτημα OPTIONS πριν από το χρονικό όριο, σημειώνεται ως μη διαθέσιμη. Αν είναι 0, δεν υπάρχει χρονικό όριο.
+profiles_pjsip_send_pai = Αποστολή P-Asserted-Identity
+profiles_pjsip_send_pai_tooltip = Αποστολή της κεφαλίδας P-Asserted-Identity
+profiles_pjsip_send_rpid = Αποστολή Remote-Party-ID
+profiles_pjsip_send_rpid_tooltip = Αποστολή της κεφαλίδας Remote-Party-ID
+profiles_pjsip_send_diversion = Αποστολή κεφαλίδας Diversion
+profiles_pjsip_send_diversion_tooltip = Αποστολή της κεφαλίδας Diversion, που μεταφέρει τις πληροφορίες εκτροπής στον καλούμενο user agent
+profiles_pjsip_webrtc = WebRTC
+profiles_pjsip_webrtc_tooltip =
+	Όταν οριστεί σε "yes", ενεργοποιεί επίσης τις ακόλουθες τιμές που απαιτούνται για τη βασική υποστήριξη WebRTC:
+	rtcp_mux, use_avpf, ice_support και use_received_transport.
+profiles_pjsip_remove_existing = Αφαίρεση υπαρχόντων
+profiles_pjsip_remove_existing_tooltip =
+	Επιτρέπει σε μια εγγραφή να πετύχει εκτοπίζοντας υπάρχουσες επαφές που πλέον υπερβαίνουν το όριο "{hot_desking.max_contacts}". Οι
+	επαφές που αφαιρούνται είναι αυτές που λήγουν πρώτες. Η συμπεριφορά αυτή είναι χρήσιμη όταν το "{profiles_pjsip_rewrite_contact}" είναι ενεργό και το "{hot_desking.max_contacts}"
+	είναι μεγαλύτερο από ένα. Η επαφή που αφαιρείται είναι πιθανότατα η παλιά επαφή που δημιουργήθηκε από το "{profiles_pjsip_rewrite_contact}" και την οποία η συσκευή
+	ανανεώνει.
+profiles_pjsip_max_video_streams = Μέγιστες ροές βίντεο
+profiles_pjsip_max_video_streams_tooltip =
+	Αυτή η επιλογή επιβάλλει όριο στον μέγιστο αριθμό ταυτόχρονων διαπραγματευμένων ροών βίντεο που επιτρέπονται για το endpoint.
+profiles_pjsip_max_audio_streams = Μέγιστες ροές ήχου
+profiles_pjsip_max_audio_streams_tooltip =
+	Αυτή η επιλογή επιβάλλει όριο στον μέγιστο αριθμό ταυτόχρονων διαπραγματευμένων ροών ήχου που επιτρέπονται για το endpoint.
+profiles_pjsip_support_path = Υποστήριξη Path
+profiles_pjsip_support_path_tooltip =
+	Όταν αυτή η επιλογή είναι ενεργή, οι κεφαλίδες Path στα αιτήματα register αποθηκεύονται και το περιεχόμενό τους χρησιμοποιείται στις
+	κεφαλίδες Route για τα εξερχόμενα αιτήματα εκτός διαλόγου και στις κεφαλίδες Path για τις εξερχόμενες αποκρίσεις 200. Η υποστήριξη Path
+	δηλώνεται επίσης στην κεφαλίδα Supported.
+profiles_pjsip_outbound_proxy = Εξερχόμενος proxy
+profiles_pjsip_outbound_proxy_tooltip = Πλήρες SIP URI του εξερχόμενου proxy που χρησιμοποιείται για την αποστολή αιτημάτων. π.χ.: <b>sip:192.168.0.1\;lr</b>
+profiles_pjsip_transport_auto = Αυτόματα
+profiles.general = {vitalpbx.general}
+profiles.advanced = {profiles_advanced}
+profiles_pjsip_default_expiration = Προεπιλεγμένη λήξη
+profiles_pjsip_default_expiration_tooltip = Προεπιλεγμένος χρόνος λήξης σε δευτερόλεπτα για επαφές που συνδέονται δυναμικά σε ένα AoR.
+profiles_pjsip_maximum_expiration = Μέγιστη λήξη
+profiles_pjsip_maximum_expiration_tooltip = Μέγιστος χρόνος διατήρησης ενός peer με ρητή λήξη. Χρόνος σε δευτερόλεπτα.
+profiles_pjsip_minimum_expiration = Ελάχιστη λήξη
+profiles_pjsip_minimum_expiration_tooltip = Ελάχιστος χρόνος διατήρησης ενός peer με ρητή λήξη. Χρόνος σε δευτερόλεπτα.
+profiles_pjsip_transport_id = {profiles_pjsip_transport}
+profiles_pjsip_transport_id_tooltip = {profiles_pjsip_transport_tooltip}
+profiles_in_use_by = Δεν είναι δυνατή η διαγραφή αυτού του προφίλ επειδή χρησιμοποιείται από συσκευές εσωτερικών.
+profiles_pjsip_direct_media_glare_mitigation = Αποτροπή glare στο Direct Media
+profiles_pjsip_direct_media_glare_mitigation_tooltip =
+    Επιτρέπει την αποστολή direct media μόνο σε ορισμένες κατευθύνσεις κλήσης, ώστε να αποτρέπονται καταστάσεις glare.
+profiles_pjsip_direct_media_glare_mitigation_none = {none}
+profiles_pjsip_direct_media_glare_mitigation_outgoing = Εξερχόμενες
+profiles_pjsip_direct_media_glare_mitigation_incoming = Εισερχόμενες
+profiles_pjsip_rtp_keepalive = RTP Keepalive
+profiles_pjsip_rtp_keepalive_tooltip =
+    Στο καθορισμένο διάστημα (σε δευτερόλεπτα), το Asterisk θα στέλνει ένα πλαίσιο RTP θορύβου άνεσης (comfort noise). Αυτό μπορεί να είναι χρήσιμο σε
+    περιπτώσεις όπου το Asterisk βρίσκεται πίσω από NAT ή τείχος προστασίας και πρέπει να διατηρεί ανοιχτή μια διαδρομή ώστε τα πολυμέσα να
+    φτάνουν στο Asterisk.
+profiles_pjsip_rtp_timeout = Χρονικό όριο RTP
+profiles_pjsip_rtp_timeout_tooltip =
+    Αυτή η επιλογή ορίζει τον αριθμό δευτερολέπτων χωρίς RTP (εκτός αναμονής) πριν ένα κανάλι θεωρηθεί νεκρό.
+    Όταν συμπληρωθεί ο αριθμός δευτερολέπτων, το αντίστοιχο κανάλι τερματίζεται.
+profiles_pjsip_rtp_timeout_hold = Χρονικό όριο RTP σε αναμονή
+profiles_pjsip_rtp_timeout_hold_tooltip =
+    Αυτή η επιλογή ορίζει τον αριθμό δευτερολέπτων χωρίς RTP (σε αναμονή) πριν ένα κανάλι θεωρηθεί νεκρό.
+    Όταν συμπληρωθεί ο αριθμός δευτερολέπτων, το αντίστοιχο κανάλι τερματίζεται.
+profiles_pjsip_send_connected_line = Αποστολή Connected Line
+profiles_pjsip_send_connected_line_tooltip = Όταν οριστεί σε "Ναι", το Asterisk θα στέλνει ενημερώσεις connected line στα endpoints που σχετίζονται με αυτό το προφίλ.
+profiles_pjsip_incoming_call_offer_pref = Προτίμηση codecs σε εισερχόμενες κλήσεις
+profiles_pjsip_outgoing_call_offer_pref = Προτίμηση codecs σε εξερχόμενες κλήσεις
+profiles_pjsip_incoming_call_offer_pref_local = Τοπικά
+profiles_pjsip_incoming_call_offer_pref_local_first = Πρώτο τοπικό
+profiles_pjsip_incoming_call_offer_pref_remote = Απομακρυσμένα
+profiles_pjsip_incoming_call_offer_pref_remote_first = Πρώτο απομακρυσμένο
+profiles_pjsip_outgoing_call_offer_pref_local = {profiles_pjsip_incoming_call_offer_pref_local}
+profiles_pjsip_outgoing_call_offer_pref_local_merge = Τοπική συγχώνευση
+profiles_pjsip_outgoing_call_offer_pref_local_first = {profiles_pjsip_incoming_call_offer_pref_local_first}
+profiles_pjsip_outgoing_call_offer_pref_remote = {profiles_pjsip_incoming_call_offer_pref_remote}
+profiles_pjsip_outgoing_call_offer_pref_remote_merge = Απομακρυσμένη συγχώνευση
+profiles_pjsip_outgoing_call_offer_pref_remote_first = {profiles_pjsip_incoming_call_offer_pref_remote_first}
+profiles_pjsip_incoming_call_offer_pref_tooltip =
+     Με βάση αυτή τη ρύθμιση, δημιουργείται μια κοινή λίστα προτιμώμενων codecs μεταξύ αυτών που λαμβάνονται σε μια εισερχόμενη προσφορά SDP (απομακρυσμένα) και αυτών που ορίζονται
+     στην παράμετρο "allow" του endpoint (τοπικά), η οποία μεταβιβάζεται στον πυρήνα του PBX.
+profiles_pjsip_outgoing_call_offer_pref_tooltip =
+    Με βάση αυτή τη ρύθμιση, δημιουργείται μια κοινή λίστα προτιμώμενων codecs μεταξύ αυτών που λαμβάνονται από τον πυρήνα του PBX (απομακρυσμένα) και αυτών που ορίζονται στην
+     παράμετρο "allow" του endpoint (τοπικά), η οποία χρησιμοποιείται για τη δημιουργία της εξερχόμενης προσφοράς SDP.
+profiles_pjsip_incoming_call_offer_pref_local_desc = Περιλαμβάνει όλα τα codecs της τοπικής λίστας που υπάρχουν και στην απομακρυσμένη λίστα, διατηρώντας την τοπική σειρά. (προεπιλογή).
+profiles_pjsip_incoming_call_offer_pref_local_first_desc = Περιλαμβάνει μόνο το πρώτο codec της τοπικής λίστας που υπάρχει και στην απομακρυσμένη λίστα.
+profiles_pjsip_incoming_call_offer_pref_remote_desc = Περιλαμβάνει όλα τα codecs της απομακρυσμένης λίστας που υπάρχουν και στην τοπική λίστα, διατηρώντας τη σειρά της απομακρυσμένης λίστας.
+profiles_pjsip_incoming_call_offer_pref_remote_first_desc = Περιλαμβάνει μόνο το πρώτο codec της απομακρυσμένης λίστας που υπάρχει και στην τοπική λίστα.
+profiles_pjsip_outgoing_call_offer_pref_local_desc = Περιλαμβάνει όλα τα codecs της τοπικής λίστας που υπάρχουν και στην απομακρυσμένη λίστα, διατηρώντας την τοπική σειρά.
+profiles_pjsip_outgoing_call_offer_pref_local_merge_desc = Περιλαμβάνει όλα τα codecs της τοπικής λίστας, διατηρώντας την τοπική σειρά.
+profiles_pjsip_outgoing_call_offer_pref_local_first_desc = Περιλαμβάνει μόνο το πρώτο codec της τοπικής λίστας.
+profiles_pjsip_outgoing_call_offer_pref_remote_desc = {profiles_pjsip_incoming_call_offer_pref_remote_desc}
+profiles_pjsip_outgoing_call_offer_pref_remote_merge_desc = Περιλαμβάνει όλα τα codecs της τοπικής λίστας, διατηρώντας τη σειρά της απομακρυσμένης λίστας. (προεπιλογή)
+profiles_pjsip_outgoing_call_offer_pref_remote_first_desc = {profiles_pjsip_incoming_call_offer_pref_remote_first_desc}

@@ -1,0 +1,14 @@
+menu.voicemail_timezones = Ζώνες ώρας φωνητικού ταχυδρομείου
+module.voicemail_timezones = Ζώνες ώρας φωνητικού ταχυδρομείου
+voicemail_timezones = Ζώνες ώρας φωνητικού ταχυδρομείου
+voicemail_timezones.confirm_delete = Είστε βέβαιοι ότι θέλετε να διαγράψετε αυτή τη ζώνη ώρας;
+voicemail_timezones.delete = Διαγραφή
+voicemail_timezones.general = Γενικά
+voicemail_timezones.none = Καμία
+voicemail_timezones.timezone = Ζώνη ώρας
+voicemail_timezones.timezone.tooltip = Η ζώνη ώρας που θα επιλεγεί.
+voicemail_timezones.tzdefinition = Ορισμός ώρας
+voicemail_timezones.tzname = Όνομα
+voicemail_timezones.tzname.tooltip = Σύντομο όνομα για αυτή τη ζώνη ώρας.
+voicemail_timezones.voicemail_timezone_id = Ζώνη μηνυμάτων
+voicemail_timezones.voicemail_timezone_id.tooltip = Ζώνη ώρας από τις ζώνες μηνυμάτων. Αν οριστεί σε 'no', θα ληφθεί από την ενότητα γενικών ρυθμίσεων. Δεν έχει σημασία αν το Envelope είναι 'no'.

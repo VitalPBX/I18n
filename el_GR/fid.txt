@@ -1,0 +1,13 @@
+fid = FID
+menu.fid = {fid}
+module.fid = {fid}
+fid_webhook_settings = Ρυθμίσεις Webhook
+menu.fid_webhook_settings = {fid_webhook_settings}
+module.fid_webhook_settings = {fid_webhook_settings}
+fid_webhook_settings.general = {vitalpbx.general}
+fid.webhook_url = URL Webhook
+fid.webhook_url.tooltip = Το URL που θα χρησιμοποιείται για την αποστολή των συμβάντων κλήσεων
+fid.auth_username = Όνομα χρήστη ταυτοποίησης
+fid.auth_username.tooltip = Το όνομα χρήστη για την ταυτοποίηση των συμβάντων στο Webhook
+fid.auth_password = Κωδικός πρόσβασης ταυτοποίησης
+fid.auth_password.tooltip = Ο κωδικός πρόσβασης για την ταυτοποίηση των συμβάντων στο Webhook

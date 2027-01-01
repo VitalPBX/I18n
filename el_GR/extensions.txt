@@ -1,0 +1,328 @@
+extensions = Εσωτερικά
+extensions.accountcode = Κωδικός λογαριασμού
+extensions.accountcode.invalid = Εισαγάγετε έγκυρο κωδικό λογαριασμού
+extensions.accountcode.tooltip = Αυτό το πεδίο, αν οριστεί, χρησιμοποιείται για τη συμπλήρωση του πεδίου "account-code" του CDR.
+extensions.advanced = Για προχωρημένους
+extensions.alias = Ψευδώνυμο
+extensions.alias.tooltip = Ένα εναλλακτικό όνομα που μπορεί να χρησιμοποιηθεί στον τηλεφωνικό κατάλογο που δημιουργεί το σύστημα ή για κλήση μέσω του κωδικού λειτουργίας καταλόγου.
+extensions.answermode = Εσωτερική αυτόματη απάντηση
+extensions.answermode.disable = Απενεργοποίηση
+extensions.answermode.intercom = Ενδοεπικοινωνία
+extensions.answermode.tooltip = Όταν η αυτόματη απάντηση κλήσεων επιτρέπεται στο τηλέφωνο, μπορεί να ζητηθεί αυτόματη απάντηση μέσα από την εισερχόμενη κλήση μέσω της κεφαλίδας SIP Alert-Info.
+extensions.attach = Επισύναψη φωνητικού μηνύματος
+extensions.attach.tooltip = Επισύναψη του φωνητικού μηνύματος στο email.
+extensions.call-limit = Όριο κλήσεων
+extensions.call-limit.no_limit = Χωρίς όριο
+extensions.call-limit.tooltip = Αριθμός ταυτόχρονων κλήσεων μέσω αυτού του user/peer.
+extensions.call_from_prompt_id = Μήνυμα "Κλήση από"
+extensions.call_from_prompt_id.tooltip = Το ηχητικό μήνυμα 'Εισερχόμενη κλήση από'. Μπορείτε να επιλέξετε την προεπιλογή για να χρησιμοποιήσετε το μήνυμα 'Εισερχόμενη κλήση από' ή να χρησιμοποιήσετε δικό σας προσαρμοσμένο μήνυμα.
+extensions.call_screen = Έλεγχος κλήσεων
+extensions.call_screen.disable = Απενεργοποίηση
+extensions.call_screen.memory = Έλεγχος καλούντος: με μνήμη
+extensions.call_screen.no_memory = Έλεγχος καλούντος: χωρίς μνήμη
+extensions.call_screen.tooltip = Πριν κουδουνίσει το εσωτερικό σας, ζητείται από τον καλούντα να συστηθεί. Η εφαρμογή τού λέει: "Μετά τον τόνο, πείτε το όνομά σας". Έχει στη διάθεσή του 4 δευτερόλεπτα για να συστηθεί.
+extensions.cancel = Άκυρο
+extensions.channel.invalid = Το επιλεγμένο κανάλι FXS χρησιμοποιείται ήδη
+extensions.class_of_service_id = Κατηγορία υπηρεσίας
+extensions.class_of_service_id.tooltip = Το σχέδιο κλήσεων (dial plan) μπορεί να χωριστεί σε τμήματα, που ονομάζονται κατηγορίες υπηρεσίας (CoS). Οι CoS είναι η βασική οργανωτική μονάδα του σχεδίου κλήσεων και, ως εκ τούτου, διατηρούν τα διάφορα τμήματά του ανεξάρτητα μεταξύ τους. Το {0} χρησιμοποιεί τις CoS για να επιβάλλει όρια ασφαλείας μεταξύ των διαφόρων τμημάτων του σχεδίου κλήσεων, καθώς και για να παρέχει διαφορετικές κατηγορίες υπηρεσίας σε διαφορετικές ομάδες χρηστών.
+extensions.confirm = Επιβεβαίωση
+extensions.contacts = Στοιχεία επικοινωνίας
+extensions.default = Προεπιλογή ({0})
+extensions.delete = Διαγραφή
+extensions.delete.tooltip = Το φωνητικό μήνυμα διαγράφεται από τον διακομιστή αφού παραδοθεί.
+extensions.devices = Συσκευές
+extensions.device = Συσκευή
+extensions.device_id = Συσκευή
+extensions.device_id.tooltip = Λίστα συσκευών
+extensions.dev_description = Περιγραφή συσκευής
+extensions.dictate_auto_send = Αυτόματη αποστολή email
+extensions.dictate_auto_send.tooltip = Η ηχογράφηση θα αποστέλλεται μόλις ολοκληρωθεί.
+extensions.dictate_enable = Ενεργό
+extensions.dictate_enable.tooltip = Ενεργοποίηση υπαγόρευσης
+extensions.dictate_format = Μορφή
+extensions.dictate_format.tooltip = Μορφή ηχογράφησης
+extensions.dictation = Υπαγόρευση
+extensions.did_number = Αριθμός DID
+extensions.did_number.tooltip = Ο αριθμός DID για τις εισερχόμενες κλήσεις, δηλαδή η εισερχόμενη δρομολόγηση που θα συσχετιστεί με αυτό το εσωτερικό.
+extensions.diversion_hints = Hints εκτροπής
+extensions.diversion_hints.tooltip = Δημιουργία hints για εκτροπές (DND, προώθηση κλήσεων, προσωπικός βοηθός και διευθυντής / γραμματέας)
+extensions.email = Διεύθυνση email
+extensions.email.tooltip = Διεύθυνση email στην οποία θα αποστέλλονται τα μηνύματα των υπηρεσιών.
+extensions.enable_callee_prompt = Ερώτηση καλούμενου
+extensions.enable_callee_prompt.tooltip = Ο καλούμενος θα ερωτάται αν επιθυμεί να αποδεχτεί την εισερχόμενη κλήση.
+extensions.enable_portal = Ενεργοποίηση portal
+extensions.enable_portal.tooltip = Να επιτρέπεται στους χρήστες να συνδέονται στο portal για να ρυθμίζουν το δικό τους εσωτερικό.
+extensions.envelope = Φάκελος μηνύματος
+extensions.envelope.tooltip = Ενεργοποίηση/απενεργοποίηση της αναπαραγωγής των πληροφοριών φακέλου πριν από την αναπαραγωγή του μηνύματος.
+extensions.extension = Εσωτερικό
+extensions.extension.tooltip = Αριθμός που καλείται για να φτάσει κανείς σε αυτό το εσωτερικό.
+extensions.external_cid = Εξωτερικό CID
+extensions.external_cid.tooltip = Εξωτερικό Caller ID του εσωτερικού, που αποτελείται από δύο μέρη: το όνομα CID και τον αριθμό CID. Ορίζει το κείμενο Caller ID που εμφανίζεται όταν αυτό το εσωτερικό πραγματοποιεί κλήσεις εκτός του PBX.
+extensions.external_cid_name = Όνομα
+extensions.external_cid_number = Αριθμός
+extensions.external_cid_number.invalid = Εισαγάγετε έγκυρο εξωτερικό Caller ID. Επιτρέπονται μόνο *,#,+ και αριθμοί
+extensions.ext_language = Γλώσσα
+extensions.ext_language.tooltip = Καθορίζει τη ρύθμιση γλώσσας που θα χρησιμοποιείται για αυτό το εσωτερικό. Έτσι όλα τα ηχητικά μηνύματα του χρήστη θα αναπαράγονται στην επιλεγμένη γλώσσα, εφόσον η γλώσσα είναι εγκατεστημένη και υπάρχουν ηχητικά μηνύματα για αυτήν στον διακομιστή σας.
+extensions.fax_auto_send = Fax σε email
+extensions.fax_auto_send.tooltip = Το fax θα αποστέλλεται σε email κατά τη λήψη του.
+extensions.fax_enabled = Ενεργό fax
+extensions.fax_enabled.tooltip = Ενεργοποίηση/απενεργοποίηση fax
+extensions.features_password = Κωδικός λειτουργιών
+extensions.features_password.invalid = Ο κωδικός λειτουργιών δεν είναι έγκυρος. Χρησιμοποιήστε μόνο αριθμούς και το σύμβολο "*" (αστερίσκος).
+extensions.features_password.tooltip = Κωδικός για πρόσβαση σε ορισμένες λειτουργίες του PBX.
+extensions.followme = Follow Me
+extensions.followme_numbers = Λίστα Follow Me
+extensions.followme_numbers.tooltip = Οι αριθμοί Follow Me που θα καλούνται
+extensions.followme_options = Επιλογές Follow Me
+extensions.followme_self.invalid = Η λίστα Follow Me δεν μπορεί να περιέχει το ίδιο το εσωτερικό (%s)
+extensions.fw_ringtime = Χρόνος κουδουνίσματος
+extensions.fw_ringtime.tooltip = Ο χρόνος που θα κουδουνίζουν οι αριθμοί της λίστας Follow Me χωρίς απάντηση, πριν η κλήση συνεχίσει σε εναλλακτικό προορισμό, όπως το φωνητικό ταχυδρομείο.
+extensions.fxs_channel.invalid = Το κανάλι FXS δεν μπορεί να είναι κενό
+extensions.general = Γενικά
+extensions.hidefromdir = Απόκρυψη από τον κατάλογο
+extensions.hidefromdir.tooltip = Αν οριστεί σε Ναι, το όνομα αυτού του χρήστη δεν θα εμφανίζεται στον τηλεφωνικό κατάλογο που δημιουργεί το σύστημα και δεν θα μπορείτε να καλέσετε αυτόν τον χρήστη μέσω του κωδικού λειτουργίας καταλόγου.
+extensions.incoming_rec = Εισερχόμενες
+extensions.incoming_rec.tooltip = Καταγραφή εισερχόμενων κλήσεων.
+extensions.internal_cid = Εσωτερικό CID
+extensions.internal_cid.tooltip = Εσωτερικό Caller ID του εσωτερικού, που αποτελείται από δύο μέρη: το όνομα CID και τον αριθμό CID. Ορίζει το κείμενο Caller ID που εμφανίζεται όταν αυτό το εσωτερικό καλεί άλλα εσωτερικά του PBX.
+extensions.internal_cid_name = Όνομα
+extensions.internal_cid_number = Αριθμός
+extensions.internal_cid_number.invalid = Εισαγάγετε έγκυρο εσωτερικό Caller ID. Επιτρέπονται μόνο *,#,+ και αριθμοί
+extensions.internal_rec = Εσωτερικές
+extensions.internal_rec.tooltip = Καταγραφή εσωτερικών κλήσεων.
+extensions.invalid.already_exists = Μη έγκυρος αριθμός εσωτερικού {0}. Ο αριθμός χρησιμοποιείται από τη λειτουργική μονάδα {1}.
+extensions.invalid.cos = Η κατηγορία υπηρεσίας δεν είναι έγκυρη. Βεβαιωθείτε ότι η κατηγορία υπηρεσίας υπάρχει.
+extensions.invalid.email = Το email "%s" δεν είναι έγκυρο. Βεβαιωθείτε ότι η διεύθυνση email είναι σωστή.
+extensions.invalid.extension = Ο αριθμός εσωτερικού <b>%s</b> δεν είναι έγκυρος. Πρέπει να περιέχει μόνο ψηφία
+extensions.invalid.extension_missing = Λείπει ο αριθμός εσωτερικού
+extensions.invalid.features_password = Ο κωδικός λειτουργιών <b>%s</b> δεν είναι έγκυρος. Πρέπει να περιέχει μόνο ψηφία και το σύμβολο "*".
+extensions.invalid.language = Η γλώσσα εσωτερικού %s δεν είναι έγκυρη. Βεβαιωθείτε ότι η γλώσσα υπάρχει
+extensions.job_title = Θέση εργασίας
+extensions.job_title.tooltip = Ορίζει τη θέση εργασίας μιας επαφής.
+extensions.location = Τοποθεσία
+extensions.location.tooltip = Ορίζει την τοποθεσία μιας επαφής, π.χ. "Ηράκλειο".
+extensions.mohsuggest = Κλάση μουσικής αναμονής
+extensions.mohsuggest.tooltip =
+    Αυτή η επιλογή καθορίζει ποια κλάση μουσικής αναμονής θα προτείνεται στο ομότιμο κανάλι όταν τίθεται σε αναμονή μια εξερχόμενη κλήση.
+    Αυτή η ρύθμιση δεν παρακάμπτει τη ρύθμιση MOH που ορίζεται στις ρυθμίσεις του trunk. Για να ισχύει αυτή η ρύθμιση στις εξερχόμενες
+    εξωτερικές κλήσεις, η επιλογή μουσικής αναμονής στη λειτουργική μονάδα trunks πρέπει να οριστεί σε "Κανένα"· διαφορετικά, θα ισχύει μόνο για εσωτερικές κλήσεις.
+extensions.music_group_id = Κλάση μουσικής αναμονής
+extensions.music_group_id.tooltip = {extensions.mohsuggest.tooltip}
+extensions.name = Όνομα
+extensions.name.tooltip = Όνομα για την αναγνώριση αυτού του εσωτερικού. Συνήθως είναι το όνομα του τελικού χρήστη.
+extensions.new_device = ---Νέα---
+extensions.none = Κανένα
+extensions.norecording_prompt_id = Μήνυμα χωρίς ηχογράφηση
+extensions.norecording_prompt_id.tooltip = Μπορείτε να επιλέξετε την προεπιλογή για να χρησιμοποιήσετε το μήνυμα 'Έχετε εισερχόμενη κλήση' όταν ο καλών επιλέγει να μην αφήσει το όνομά του ή δεν του δίνεται αυτή η επιλογή, ή να χρησιμοποιήσετε δικό σας προσαρμοσμένο μήνυμα.
+extensions.nospy = Αποκλεισμός παρακολούθησης
+extensions.nospy.tooltip = Να μην επιτρέπεται σε άλλα εσωτερικά να παρακολουθούν αυτό το εσωτερικό.
+extensions.notes = Σημειώσεις
+extensions.notes.tooltip = Οποιεσδήποτε σημειώσεις θέλετε να συσχετίσετε με αυτήν την επαφή. Πεδίο ελεύθερου κειμένου.
+extensions.no_limit = Χωρίς όριο
+extensions.organization = Οργανισμός
+extensions.organization.tooltip = Ορίζει τον οργανισμό μιας επαφής.
+extensions.outgoing_rec = Εξερχόμενες
+extensions.outgoing_rec.tooltip = Καταγραφή εξερχόμενων κλήσεων.
+extensions.pager = Διεύθυνση email pager φωνητικού ταχυδρομείου
+extensions.pls_hold_prompt_id = Μήνυμα "Παρακαλώ περιμένετε"
+extensions.pls_hold_prompt_id.tooltip = Το ηχητικό μήνυμα 'Παρακαλώ περιμένετε ενώ προσπαθούμε να συνδέσουμε την κλήση σας'.
+extensions.portal_password = Κωδικός πρόσβασης portal
+extensions.portal_password.tooltip = Κωδικός πρόσβασης για την περιοχή του portal.
+extensions.portal_user = Χρήστης portal
+extensions.portal_user.tooltip = Χρήστης για σύνδεση ως χρήστης του portal.
+extensions.prefix = Πρόθεμα
+extensions.prefix.tooltip = Ορίζει τον τίτλο προσφώνησης μιας επαφής, π.χ. "κ.".
+extensions.recname = Ηχογράφηση ονόματος καλούντος
+extensions.recname.tooltip = Ηχογράφηση του ονόματος του καλούντος ώστε να ανακοινώνεται στον καλούμενο σε κάθε βήμα.
+extensions.recording = Καταγραφή
+extensions.rec_on_demand = Καταγραφή κατ' απαίτηση
+extensions.rec_on_demand.tooltip = Καταγραφή κλήσεων κατ' απαίτηση.
+extensions.ringtime = Χρόνος κουδουνίσματος
+extensions.ringtime.tooltip = Ο αριθμός δευτερολέπτων που θα κουδουνίζουν οι συσκευές πριν η κλήση εγκαταλειφθεί και συνεχίσει στην επόμενη προτεραιότητα του εσωτερικού.
+extensions.ring_strategy = Στρατηγική κουδουνίσματος
+extensions.ring_strategy.one_by_one = Ένα προς ένα
+extensions.ring_strategy.ring_all = Όλα μαζί
+extensions.ring_strategy.tooltip = Στρατηγική κουδουνίσματος
+extensions.save = Αποθήκευση
+extensions.saycid = Εκφώνηση CID
+extensions.saycid.tooltip = Εκφώνηση των πληροφοριών Caller ID πριν από το μήνυμα.
+extensions.sayduration = Εκφώνηση διάρκειας
+extensions.sayduration.tooltip = Ενεργοποίηση/απενεργοποίηση της εκφώνησης της διάρκειας πριν από το μήνυμα.
+extensions.secretary = Εσωτερικό γραμματέα
+extensions.secretary.tooltip = Η λειτουργία διευθυντή/γραμματέα χρησιμοποιείται για να δρομολογεί όλες τις εισερχόμενες κλήσεις του τηλεφώνου του διευθυντή πρώτα στο τηλέφωνο του γραμματέα. Μόνο ο γραμματέας επιτρέπεται να καλεί απευθείας αυτό το εσωτερικό.
+extensions.secret = Κωδικός πρόσβασης συσκευής
+extensions.sendcid = Αποστολή Caller ID
+extensions.sendcid.tooltip = Αποστολή ή απόκρυψη του Caller ID αυτού του εσωτερικού. Αυτή η ρύθμιση ισχύει μόνο για τις εξωτερικές εξερχόμενες κλήσεις.
+extensions.skip_instructions = Παράλειψη οδηγιών
+extensions.skip_instructions.tooltip = Αν οριστεί σε Ναι, θα παραλείπεται η αναπαραγωγή των οδηγιών προς τον καλούντα για το πώς να αφήσει μήνυμα.
+extensions.sorry_prompt_id = Μήνυμα "Λυπούμαστε"
+extensions.sorry_prompt_id.tooltip = Μπορείτε να επιλέξετε να χρησιμοποιήσετε το προεπιλεγμένο μήνυμα 'Λυπούμαστε, αλλά δεν μπορέσαμε να εντοπίσουμε τον συνομιλητή σας' ή δικό σας προσαρμοσμένο μήνυμα.
+extensions.status_prompt_id = Μήνυμα κατάστασης
+extensions.status_prompt_id.tooltip = Μπορείτε να επιλέξετε να χρησιμοποιήσετε το προεπιλεγμένο μήνυμα 'Ο συνομιλητής που καλείτε δεν βρίσκεται στο γραφείο του' ή δικό σας προσαρμοσμένο μήνυμα.
+extensions.suffix = Επίθημα
+extensions.suffix.tooltip = Ορίζει ένα επίθημα για μια επαφή, π.χ. "Jr.".
+extensions.technology = Τεχνολογία
+extensions.technology.invalid = Η τεχνολογία πρέπει να είναι μία από τις εξής επιλογές: SIP, IAX, FXS, NONE
+extensions.technology.tooltip = Τύπος τεχνολογίας για αυτή τη συσκευή
+extensions.update = Ενημέρωση
+extensions.user = Χρήστης συσκευής
+extensions.user.invalid = Το όνομα χρήστη συσκευής χρησιμοποιείται ήδη
+extensions.user.invalid.spaces = Ο χρήστης συσκευής δεν πρέπει να περιέχει κενά
+extensions.user_image = Εικόνα χρήστη
+extensions.user_portal = Portal χρήστη
+extensions.vm_email = Διεύθυνση email φωνητικού ταχυδρομείου
+extensions.vm_enabled = Ενεργό
+extensions.vm_enabled.tooltip = Ενεργοποίηση ή απενεργοποίηση του φωνητικού ταχυδρομείου.
+extensions.vm_password = Κωδικός φωνητικού ταχυδρομείου
+extensions.vm_password.tooltip = Αριθμητικός κωδικός για την πρόσβαση στο φωνητικό ταχυδρομείο του χρήστη.  Μπορεί να μείνει κενός (δηλαδή χωρίς κωδικό) ή να αποτελείται από οποιονδήποτε αριθμό ψηφίων, που μπορεί να περιλαμβάνει (αλλά όχι να ξεκινά με) τον χαρακτήρα αστερίσκου (*). Αν ο κωδικός ταυτίζεται με τον αριθμό του εσωτερικού, θα ζητηθεί από τον χρήστη να δημιουργήσει νέο κωδικό.
+extensions.vm_password.invalid = Μη έγκυρος κωδικός φωνητικού ταχυδρομείου %s. Ο κωδικός φωνητικού ταχυδρομείου μπορεί να μείνει κενός ή να αποτελείται από οποιονδήποτε αριθμό ψηφίων, που μπορεί να περιλαμβάνει (αλλά όχι να ξεκινά με) τον χαρακτήρα αστερίσκου (*). Όλοι οι άλλοι χαρακτήρες δεν είναι έγκυροι
+extensions.voicemail = Φωνητικό ταχυδρομείο
+extensions.voicemail.busy = %s - %s (Κατειλημμένο)
+extensions.voicemail.direct = %s - %s (Απευθείας)
+extensions.voicemail.unavailable = %s - %s (Μη διαθέσιμο)
+extensions.deny.invalid = Η IP "{0}" στο πεδίο "Άρνηση" δεν είναι έγκυρη. Πληκτρολογήστε διεύθυνση IP με μάσκα υποδικτύου. Μπορείτε να χρησιμοποιήσετε σημειογραφία CIDR. (Παράδειγμα: 192.168.40.38/16)
+extensions.permit.invalid = Η IP "{0}" στο πεδίο "Επιτρέπεται" δεν είναι έγκυρη. Πληκτρολογήστε διεύθυνση IP με μάσκα υποδικτύου. Μπορείτε να χρησιμοποιήσετε σημειογραφία CIDR. (Παράδειγμα: 192.168.40.38/16)
+extensions.name.invalid = Το όνομα εσωτερικού %s δεν μπορεί να περιέχει τον χαρακτήρα ","
+module.extensions = Εσωτερικά
+extensions.dial_profile_id = Προφίλ κλήσης
+extensions.dial_profile_id.tooltip = Σας επιτρέπει να επιλέξετε το προφίλ με τις επιλογές κλήσης που θα εφαρμόζονται στις εισερχόμενες κλήσεις σας.
+extensions.call_waiting = Αναμονή κλήσης
+extensions.call_waiting.tooltip = Αν αποεπιλέξετε αυτήν την επιλογή, θα επιτρέπεται μόνο μία εισερχόμενη κλήση σε αυτό το εσωτερικό.
+extensions.notification.added = Το εσωτερικό {0} προστέθηκε
+extensions.notification.updated = Το εσωτερικό {0} ενημερώθηκε
+extensions.notification.deleted = Το εσωτερικό {0} διαγράφηκε
+extensions.notification.confirm.delete = Είστε βέβαιοι ότι θέλετε να διαγράψετε το εσωτερικό <b>"{0}"</b>
+extensions.portal_user.duplicated = Το όνομα χρήστη portal συγκρούεται με άλλον χρήστη με το ίδιο όνομα χρήστη, ελέγξτε και δοκιμάστε ξανά.
+extensions.number.duplicated = Το εσωτερικό {0} χρησιμοποιείται ήδη, ελέγξτε και δοκιμάστε ξανά.
+extensions.cid_number.tooltip = Προαιρετικός αριθμός CID για να γίνει η δρομολόγηση πιο συγκεκριμένη.
+extensions.route_description = Περιγραφή
+extensions.route_description.tooltip = Σύντομη περιγραφή για την αναγνώριση της δρομολόγησης.
+extensions.routing = Εισερχόμενες δρομολογήσεις
+extensions.actions = Ενέργειες
+extensions.routes.no_desc = Για να προσθέσετε νέα εισερχόμενη δρομολόγηση, δώστε έγκυρη περιγραφή.
+module.follow_me = Follow Me
+module.voicemail = Φωνητικό ταχυδρομείο
+module.fax = Fax
+extensions.extension.tab = Εσωτερικό {0}
+extensions.callcenter = Ρυθμίσεις τηλεφωνικού κέντρου
+extensions.dynamic_queues = Δυναμικές ουρές
+extensions.dynamic_queues.tooltip =
+	Σας επιτρέπει να ορίσετε τη λίστα των ουρών στις οποίες αυτό το εσωτερικό θα εμφανίζεται ως δυναμικός εκπρόσωπος.
+extensions.static_queues = Στατικές ουρές
+extensions.static_queues.tooltip =
+	Σας επιτρέπει να ορίσετε τη λίστα των ουρών στις οποίες αυτό το εσωτερικό θα εμφανίζεται ως στατικός εκπρόσωπος.
+extensions.queue_listed_as_dynamic_and_static =
+	Αυτό το εσωτερικό δεν μπορεί να είναι ταυτόχρονα δυναμικός και στατικός εκπρόσωπος της ουράς <b>"{0}"</b>
+extensions.emergency_cid_name = {extensions.external_cid_name}
+extensions.emergency_cid_number = {extensions.external_cid_number}
+extensions.emergency_cid = CID έκτακτης ανάγκης
+extensions.emergency_cid.tooltip =
+	Σας επιτρέπει να ορίσετε το Caller ID που θα χρησιμοποιείται σε περίπτωση κλήσης αριθμού έκτακτης ανάγκης
+extensions.dialout = Να επιτρέπεται η εξερχόμενη κλήση
+extensions.dialout.tooltip =
+	Αν επιτρέπεται, οι χρήστες μπορούν να πραγματοποιούν εξερχόμενες κλήσεις από τις θυρίδες τους (επιλογή 4 του μενού για προχωρημένους της θυρίδας). <b>Αυτή θεωρείται πολύ επικίνδυνη λειτουργία σε ένα τηλεφωνικό σύστημα
+	(κυρίως επειδή πολλοί χρήστες φωνητικού ταχυδρομείου χρησιμοποιούν το 1234 ως κωδικό), και γι' αυτό δεν συνιστάται</b>.
+extensions.callback = Να επιτρέπεται η επανάκληση
+extensions.callback.tooltip =
+	Αν είναι επιλεγμένο, οι χρήστες θα μπορούν να καλούν πίσω τον αποστολέα ενός μηνύματος. Η καθορισμένη κατηγορία υπηρεσίας πρέπει
+	να μπορεί να χειριστεί την κλήση αριθμών στη μορφή με την οποία λαμβάνονται (για παράδειγμα, ο κωδικός χώρας μπορεί να
+	μην λαμβάνεται με το Caller ID, αλλά να απαιτείται για την εξερχόμενη κλήση).
+extensions.create_hint = Δημιουργία hint
+extensions.create_hint.tooltip =
+	Αν είναι ενεργό, θα είναι δυνατή η απομακρυσμένη παρακολούθηση της κατάστασης του φωνητικού ταχυδρομείου αυτού του εσωτερικού μέσω πλήκτρου BLF. Για
+	να ρυθμίσετε το BLF πρέπει να χρησιμοποιήσετε την εξής μορφή: vm_1234, όπου 1234 είναι το εσωτερικό που θα
+	παρακολουθείται
+module.vm_busy = Φωνητικό ταχυδρομείο - Κατειλημμένο
+module.vm_direct = Φωνητικό ταχυδρομείο - Απευθείας
+module.vm_unavailable = Φωνητικό ταχυδρομείο - Μη διαθέσιμο
+extensions.pinless = Χωρίς PIN
+extensions.pinless.tooltip =
+	Αν είναι ενεργό, δεν θα ζητείται από τον χρήστη αυτού του εσωτερικού να εισαγάγει PIN στις εξερχόμενες δρομολογήσεις που έχουν
+	αντιστοιχισμένο σύνολο PIN
+extensions.ask_password = Ερώτηση κωδικού
+extensions.ask_password.tooltip =
+	Σας επιτρέπει να ορίσετε αν θα ζητείται από τους χρήστες που καλούν <b>{0}</b> για πρόσβαση στο δικό τους φωνητικό ταχυδρομείο να εισαγάγουν
+	τον κωδικό του φωνητικού ταχυδρομείου τους ή όχι. Αυτό δεν ισχύει για τη λειτουργία "{1} ({2})".
+extensions.dynamic_routing = Δυναμική δρομολόγηση
+extensions.dynamic_routing.tooltip =
+	Σας επιτρέπει να ενεργοποιήσετε ή όχι τη δυναμική δρομολόγηση για αυτό το εσωτερικό. Αν είναι ενεργή, όταν ένας εξωτερικός συνομιλητής
+	(που είχε προηγουμένως κληθεί από αυτό το εσωτερικό) καλεί πίσω, η κλήση του θα δρομολογείται απευθείας σε αυτό το εσωτερικό
+extensions.max_reached = Έχετε φτάσει τον μέγιστο επιτρεπόμενο αριθμό εσωτερικών.
+extensions.cid_on_diversions = Caller ID στις εκτροπές
+extensions.cid_on_diversions.tooltip =
+	Σας επιτρέπει να ορίσετε ποιο Caller ID θα αποστέλλεται όταν πραγματοποιείται εκτροπή.<br><br>
+	<b>{parking.caller}: </b> Θα αποστέλλεται το Caller ID αυτού που καλεί. <br>
+	<b>{parking.callee}: </b> Θα αποστέλλεται το Caller ID αυτού που έλαβε την κλήση.
+extensions.cid_on_diversions.caller = {parking.caller}
+extensions.cid_on_diversions.callee = {parking.callee}
+extensions.initial_ringtime = Αρχικός χρόνος κουδουνίσματος
+extensions.initial_ringtime.tooltip = Χρόνος σε δευτερόλεπτα που θα κουδουνίζει το κύριο εσωτερικό πριν κληθούν τα μέλη της λίστας Follow Me
+extensions.initial_ringtime.not_ring = Χωρίς κουδούνισμα
+extensions.followme.enabled = Ενεργό
+extensions.followme.enabled.tooltip = Σας επιτρέπει να ενεργοποιήσετε/απενεργοποιήσετε τη λειτουργία Follow Me σε αυτό το εσωτερικό
+extensions.email_multiple = Διευθύνσεις email
+extensions.email_multiple.tooltip = Λίστα διευθύνσεων email, διαχωρισμένων με κόμμα, στις οποίες θα αποστέλλονται τα μηνύματα των υπηρεσιών.
+extensions.vitxi_clients.max_reached = Έχετε φτάσει τον μέγιστο αριθμό πελατών κινητού/WebRTC που επιτρέπει η τρέχουσα άδεια χρήσης σας.
+extensions.push.max_devices_with_qr = Έχετε φτάσει τον μέγιστο αριθμό συσκευών με ενεργή την επιλογή "QR" που επιτρέπει η τρέχουσα άδεια χρήσης σας.
+extensions.show_qr = Εμφάνιση κωδικού QR
+extensions.qr.invalid_device = Δεν είναι δυνατή η εμφάνιση QR για αυτή τη συσκευή επειδή δεν υπάρχει ή δεν είναι έγκυρη.
+extensions.send_welcome_email = Αποστολή email καλωσορίσματος
+extensions.qr.private = Ιδιωτική IP
+extensions.qr.public = Δημόσια IP
+extensions.qr.fqdn = FQDN
+extensions.qr = Προβολή QR
+extensions.welcome_email.invalid_device = Δεν είναι δυνατή η αποστολή του email καλωσορίσματος· φαίνεται ότι έχετε επιλέξει μη έγκυρη συσκευή
+extensions.welcome_email.sent = Το email καλωσορίσματος στάλθηκε
+extensions.welcome_email.no_template = Δεν βρέθηκε το ζητούμενο πρότυπο
+extensions.dynamic_external_cid = Δυναμικό εξωτερικό CID
+extensions.dynamic_external_cid.tooltip =
+	Όταν είναι ενεργό, θα χρησιμοποιείται ως εξωτερικό CID το Caller ID που αποστέλλουν οι συσκευές που είναι συνδεδεμένες σε αυτό το εσωτερικό. Αυτό είναι
+	χρήσιμο όταν οι συσκευές του εσωτερικού χρησιμοποιούνται ως trunks.
+extensions.internal_numbers_confirmation = Ερώτηση εσωτερικών καλούμενων
+extensions.internal_numbers_confirmation.tooltip =
+	Σας επιτρέπει να ορίσετε αν οι εσωτερικοί καλούμενοι θα ερωτώνται αν επιθυμούν να αποδεχτούν ή όχι την εισερχόμενη
+	κλήση όταν είναι ενεργή η επιλογή "Ερώτηση καλούμενου".
+extensions.contact = Στοιχεία επικοινωνίας
+extensions.mobile_number.tooltip = Ο αριθμός κινητού τηλεφώνου που ανήκει σε αυτό το εσωτερικό
+extensions.home_number.tooltip = Ο αριθμός σταθερού τηλεφώνου που ανήκει σε αυτό το εσωτερικό
+extensions.organization.tooltip = Ο οργανισμός στον οποίο ανήκει αυτό το εσωτερικό
+extensions.job_title.tooltip = Η θέση εργασίας του χρήστη στον οποίο ανήκει αυτό το εσωτερικό
+extension.number = Αριθμός κλήσης
+extension.number.tooltip =
+	Εξωτερικός/εσωτερικός αριθμός που θα καλείται όταν κάποιος καλεί αυτό το εσωτερικό. Αν ορίσετε εξωτερικό αριθμό, πρέπει
+	να ταιριάζει με τους ορισμούς των εξερχόμενων δρομολογήσεων της κατηγορίας υπηρεσίας που έχει αντιστοιχιστεί σε αυτό το εσωτερικό.
+extensions.confirm_remove_device = Είστε βέβαιοι ότι θέλετε να αφαιρέσετε τη συσκευή "%s"; Αυτή η ενέργεια είναι μη αναστρέψιμη.
+extensions.remove_device = Αφαίρεση συσκευής
+extensions.invalid.remove_new_device = Δεν έχει επιλεγεί συσκευή.
+extensions.device_removed = Η συσκευή αφαιρέθηκε με επιτυχία.
+extensions.trunk_duplicated = Ο χρήστης συσκευής "{0}" που δώσατε χρησιμοποιείται από το trunk "{1}."
+extensions.qr.vpbx_connect = VitalPBX Connect
+extensions.busy_greeting_id = Μήνυμα κατειλημμένου
+extensions.busy_greeting_id.tooltip =
+    Σας επιτρέπει να ορίσετε το μήνυμα κατειλημμένου που θα αναπαράγεται όταν η κλήση φτάνει στο φωνητικό ταχυδρομείο σε κατάσταση κατειλημμένου. Όταν οριστεί σε "Κανένα",
+    το μήνυμα κατειλημμένου θα λαμβάνεται από το σύστημα.
+extensions.unav_greeting_id = Μήνυμα μη διαθεσιμότητας
+extensions.unav_greeting_id.tooltip =
+    Σας επιτρέπει να ορίσετε το μήνυμα μη διαθεσιμότητας που θα αναπαράγεται όταν η κλήση φτάνει στο φωνητικό ταχυδρομείο σε κατάσταση μη διαθεσιμότητας. Όταν οριστεί σε "Κανένα",
+    το μήνυμα μη διαθεσιμότητας θα λαμβάνεται από το σύστημα.
+extensions.notification.external = Εξωτερικές
+extensions.notification.internal = Εσωτερικές
+extensions.notification.queues = Ουρές
+extensions.notification.ring_groups = Ομάδες κλήσης
+extensions.notify_missed_calls = Ειδοποίηση αναπάντητων κλήσεων
+extensions.notify_missed_calls.tooltip =
+    Επιλέξτε μία ή περισσότερες επιλογές για την αποστολή email όταν ο κάτοχος αυτού του εσωτερικού χάνει μια κλήση.<br><br>
+    <b>{extensions.notification.external}: </b> Θα αποστέλλεται ειδοποίηση email αν χαθεί μια εξωτερική κλήση. Ωστόσο, δεν θα αποστέλλεται email αν η κλήση φτάσει στο φωνητικό ταχυδρομείο. <br>
+    <b>{extensions.notification.internal}: </b> Θα αποστέλλεται ειδοποίηση email αν χαθεί μια εσωτερική κλήση. Ωστόσο, δεν θα αποστέλλεται email αν η κλήση φτάσει στο φωνητικό ταχυδρομείο. <br>
+    <b>{extensions.notification.queues}: </b> Θα αποστέλλεται ειδοποίηση email όταν χαθεί μια κλήση από ουρά. <br>
+    <b>{extensions.notification.ring_groups}: </b> Θα αποστέλλεται ειδοποίηση email όταν χαθεί μια κλήση από ομάδα κλήσης. Ο κάτοχος του εσωτερικού θα λαμβάνει email ειδοποίησης αναπάντητης κλήσης, ακόμη κι αν η κλήση απαντήθηκε αλλού. <br>
+extensions.sms_number = Αριθμός SMS
+extensions.sms_number.tooltip =
+    Ένας αριθμός από πάροχο SMS για την αποστολή και λήψη SMS στις συνδεδεμένες συσκευές αυτού του εσωτερικού.
+extensions.global_max_reached = Η τρέχουσα άδεια χρήσης του διακομιστή έχει ξεπεράσει το επιτρεπόμενο όριο εσωτερικών.
+extensions.device_duplicated_on_tenant = Το όνομα χρήστη της συσκευής "{0}" χρησιμοποιείται ήδη ή είναι δεσμευμένο, επιλέξτε άλλο όνομα.
+extensions.max_contacts.too_high = Το πεδίο 'Μέγιστες επαφές' δεν μπορεί να υπερβαίνει την τιμή {0}. Βεβαιωθείτε ότι ο αριθμός που εισαγάγατε είναι {0} ή μικρότερος.
+extensions.callback_on_busy_transfer = Επιστροφή κλήσης σε κατειλημμένη μεταβίβαση
+extensions.callback_on_busy_transfer.tooltip = Όταν είναι ενεργό, αν ο προορισμός είναι κατειλημμένος κατά τη διάρκεια τυφλής μεταβίβασης, η κλήση θα μεταβιβάζεται αυτόματα πίσω σε αυτό το εσωτερικό.
+extensions.ai_transcription = Απομαγνητοφώνηση ηχογραφήσεων
+extensions.ai_transcription.tooltip = Όταν είναι ενεργό, η ηχογράφηση του φωνητικού μηνύματος θα απομαγνητοφωνείται και η απομαγνητοφώνηση θα αποστέλλεται ως μέρος της ειδοποίησης email.

@@ -1,0 +1,59 @@
+menu.ring_groups = Ομάδες κλήσης
+module.ring_group = Ομάδες κλήσης
+ring_group = Ομάδα κλήσης
+ring_group.description = Περιγραφή
+ring_group.description.tooltip = Σύντομη περιγραφή για την αναγνώριση αυτής της ομάδας κλήσης.
+ring_group.destination = Προορισμός
+ring_group.extension = Κωδικός
+ring_group.extension.invalid = Τα εσωτερικά είναι υποχρεωτικά
+ring_group.extension.tooltip = Αριθμός που καλείτε για να φτάσετε σε αυτή την υπηρεσία.
+ring_group.general = Γενικά
+ring_group.invalid.already_exists = Μη έγκυρος αριθμός ομάδας κλήσης {0}. Ο αριθμός χρησιμοποιείται από την ενότητα {1}.
+ring_group.last_destination = Τελικός προορισμός
+ring_group.last_destination.tooltip = Προορισμός που εκτελείται αν δεν απαντήσει κανένα από τα εσωτερικά
+ring_group.list = Εσωτερικά
+ring_group.list.tooltip = Λίστα εσωτερικών για αυτή την ομάδα κλήσης.
+ring_group.mod_dest = Ενότητα προορισμού
+ring_group.music_group_id = Τόνος επιστροφής κλήσης
+ring_group.music_group_id.tooltip = Παρέχει μουσική αναμονής στον καλούντα μέχρι να απαντήσει κάποιο από τα ζητούμενα κανάλια.
+ring_group.prefix = Πρόθεμα ονόματος CID
+ring_group.prefix.invalid = Γράψτε ένα έγκυρο πρόθεμα ονόματος CID. Επιτρέπονται κάτω παύλα, παύλα και αλφαριθμητικοί χαρακτήρες.
+ring_group.prefix.tooltip = Πρόθεμα που προστίθεται για αυτή την ομάδα κλήσης
+ring_group.ringtime = Χρόνος κουδουνίσματος
+ring_group.ringtime.tooltip = Χρόνος κουδουνίσματος σε δευτερόλεπτα, έως 160 δευτερόλεπτα.
+ring_group.ringtime.values = Ο χρόνος κουδουνίσματος πρέπει να είναι από 5 έως 160 δευτερόλεπτα.
+ring_group.select_extensions = Επιλογή εσωτερικών
+ring_group.strategy = Στρατηγική κουδουνίσματος
+ring_group.strategy.one_by_one = Ένα προς ένα
+ring_group.strategy.ringall = Κλήση όλων
+ring_group.strategy.tooltip = Στρατηγική κουδουνίσματος
+ring_group.validation.duplicated_description = Η περιγραφή που δόθηκε χρησιμοποιείται από άλλη ομάδα κλήσης. Ελέγξτε ξανά
+ring_group.validation.no_extensions = Δεν έχουν προστεθεί εσωτερικά ή εξωτερικοί αριθμοί σε αυτή την ομάδα κλήσης
+ring_group.validation.duplicated_extension = Το εσωτερικό που δόθηκε χρησιμοποιείται από άλλη ομάδα κλήσης. Ελέγξτε ξανά
+ring_group.external_numbers = Εξωτερικοί αριθμοί
+ring_group.external_numbers.tooltip = Λίστα με τους εξωτερικούς αριθμούς που καλούνται όταν καλείται αυτή η ομάδα κλήσης
+ring_group.cos = {class_of_service.cos}
+ring_group.cos.tooltip = Κατηγορία υπηρεσίας που χρησιμοποιείται για την κλήση των εξωτερικών αριθμών αυτής της ομάδας κλήσης
+ring_group.validation.no_valid_number =
+	Ο εξωτερικός αριθμός <b>{0}</b> περιέχει μη έγκυρους χαρακτήρες. Επιτρέπονται μόνο αριθμοί
+	και οι εξής χαρακτήρες: *, # και +
+ring_group.answered_elsewhere = {queues.answered_elsewhere}
+ring_group.answered_elsewhere.tooltip =
+	Με αυτή την επιλογή ενεργή, τα υπόλοιπα τηλέφωνα δεν καταγράφουν αναπάντητη κλήση όταν η κλήση απαντηθεί σε τηλέφωνο
+	αυτής της ομάδας κλήσης. Είναι πολύ χρήσιμη ρύθμιση όταν η στρατηγική κουδουνίσματος είναι "Κλήση όλων"
+ring_group.allow_diversions = Να επιτρέπονται οι εκτροπές
+ring_group.allow_diversions.tooltip =
+	Σας επιτρέπει να ορίσετε αν θα εφαρμόζονται ή όχι οι εκτροπές που έχουν οριστεί στα εσωτερικά-μέλη.
+ring_group.answerchannel = Απάντηση καναλιού
+ring_group.answerchannel.tooltip =
+	Αν οριστεί σε "yes", οι εισερχόμενες κλήσεις προς αυτή την εφαρμογή θα απαντώνται πριν αρχίσουν να κουδουνίζουν οι αριθμοί
+	που ορίζονται εδώ. Αν οριστεί σε "no", ενδέχεται να μην αναπαράγονται ορισμένα ηχητικά ή η μουσική αναμονής.
+ring_group.skip_busy = Παράλειψη κατειλημμένων εσωτερικών
+ring_group.skip_busy.tooltip = Αν οριστεί σε yes, κάθε εσωτερικό της λίστας που είναι κατειλημμένο θα παραλείπεται.
+ring_group.no_release = Χωρίς αποδέσμευση
+ring_group.no_release.tooltip =
+	Προσθέτει τη σημαία no release (\n) στα μέλη της ομάδας κλήσης· έτσι αποφεύγεται η δημιουργία πολλαπλών εγγραφών στο CDR. Ωστόσο,
+	ορισμένα τηλέφωνα μπορεί να παρουσιάσουν προβλήματα στη μεταβίβαση όταν η επιλογή είναι ενεργή· γι' αυτό μπορείτε να την απενεργοποιήσετε όταν χρειάζεται.
+ring_group.announ_id = Ανακοίνωση
+ring_group.announ_id.tooltip = Προαιρετικό ηχητικό που αναπαράγεται πριν κουδουνίσουν τα μέλη αυτής της ομάδας κλήσης.
+ring_group.validation.loop_detected = Για την αποφυγή βρόχων, δεν μπορείτε να χρησιμοποιήσετε ως τελικό προορισμό την ίδια ομάδα κλήσης.

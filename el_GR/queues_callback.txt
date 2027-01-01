@@ -1,0 +1,66 @@
+queues_callback = Επανάκληση ουρών
+menu.queues_callback = {queues_callback}
+module.queues_callback = {queues_callback}
+queues_callback.general = {vitalpbx.general}
+queues_callback.description = Περιγραφή
+queues_callback.description.tooltip = Σύντομη περιγραφή
+queues_callback.queue = Ουρά επανάκλησης
+queues_callback.queue.tooltip = Σας επιτρέπει να ορίσετε την ουρά στην οποία θα αποστέλλονται οι καλούντες που ζητούν επανάκληση.
+queues_callback.cos = Κατηγορία υπηρεσίας
+queues_callback.cos.tooltip =
+	Σας επιτρέπει να ορίσετε ποια κατηγορία υπηρεσίας θα χρησιμοποιείται για την επανάκληση. Θυμηθείτε ότι η κατηγορία υπηρεσίας
+	περιέχει τα δικαιώματα που επιτρέπουν εξερχόμενες κλήσεις μέσω συγκεκριμένων trunks ή εξερχόμενων δρομολογήσεων.
+queues_callback.dial_prefix = Πρόθεμα κλήσης
+queues_callback.dial_prefix.tooltip = Αν οριστεί, θα προστίθεται στην αρχή του ζητούμενου αριθμού επανάκλησης
+queues_callback.time_group = Χρονική ομάδα
+queues_callback.time_group.tooltip =
+	Σας επιτρέπει να ρυθμίσετε μια χρονική ομάδα που ορίζει τις επιτρεπόμενες ώρες για την πραγματοποίηση επανακλήσεων
+queues_callback.periodic_announcement = Μήνυμα οδηγιών
+queues_callback.periodic_announcement.tooltip =
+	Μήνυμα που θα αναπαράγεται με τις οδηγίες για αίτημα επανάκλησης.<br><br>Προεπιλεγμένο μήνυμα: "Όλοι οι εκπρόσωποί μας
+	είναι αυτή τη στιγμή απασχολημένοι. Παρακαλούμε μείνετε στη γραμμή και η κλήση σας θα απαντηθεί από τον επόμενο διαθέσιμο εκπρόσωπο,
+	ή πατήστε ένα για να σας καλέσουμε όταν υπάρξει διαθέσιμος εκπρόσωπος"
+queues_callback.number_prompt = Μήνυμα εισαγωγής αριθμού
+queues_callback.number_prompt.tooltip =
+	Μήνυμα οδηγιών που ζητά την εισαγωγή του αριθμού επανάκλησης.<br><br>Προεπιλεγμένο μήνυμα: "Παρακαλούμε εισαγάγετε τον αριθμό τηλεφώνου σας"
+queues_callback.cid = Caller ID
+queues_callback.cid.tooltip =
+	Στοιχεία Caller ID που θα χρησιμοποιούνται κατά την επανάκληση. Αυτά τα στοιχεία μπορεί να τροποποιηθούν κατά τη διαδικασία της κλήσης από τις ρυθμίσεις των trunks
+	ή των εξερχόμενων δρομολογήσεων.
+queues_callback.allowed_tries = Μέγιστες προσπάθειες
+queues_callback.allowed_tries.tooltip = Πλήθος επιτρεπόμενων προσπαθειών πριν η επανάκληση χαρακτηριστεί αποτυχημένη
+queues_callback.ask_callback_number = Ερώτηση αριθμού επανάκλησης
+queues_callback.ask_callback_number.tooltip =
+	Αν είναι ενεργό, θα ζητείται από τον καλούντα να εισαγάγει τον αριθμό επανάκλησης. Αν οριστεί σε όχι, ως αριθμός επανάκλησης θα χρησιμοποιείται ο αριθμός
+	Caller ID, εφόσον ο αριθμός αντιστοιχεί στους κανόνες επιτρεπόμενων αριθμών.
+queues_callback.same_queue = Ίδια ουρά
+queues_callback.none = {none}
+queues_callback.cid_name = Όνομα Caller ID
+queues_callback.cid_number = Αριθμός Caller ID
+queues_callback.allowed_patterns = Κανόνες επιτρεπόμενων αριθμών
+queues_callback.pattern = Μοτίβο
+queues_callback.pattern.tooltip = Σας επιτρέπει να ορίσετε κανόνες για το ποιοι τύποι αριθμών μπορούν να χρησιμοποιούνται κατά το αίτημα επανάκλησης
+queues_callback.enabled = Ενεργό
+queues_callback.enabled.tooltip = Σας επιτρέπει να ενεργοποιήσετε / απενεργοποιήσετε κανόνες μοτίβων
+queues_callback.invalid_message = Μήνυμα μη έγκυρου αριθμού
+queues_callback.invalid_message.tooltip =
+	Μήνυμα που θα αναπαράγεται όταν ο αριθμός που δίνει ο καλών δεν αντιστοιχεί στους ορισμένους κανόνες αριθμών.<br><br> Προεπιλεγμένο μήνυμα:
+	"Λυπούμαστε, αυτός ο αριθμός τηλεφώνου δεν αναγνωρίζεται"
+queues_callback.ringtime = {extensions.ringtime}
+queues_callback.ringtime.tooltip = Σας επιτρέπει να ορίσετε τον χρόνο (σε δευτερόλεπτα) που θα κουδουνίζουν οι αριθμοί επανάκλησης πριν η κλήση χαρακτηριστεί αναπάντητη
+queues_callback.thank_you_prompt = Μήνυμα ευχαριστίας
+queues_callback.thank_you_prompt.tooltip =
+	Μήνυμα που θα αναπαράγεται στον καλούντα αφού ολοκληρωθεί ο προγραμματισμός της επανάκλησης. Προεπιλεγμένο μήνυμα: "Ευχαριστούμε, θα σας καλέσουμε σύντομα"
+queues_callback.dial_agents_first = Κλήση εκπροσώπων πρώτα
+queues_callback.dial_agents_first.tooltip =
+	Αν οριστεί σε ναι, οι προγραμματισμένες επανακλήσεις θα αποστέλλονται πρώτα στους εκπροσώπους και μετά στον πελάτη.
+queues_callback.priority = Προτεραιότητα
+queues_callback.priority.tooltip = Η προτεραιότητα που θα εφαρμόζεται όταν μια προγραμματισμένη κλήση εισέρχεται στην ουρά. Μεγαλύτερη τιμή σημαίνει υψηλότερη προτεραιότητα.
+queues_callback.dtmf_digit = Ψηφίο DTMF
+queues_callback.dtmf_digit.tooltip = Το ψηφίο DTMF που πρέπει να πατήσει ο καλών για να ζητήσει επανάκληση.
+queues_callback.never = {dynamic_routing.et.never}
+queues_callback.hours =
+	[one] {0} ώρα
+	[other] {0} ώρες
+queues_callback.callback_timeout = Χρονικό όριο επανάκλησης
+queues_callback.callback_timeout.tooltip = Ορίστε τη διάρκεια (σε ώρες) μετά την οποία μια επανάκληση ουράς θα θεωρείται ότι έχει λήξει, αν παραμένει σε κατάσταση 'Σε αναμονή' ή 'Σε εξέλιξη'. Μετά τη λήξη, δεν θα επιχειρείται πλέον η επανάκληση. Βεβαιωθείτε ότι ο χρόνος που ορίζεται εδώ συμβαδίζει με τις λειτουργικές σας ανάγκες.

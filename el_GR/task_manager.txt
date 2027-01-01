@@ -1,0 +1,22 @@
+task_manager = Διαχείριση εργασιών
+menu.task_manager = {task_manager}
+module.task_manager = {task_manager}
+task_manager.general = {vitalpbx.general}
+task_manager.description = Περιγραφή
+task_manager.description.tooltip = Σύντομη περιγραφή για την αναγνώριση αυτής της εργασίας
+task_manager.cron_profile = Προφίλ cron
+task_manager.cron_profile.tooltip = Το προφίλ cron για τον προγραμματισμό αυτής της εργασίας
+task_manager.script = Script
+task_manager.script.tooltip =
+	Σας επιτρέπει να επιλέξετε ένα script που θα εκτελείται περιοδικά, σύμφωνα με το επιλεγμένο προφίλ cron.
+	Το script πρέπει να βρίσκεται στο <b>/var/lib/vitalpbx/scripts</b>
+task_manager.validations.no_description = Δεν έχει οριστεί περιγραφή. Γράψτε μια έγκυρη περιγραφή
+task_manager.validations.duplicated_description = Μια άλλη εργασία χρησιμοποιεί την ίδια περιγραφή. Ελέγξτε ξανά
+task_manager.validations.duplicated_script = Έχει οριστεί άλλη εργασία με το ίδιο script. Ελέγξτε ξανά
+task_manager.validations.no_script = Δεν έχει επιλεγεί script για αυτή την εργασία
+task_manager.silent_mode = Αθόρυβη λειτουργία
+task_manager.silent_mode.tooltip =
+	Αν είναι ενεργό, κάθε έξοδος του επιλεγμένου script θα αποκρύπτεται, ώστε να μη λαμβάνετε email κάθε φορά που εκτελείται το cron.
+task_manager.enabled = Ενεργό
+task_manager.enabled.tooltip = Σας επιτρέπει να ενεργοποιήσετε/απενεργοποιήσετε αυτή την εργασία
+task_manager.validations.invalid_script = Το αρχείο script που δόθηκε δεν είναι έγκυρο.

@@ -1,0 +1,45 @@
+domotic_extensions.dial = Αριθμός κλήσης
+domotic_extensions.dial.tooltip = Ορίζει τον αριθμό που καλείτε για να αλληλεπιδράσετε με την επιλεγμένη {0}.
+domotic_extensions.description = Περιγραφή
+domotic_extensions.description.help = Σύντομη περιγραφή για να αναγνωρίζετε αυτή την {0}.
+domotic_extensions.unit_id = Μονάδα
+domotic_extensions.unit_id.help = Ανάλογα με τη μονάδα που θα επιλέξετε, θα εμφανιστεί η {0} προς ρύθμιση.
+domotic_extensions.device_id = Συσκευή
+domotic_extensions.device_id.help = Η συσκευή με την οποία θα γίνεται η αλληλεπίδραση.
+domotic_extensions.class_of_service_id = Κατηγορία υπηρεσίας
+domotic_extensions.class_of_service_id.help = Ορίζει από ποια κατηγορία υπηρεσίας θα είναι προσβάσιμη αυτή η {0}.
+domotic_extensions.pin_list_id = Λίστα PIN
+domotic_extensions.pin_list_id.help = Σας επιτρέπει να ορίσετε λίστα PIN για την προστασία της αλληλεπίδρασης με την {0}.
+domotic_extensions.white_list = Λίστα επιτρεπόμενων
+domotic_extensions.white_list.help = Σας επιτρέπει να ορίσετε ποιοι αριθμοί δεν χρειάζεται να εισαγάγουν PIN για να αλληλεπιδράσουν με την επιλεγμένη {0}.
+domotic_extensions.scene_id = Σκηνή
+domotic_extensions.scene_id.help = Η σκηνή με την οποία θα γίνεται η αλληλεπίδραση.
+domotic_extensions.toggle_mode = Λειτουργία εναλλαγής
+domotic_extensions.toggle_mode2 = Παράλειψη οδηγιών
+domotic_extensions.toggle_mode.help = Αν οριστεί σε «Ναι», η κατάσταση της συσκευής θα εναλλάσσεται χωρίς να αναπαράγεται κανένα μήνυμα.
+domotic_extensions.toggle_mode.help2 = Αν οριστεί σε «Ναι», η σκηνή θα εκτελείται χωρίς αναπαραγωγή οδηγιών.
+domotic_extensions.recording_id = Μήνυμα καλωσορίσματος
+domotic_extensions.recording_id.help = Μήνυμα που αναπαράγεται στην αρχή, συνήθως για να υποδείξει με ποια {0} πρόκειται να αλληλεπιδράσετε
+domotic_extensions.hint = Δημιουργία hint
+domotic_extensions.hint.help = Δημιουργία hint για αυτή τη συσκευή
+domotic_extensions.blf = BLF hint
+domotic_extensions.blf.help = Η συμβολοσειρά που προσθέτετε στις γραμμές BLF του τηλεφώνου σας.
+
+domotic_extensions.validation.empty_device = Η συσκευή είναι υποχρεωτική.
+domotic_extensions.validation.empty_scene = Η σκηνή είναι υποχρεωτική.
+domotic_extensions.validation.empty_cos = Η κατηγορία υπηρεσίας είναι υποχρεωτική.
+domotic_extensions.validation.empty_dial = Ο αριθμός κλήσης είναι υποχρεωτικός.
+domotic_extensions.validation.invalid_dial = Ο αριθμός κλήσης έχει μη έγκυρη μορφή. Επιτρέπονται αριθμοί, *, # και +.
+domotic_extensions.validation.empty_description = Η περιγραφή είναι υποχρεωτική.
+domotic_extensions.validation.invalid_description = Η περιγραφή έχει μη έγκυρη μορφή. Επιτρέπονται αριθμοί, γράμματα, κενά, παύλες και κάτω παύλες.
+
+domotic_extensions.delete = {vitalpbx.delete}
+domotic_extensions.delete.message = {vitalpbx.confirm_delete.default_msg}
+
+domotic_extensions.device =
+    [one] συσκευή
+    *[other] συσκευές
+
+domotic_extensions.scene =
+     [one] σκηνή
+     *[other] σκηνές

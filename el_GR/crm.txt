@@ -1,0 +1,102 @@
+crm = CRM
+menu.crm = {crm}
+menu.crm_integration = Ενοποιήσεις
+crm.integrate = Ενοποίηση
+crm.vendor.salesforce = Salesforce
+crm.vendor.zohocrm = ZohoCRM
+crm.vendor.odoo = Odoo
+crm_integration.general = {vitalpbx.general}
+module.crm_integration = Ενοποίηση CRM
+crm.consumer_key = Consumer Key
+crm.consumer_key.tooltip = Consumer Key
+crm.consumer_secret = Consumer Secret
+crm.consumer_secret.tooltip = Consumer Secret
+crm.callback_url = URL επιστροφής (callback)
+crm.callback_url.tooltip = Το URL που χρησιμοποιείται ως callback για τα αιτήματα εξουσιοδότησης
+crm.callback_url_copied = Το URL επιστροφής αντιγράφηκε στο πρόχειρο!
+crm.authorize = Εξουσιοδότηση
+crm.authorizing = Εξουσιοδότηση...
+crm.authorizing.text = Αναμονή για εξουσιοδότηση από {0}...
+crm.validation.invalid_consumer_key = Το πεδίο Consumer Key είναι υποχρεωτικό.
+crm.validation.invalid_consumer_secret = Το πεδίο Consumer Secret είναι υποχρεωτικό.
+crm.auth_completed = Η εξουσιοδότηση CRM ολοκληρώθηκε.
+crm.log_calls = Ενεργοποίηση καταγραφής κλήσεων στο CRM
+crm.log_calls.tooltip =
+    Όταν είναι ενεργό, δημιουργείται καταγραφή κλήσης/εργασία στο CRM όταν οι συγχρονισμένοι χρήστες λαμβάνουν, χάνουν ή πραγματοποιούν κλήση
+    προς υπάρχουσα επαφή του CRM.
+crm.enabled = Ενεργό
+crm.enabled.tooltip = Ενεργοποιεί ή απενεργοποιεί καθολικά τις λειτουργίες CRM.
+crm.contacts_settings = Ρυθμίσεις επαφών
+crm.sync_contacts_from = Συγχρονισμός επαφών από
+crm.sync_contacts_from.tooltip =
+    Σας επιτρέπει να επιλέξετε τον τύπο επαφών που θα συγχρονίζονται όταν το πεδίο "{crm.sync_contacts_automatically}" έχει οριστεί σε "Ναι".
+crm.new_contacts_from = Νέες επαφές από
+crm.new_contacts_from.tooltip =
+    Σας επιτρέπει να επιλέξετε από ποιο είδος κλήσεων θα δημιουργούνται νέες επαφές.
+crm.new_contacts_type = Τύπος νέων επαφών
+crm.new_contacts_type.tooltip = Σας επιτρέπει να επιλέξετε τον τύπο των νέων επαφών που δημιουργεί το PBX.
+crm.contact_type.contacts = Επαφές
+crm.contact_type.leads = Δυνητικοί πελάτες
+crm.contact_type.accounts = Λογαριασμοί
+crm.sync_contacts_automatically = Συγχρονισμός επαφών
+crm.sync_contacts_automatically.tooltip =
+    Όταν είναι ενεργό, δημιουργείται αυτόματα τηλεφωνικός κατάλογος και συγχρονίζονται οι τύποι επαφών CRM που έχουν επιλεγεί στο
+    πεδίο "{crm.sync_contacts_from}".
+crm.create_contacts_automatically = Δημιουργία επαφών
+crm.create_contacts_automatically.tooltip =
+    Όταν είναι ενεργό, το PBX θα δημιουργεί αυτόματα νέες επαφές CRM ανάλογα με τις τιμές των πεδίων "{crm.new_contacts_from}"
+    και "{crm.new_contacts_type}".
+crm.call_direction.inbound = Εισερχόμενες
+crm.call_direction.outbound = Εξερχόμενες
+crm.users = Χρήστες
+crm.user.name = Ονοματεπώνυμο
+crm.user.email = E-mail
+crm.user.assigned_extension = Εκχωρημένο εσωτερικό
+crm.actions = {actions}
+crm.sync_users = Συγχρονισμός χρηστών
+crm.auto_assign = Αυτόματη εκχώρηση εσωτερικών
+crm.validation.integration_not_found = Δεν βρέθηκε η τρέχουσα ενεργή ενοποίηση CRM!
+crm.users.synced = Οι χρήστες του CRM συγχρονίστηκαν με επιτυχία!
+crm.validation.empty_new_contacts_from_field =
+    Πρέπει να επιλέξετε τουλάχιστον μία τιμή στο πεδίο "Νέες επαφές από" όταν ενεργοποιείτε την παράμετρο "Δημιουργία επαφών".
+crm.validation.empty_sync_contacts_from_field =
+    Πρέπει να επιλέξετε τουλάχιστον μία τιμή στο πεδίο "Συγχρονισμός επαφών από" όταν ενεργοποιείτε την παράμετρο "Συγχρονισμός επαφών".
+crm.crm_settings_updated = Οι ρυθμίσεις CRM ενημερώθηκαν με επιτυχία
+crm.users.extensions_assigned = Τα εσωτερικά εκχωρήθηκαν με επιτυχία
+crm.users.no_extensions_assigned = Δεν εκχωρήθηκαν εσωτερικά
+crm.validation.user_not_found = Ο χρήστης που προσπαθείτε να επεξεργαστείτε δεν υπάρχει.
+crm.edit_user = Επεξεργασία χρήστη
+crm.user.extension = Εσωτερικό
+crm.user.extension.tooltip = Το εσωτερικό που εκχωρείται στον χρήστη CRM για την καταγραφή κλήσεων
+crm.disconnect = Αποσύνδεση
+crm.validation.extension_is_being_used = Το επιλεγμένο εσωτερικό χρησιμοποιείται από άλλον χρήστη CRM.
+crm.user.extension_assigned = Το εσωτερικό εκχωρήθηκε με επιτυχία στον χρήστη.
+crm.user.extension_removed = Το εσωτερικό αφαιρέθηκε με επιτυχία από τον χρήστη.
+crm.disconnect_confirmation = Είστε βέβαιοι ότι θέλετε να αποσυνδέσετε και να σταματήσετε τις εργασίες CRM;
+crm.disconnected = Το CRM αποσυνδέθηκε με επιτυχία!
+crm.data_center = Κέντρο δεδομένων
+crm.data_center.tooltip = Το κέντρο δεδομένων που εκχωρήθηκε στον λογαριασμό σας κατά την εγγραφή στην πλατφόρμα ZohoCRM
+crm.country.us = Ηνωμένες Πολιτείες
+crm.country.eu = Ευρώπη
+crm.country.au = Αυστραλία
+crm.country.uk = Ηνωμένο Βασίλειο
+crm.country.ca = Καναδάς
+crm.country.in = Ινδία
+crm.country.jp = Ιαπωνία
+crm.client_id = Client ID
+crm.client_id.tooltip = {crm.client_id}
+crm.client_secret = Client Secret
+crm.client_secret.tooltip = {crm.client_secret}
+crm.validation.invalid_client_id = Το πεδίο Client ID είναι υποχρεωτικό.
+crm.validation.invalid_client_secret = Το πεδίο Client Secret είναι υποχρεωτικό.
+crm.server_url = URL διακομιστή Odoo
+crm.server_url.tooltip = Το βασικό URL της εγκατάστασης Odoo σας (π.χ. https://your-company.odoo.com/).
+crm.user_email = Email χρήστη διαχειριστή
+crm.user_email.tooltip = Το email του διαχειριστή που χρησιμοποιείται για την πιστοποίηση των αιτημάτων API του Odoo.
+crm.database_name = Όνομα βάσης δεδομένων
+crm.database_name.tooltip = Το όνομα της βάσης δεδομένων Odoo στην οποία συνδέεστε.
+crm.api_key = Κλειδί API
+crm.api_key.tooltip = Το κλειδί/token API που δημιουργήθηκε στις ρυθμίσεις χρήστη του Odoo για ασφαλή πρόσβαση.
+crm.validation.invalid_vendor = Ο συγκεκριμένος προμηθευτής δεν έχει ενοποιηθεί ακόμη.
+crm.contact_type.individual = Ιδιώτης
+crm.contact_type.company = Εταιρεία

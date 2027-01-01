@@ -1,0 +1,13 @@
+ars = Επιλογή διαδρομών
+ars.all_outbound_routes = -- Όλες οι εξερχόμενες δρομολογήσεις --
+ars.description = Περιγραφή
+ars.description.tooltip = Ελεύθερο κείμενο περιγραφής για την αναγνώριση αυτής της επιλογής διαδρομών
+ars.enabled = Ενεργό
+ars.general = Γενικά
+ars.members = Μέλη επιλογής διαδρομών
+ars.outbound_route_id = Εξερχόμενη δρομολόγηση
+ars.time_group_id = Χρονική ομάδα
+menu.route_selections = Επιλογές διαδρομών
+module.ars = Επιλογές διαδρομών
+ars.used_by_cos = Αυτό το στοιχείο δεν μπορεί να διαγραφεί επειδή χρησιμοποιείται από μία ή περισσότερες <b>Κατηγορίες υπηρεσίας</b>
+ars.none = {none}

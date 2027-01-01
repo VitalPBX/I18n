@@ -1,0 +1,18 @@
+logfiles_viewer.error = Σφάλμα
+logfiles_viewer.general = Γενικά
+logfiles_viewer.invalid_request = Μη έγκυρο αίτημα
+logfiles_viewer.lines = Γραμμές
+logfiles_viewer.lines.tooltip = Αριθμός γραμμών προς εμφάνιση
+logfiles_viewer.logfile = Αρχείο καταγραφής
+logfiles_viewer.logfile.tooltip = Επιλέξτε το αρχείο καταγραφής που θέλετε να δείτε
+logfiles_viewer.no_file_selected = Δεν επιλέχθηκε αρχείο
+logfiles_viewer.select_logfile = --- Επιλέξτε αρχείο καταγραφής ---
+logfiles_viewer.invalid_filename = Το ζητούμενο αρχείο καταγραφής δεν βρέθηκε
+menu.log_file_viewer = Προβολή αρχείων καταγραφής
+module.logfiles_viewer = Προβολή αρχείων καταγραφής
+logfiles_viewer.refresh = Ανανέωση
+logfiles_viewer.filter = Φίλτρο
+logfiles_viewer.filter.tooltip =
+	Σας επιτρέπει να φιλτράρετε εύκολα το περιεχόμενο των αρχείων καταγραφής βάσει συγκεκριμένων συμβολοσειρών ή λέξεων. Για παράδειγμα, αν θέλετε
+	να φιλτράρετε μόνο τα σφάλματα του asterisk, μπορείτε να εισαγάγετε "ERRORS" και θα εμφανιστούν μόνο τα μηνύματα σφαλμάτων.
+

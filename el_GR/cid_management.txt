@@ -1,0 +1,78 @@
+menu.cid_management = Τροποποιητές CID
+module.cid_management = Τροποποιητές CID
+cid_management.description = Περιγραφή
+cid_management.description.help = Περιγραφή ελεύθερου κειμένου για τη μοναδική αναγνώριση αυτού του τροποποιητή
+cid_management.default_cid_numebr = +123456789012345
+cid_management.default_cid_name = John Smith
+cid_management.cid_name_settings = Ρυθμίσεις ονόματος CID
+cid_management.cid_number_settings = Ρυθμίσεις αριθμού CID
+cid_management.prepend_to_cid_name = Προσθήκη στην αρχή
+cid_management.prepend_to_cid_name.help = Κείμενο που μπορεί να προστεθεί μπροστά από το αρχικό όνομα Caller ID
+cid_management.append_to_cid_name = Προσθήκη στο τέλος
+cid_management.append_to_cid_name.help = Κείμενο που μπορεί να προστεθεί στο τέλος του αρχικού ονόματος Caller ID
+cid_management.replace_cid_name_with = Αντικατάσταση με
+cid_management.replace_cid_name_with.help = Πλήρης αντικατάσταση του ονόματος CID με αυτό το κείμενο. Αφήστε κενό αυτό το πεδίο για να διατηρηθεί το αρχικό όνομα CID.
+cid_management.prepend_to_cid_number = Προσθήκη στην αρχή
+cid_management.prepend_to_cid_number.help = Πρόθεμα που θα προστεθεί στην αρχή του αρχικού αριθμού Caller ID
+cid_management.append_to_cid_number = Προσθήκη στο τέλος
+cid_management.append_to_cid_number.help = Επίθημα που θα προστεθεί μετά τον αρχικό αριθμό Caller ID
+cid_management.strip_off = Παράλειψη / μήκος
+cid_management.strip_off.help = Τροποποίηση του εισερχόμενου αριθμού CID ξεκινώντας την επεξεργασία μερικά ψηφία από την αρχή ή το τέλος του αριθμού CID, διατηρώντας οποιοδήποτε πλήθος από τα αρχικά ψηφία.
+cid_management.skip = Παράλειψη
+cid_management.skip.help = Καθορίζει από πού θα ξεκινά η τροποποίηση του αριθμού CID. Μια θετική τιμή x αγνοεί τα x πρώτα ψηφία. Μια αρνητική τιμή x ξεκινά x ψηφία πριν από το τέλος του εισερχόμενου αριθμού CID.
+cid_management.length = Μήκος
+cid_management.length.help = Καθορίζει το μήκος του τροποποιημένου αριθμού CID. Αν το μήκος είναι μηδέν, χρησιμοποιούνται όλα τα ψηφία μετά τη θέση έναρξης. Ορίστε αρνητικό μήκος x για να απορριφθούν τα x τελευταία ψηφία.
+cid_management.v.cid.in_use = Δεν είναι δυνατή η αφαίρεση του τροποποιητή CID. Χρησιμοποιείται αυτή τη στιγμή από τη λειτουργική μονάδα {0} ({1}).
+cid_management.v.prepend_to_cid_name = Πεδίο "Προσθήκη στην αρχή" στις Ρυθμίσεις ονόματος CID
+cid_management.v.append_to_cid_name = Πεδίο "Προσθήκη στο τέλος" στις Ρυθμίσεις ονόματος CID
+cid_management.v.replace_cid_name_with = Πεδίο "Αντικατάσταση με" στις Ρυθμίσεις ονόματος CID
+cid_management.v.prepend_to_cid_number = Πεδίο "Προσθήκη στην αρχή" στις Ρυθμίσεις αριθμού CID
+cid_management.v.prepend_to_cid_number.invalid = Το %s δεν είναι έγκυρο. Επιτρέπονται μόνο αριθμοί και *,#,+.
+cid_management.v.append_to_cid_number = Πεδίο "Προσθήκη στο τέλος" στις Ρυθμίσεις αριθμού CID
+cid_management.v.append_to_cid_number.invalid = Το %s δεν είναι έγκυρο. Επιτρέπονται μόνο αριθμοί και *,#,+.
+cid_management.v.skip_on_cid_number = Πεδίο "Αφαίρεση (παράλειψη)" στις Ρυθμίσεις αριθμού CID
+cid_management.v.cid_number_length = Πεδίο "Αφαίρεση (μήκος)" στις Ρυθμίσεις αριθμού CID
+cid_management.v.description.unique = Η περιγραφή πρέπει να είναι μοναδική
+cid_management.none = Κανένας
+cid_management.realtime_test = Προσομοίωση
+cid_management.phone_number = Αρχικός αριθμός CID
+cid_management.phone_number_result = Τροποποιημένος αριθμός CID
+cid_management.phone_number_result.title = Εμφανίζει το αποτέλεσμα μετά την εφαρμογή των ρυθμίσεων στον παραπάνω αριθμό.
+cid_management.cid_name = Αρχικό όνομα CID
+cid_management.cid_name_result = Τροποποιημένο όνομα CID
+cid_management.cid_name_result.title = Εμφανίζει το αποτέλεσμα μετά την εφαρμογή των ρυθμίσεων στο παραπάνω όνομα.
+cid_management.general = {vitalpbx.general}
+cid_management.type = Πηγή {0}
+cid_management.type.option.static = Στατική
+cid_management.type.option.mysql = MySQL
+cid_management.type.option.api = Αίτημα HTTP/HTTPS
+cid_management.type.tooltip = Σας επιτρέπει να ορίσετε από πού θα λαμβάνονται οι πληροφορίες για την τροποποίηση του ονόματος/αριθμού CID του καλούντος
+cid_management.mysql_settings = Ρυθμίσεις MySQL
+cid_management.database = Βάση δεδομένων {0}
+cid_management.database.tooltip = Όνομα βάσης δεδομένων
+cid_management.query = Ερώτημα {0}
+cid_management.query.tooltip =
+	Ερώτημα που θα εκτελεστεί. π.χ.: <b>select cidname, cidnumber from customer where phone = '[CIDNUM]'</b> <br><br>
+	Η μεταβλητή <b>[CIDNUM]</b> θα αντικατασταθεί από τον αριθμό του καλούντος και η μεταβλητή <b>[CIDNAME]</b> από το όνομα του καλούντος. <br><br>
+	Το ερώτημα πρέπει να επιστρέφει τις στήλες <b>cidname</b> & <b>cidnumber</b> για να γίνουν οι τροποποιήσεις CID,
+	διαφορετικά οι πληροφορίες CID δεν θα τροποποιηθούν.
+cid_management.mysql_host = Host {0}
+cid_management.mysql_host.tooltip = Όνομα host ή διεύθυνση IP όπου φιλοξενείται η βάση δεδομένων
+cid_management.mysql_username = Όνομα χρήστη {0}
+cid_management.mysql_username.tooltip = Το όνομα χρήστη για την ταυτοποίηση των ερωτημάτων στη βάση δεδομένων
+cid_management.mysql_password = Κωδικός πρόσβασης
+cid_management.mysql_password.tooltip = Ο κωδικός πρόσβασης για την ταυτοποίηση των ερωτημάτων στη βάση δεδομένων
+cid_management.api_settings = Ρυθμίσεις αιτήματος HTTP/HTTPS
+cid_management.url = URL {0}
+cid_management.url.tooltip =
+	URL που θα κληθεί ή θα εκτελεστεί. Μπορείτε να περάσετε όσες παραμέτρους χρειάζεστε· η ειδική παράμετρος
+	<b>[CIDNUM]</b> θα αντικατασταθεί από τον αριθμό του καλούντος και η παράμετρος <b>[CIDNAME]</b> από το όνομα του καλούντος.<br><br>
+	π.χ.: <b>https://mycrm.com/cid.php?caller=[CIDNUM]&callername=[CIDNAME]</b> <br><br>
+	Η εκτέλεση του URL πρέπει να επιστρέφει αποτέλεσμα σε μορφή json που περιέχει τα χαρακτηριστικά <b>"cidname"</b> & <b>"cidnumber"</b> για να γίνει η τροποποίηση CID
+cid_management.auth_user = Χρήστης ταυτοποίησης
+cid_management.auth_user.tooltip = Το όνομα χρήστη για την ταυτοποίηση του αιτήματος HTTP/HTTPS
+cid_management.auth_password = Κωδικός πρόσβασης ταυτοποίησης
+cid_management.auth_password.tooltip = Ο κωδικός πρόσβασης για την ταυτοποίηση του αιτήματος HTTP/HTTPS
+cid_management.validation.no_url = Δεν έχει οριστεί έγκυρο URL
+cid_management.timeout = {cid_lookup.timeout}
+cid_management.timeout.tooltip = {cid_lookup.timeout.tooltip}
